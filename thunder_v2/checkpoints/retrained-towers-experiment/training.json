@@ -1,0 +1,107 @@
+{
+  "sources": [
+    "frozen native item vectors",
+    "supplied collaborative quantized embedding and scale",
+    "first 16 audio principal coordinates",
+    "popularity and training support"
+  ],
+  "native_donor_validation_nll": [
+    8.431100845336914,
+    8.405508041381836
+  ],
+  "donors": 200000,
+  "fit": 196000,
+  "held_back": 4000,
+  "heldout_aliases_excluded": 110000,
+  "teacher_replay": [
+    {
+      "member": 0,
+      "relative_l2_max": 0.0,
+      "replayed_queries": 72
+    },
+    {
+      "member": 1,
+      "relative_l2_max": 0.0,
+      "replayed_queries": 72
+    }
+  ],
+  "raw_donor_note": "Frozen B+C saw permissible raw train donors. The new matched Transformer uses distinct donors and excludes every evaluation mask alias.",
+  "donor_readout_note": "The newly fitted towers exclude the 4,000 readout donors; the frozen teacher was trained on these permissible raw playlists.",
+  "training_row_sha256": "48e1b1b2614c7decf2327e82676baf790baa0376993ba9b8debfdc24225a7fa2",
+  "donor_readout_sha256": "7b1cf6bf10aed53a561336786d10b5c4f4e5a04284446cd79f99860fff2ade47",
+  "projection_sha256": "726c7a9e7afebcbdbdfd8ff61406bdb44491d5277f4f9152a8dbc604b817b422",
+  "arms": {
+    "query_only": {
+      "parameters": 56032,
+      "best_epoch": 3,
+      "readout": 7.839878797531128,
+      "weights_sha256": "c4d2b9054ab9ce496284d176ea9009f3a50935b3de0850903df05768ad7fe052",
+      "history": [
+        {
+          "epoch": 1,
+          "training_nll": 7.984920024871826,
+          "readout_nll": [
+            7.891633033752441,
+            7.868316173553467
+          ],
+          "seconds": 3.072360333004326
+        },
+        {
+          "epoch": 2,
+          "training_nll": 7.894846439361572,
+          "readout_nll": [
+            7.863552570343018,
+            7.838546276092529
+          ],
+          "seconds": 2.3303951080015395
+        },
+        {
+          "epoch": 3,
+          "training_nll": 7.863458156585693,
+          "readout_nll": [
+            7.852624416351318,
+            7.8271331787109375
+          ],
+          "seconds": 2.2723464200025774
+        }
+      ]
+    },
+    "joint": {
+      "parameters": 55951,
+      "best_epoch": 3,
+      "readout": 6.836979866027832,
+      "weights_sha256": "e6191fd9aa750fca6e0664df416068249cf3232e6c7f1619387e3062659a4519",
+      "history": [
+        {
+          "epoch": 1,
+          "training_nll": 7.218546390533447,
+          "readout_nll": [
+            7.027082443237305,
+            7.002593994140625
+          ],
+          "seconds": 3.121031424998364
+        },
+        {
+          "epoch": 2,
+          "training_nll": 6.953771591186523,
+          "readout_nll": [
+            6.905010223388672,
+            6.888634204864502
+          ],
+          "seconds": 3.2225247470050817
+        },
+        {
+          "epoch": 3,
+          "training_nll": 6.85855770111084,
+          "readout_nll": [
+            6.846741199493408,
+            6.827218532562256
+          ],
+          "seconds": 3.040229074002127
+        }
+      ]
+    }
+  },
+  "seconds": 34.37832201099809,
+  "peak_gpu_reserved_gib": 10.361328125
+}

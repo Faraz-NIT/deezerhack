@@ -1,0 +1,16 @@
+{
+  "submission_sha256": "29733697faf7e5f8bfb3d3bec30a2e03d1f7ab54b52c9c2e765e1c8a7a702ed2",
+  "anchor_sha256": "18216da1993893bc5ae3d37bb23db472df408feb597a28f4e4662c479f361b06",
+  "checkpoint_sha256": "d04f0c783c6ef119fb38ef977a9725e9a550665c3ebf1403f3d4d14e4c216968",
+  "reserve_sparse_input_sha256": "b6c17208dba3061ada922bebb3256ba05508e5bc775d2626657d01df07c353f9",
+  "corrections_sha256": "5ead4d2ba4b44a0c9458c77e0831453e0ce7ebd17578e1358d7e1fbec342c826",
+  "corrections_source": "/dev/shm/deezer_exact_reserve_mart/residual_development.npz",
+  "correction_candidate_rows_verified": 5000,
+  "weight": 0.15,
+  "score": {
+    "ndcg": 0.25189253906449305,
+    "recall": 0.20290073227419403,
+    "score": 0.22475785747731689
+  },
+  "output_sha256": "07b20260e97f32a81dc741f31b0f9c4886f97f7b29ade09d81f052ef4b2e2466"
+}

@@ -1,0 +1,107 @@
+{
+  "supplement_lock_sha256": "15cb4ca56beb19c14b850f605506ebb316a24ab8d6b2a8f1473b7947a8ece6f6",
+  "ranks_sha256": "f711a158fb05b53940e791b27b260bc5e0bea4b3f05edc4474ef4a1af15a3c4a",
+  "original_holdout_sha256": "0951eeda6b9b443aff3a19fd66c820675e3da47ce3451d9ccdbc8526fa6d32c9",
+  "complete_playlists_verified": 7000,
+  "paired_draws": 4000,
+  "scores": {
+    "strong": {
+      "harmonic": 0.20276027259278093,
+      "ndcg": 0.2319791369411622,
+      "recall": 0.18007853356384432
+    },
+    "pair_residual": {
+      "harmonic": 0.20275300005942257,
+      "ndcg": 0.23192882150308092,
+      "recall": 0.1800973886534377
+    },
+    "single_residual": {
+      "harmonic": 0.20276107880057687,
+      "ndcg": 0.23170870874814803,
+      "recall": 0.18024310472690125
+    }
+  },
+  "comparisons": {
+    "pair_residual_vs_strong": {
+      "harmonic_delta": -7.272533358360089e-06,
+      "harmonic_paired95": [
+        -8.413111636351584e-05,
+        6.305553206856844e-05
+      ],
+      "ndcg_recall_delta": [
+        -5.031543808128869e-05,
+        1.8855089593372565e-05
+      ],
+      "ndcg_recall_paired95": [
+        [
+          -0.00012854395346905133,
+          2.19232655340143e-05
+        ],
+        [
+          -7.156462957011514e-05,
+          0.00010409770589661707
+        ]
+      ],
+      "correct_added": 45,
+      "correct_displaced": 44,
+      "net_correct": 1,
+      "slots_swapped": 425,
+      "changed_membership_queries": 317,
+      "changed_order_queries": 4401
+    },
+    "single_residual_vs_strong": {
+      "harmonic_delta": 8.062077959392067e-07,
+      "harmonic_paired95": [
+        -0.0002395412036515651,
+        0.0002910885630442714
+      ],
+      "ndcg_recall_delta": [
+        -0.0002704281930141772,
+        0.0001645711630569313
+      ],
+      "ndcg_recall_paired95": [
+        [
+          -0.0004854024444128087,
+          -7.175979206091931e-05
+        ],
+        [
+          -0.00013491048690686888,
+          0.0005563457249729448
+        ]
+      ],
+      "correct_added": 243,
+      "correct_displaced": 265,
+      "net_correct": -22,
+      "slots_swapped": 2555,
+      "changed_membership_queries": 1572,
+      "changed_order_queries": 5062
+    },
+    "pair_residual_vs_single_residual": {
+      "harmonic_delta": -8.078741154299296e-06,
+      "harmonic_paired95": [
+        -0.00029315281182734285,
+        0.0002210532169654153
+      ],
+      "ndcg_recall_delta": [
+        0.0002201127549328885,
+        -0.00014571607346355875
+      ],
+      "ndcg_recall_paired95": [
+        [
+          3.826608651087347e-05,
+          0.00040608256664601423
+        ],
+        [
+          -0.0005368351906214375,
+          0.00013952694788459883
+        ]
+      ],
+      "correct_added": 240,
+      "correct_displaced": 217,
+      "net_correct": 23,
+      "slots_swapped": 2304,
+      "changed_membership_queries": 1519,
+      "changed_order_queries": 5062
+    }
+  }
+}

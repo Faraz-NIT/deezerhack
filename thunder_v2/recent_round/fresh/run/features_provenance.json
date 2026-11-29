@@ -1,0 +1,16 @@
+{
+  "heldout_exclusions": 110000,
+  "donors": 890000,
+  "heldout_digest": "5b7867dcf1bd5a8e23fea47d6ebfee0e3bcb6fa3add9a1a9c21df9de2dc73bbf",
+  "donors_digest": "4c42570f1376445ac82de1f1c89958755bbeeeb1c1f02c34a571720b57421bb1",
+  "gallery_edges": 59443968,
+  "eligible_by_role": {
+    "blind": 3057,
+    "fit": 2526,
+    "replication": 1530,
+    "select": 512
+  },
+  "total_candidates": 6359427,
+  "cpp_sha256": "833c757acdc4754932603384a3ba65de621df6878fc143ab2ec8a15b58a0c720",
+  "triplets_sha256": "07113446638f2baf3eababc26e4b1d718be0a16b3b9226ac81300864d0d5e78d"
+}

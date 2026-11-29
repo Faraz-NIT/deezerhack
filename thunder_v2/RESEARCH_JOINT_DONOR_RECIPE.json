@@ -1,0 +1,81 @@
+{
+  "selected": "shuffled_scale_0.000",
+  "scaled_selected": "locally_scaled_0.010",
+  "arm_selection_winners": [
+    "locally_scaled_0.010",
+    "ordinary_0.200",
+    "shuffled_scale_0.000",
+    "native_top500_0.200"
+  ],
+  "fixed_parent": 0.2278138917706327,
+  "fit_rows": [
+    60000,
+    61500
+  ],
+  "calibration_rows": [
+    61500,
+    62000
+  ],
+  "selection_rows": [
+    62000,
+    63500
+  ],
+  "confirmation_rows": [
+    63500,
+    65000
+  ],
+  "matched_budget": 64,
+  "protected_rank_count": 44,
+  "calibration_maps": {
+    "False": [
+      1.0039833784103394,
+      0.10525423288345337
+    ],
+    "True": [
+      1.0037087202072144,
+      0.18289032578468323
+    ]
+  },
+  "cutoff_sha256": "353c89fd3ea9219fd59ee5ad4f92168662cd13012150296283f919caea6200a4",
+  "retrieval_recipe_sha256": "9eb6179a009a01ad7156395e94583d49083f019786e2e30b12e29b49aa0058ca",
+  "retrieval": {
+    "seed": 77142,
+    "sources": [
+      "locally_scaled",
+      "ordinary",
+      "shuffled_scale"
+    ],
+    "train_donors": 890000,
+    "heldout_aliases_excluded": 110000,
+    "title_documents": 95491,
+    "lexical_hash_space": 32768,
+    "title_width": 128,
+    "track_width": 96,
+    "density_reference_donors": 8192,
+    "density_local_neighbors": 12,
+    "donors_per_query": 64,
+    "proposals_before_budget_match": 160,
+    "set_weight_when_both": 0.72,
+    "title_weight_when_both": 0.28,
+    "shuffle_within": [
+      "donor_length",
+      "train_track_popularity",
+      "donor_title_count"
+    ],
+    "gpu_peak_bytes": 2270388224,
+    "set_bank": {
+      "train_playlists": 890000,
+      "nonempty_projected_train_playlists": 858989,
+      "binary_edges": 38313643,
+      "vocabulary": 262144,
+      "min_track_degree": 28,
+      "max_track_degree": 18847
+    },
+    "seconds": 95.58702718000131
+  },
+  "papers": [
+    "https://www.jmlr.org/papers/v13/schnitzer12a.html",
+    "https://proceedings.neurips.cc/paper/2004/hash/40173ea48d9567f1f393b20c855bb40b-Abstract.html",
+    "https://web-ainf.aau.at/pub/jannach/files/Workshop_RecSys_Challenge_2018.pdf"
+  ]
+}

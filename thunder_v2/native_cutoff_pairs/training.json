@@ -1,0 +1,82 @@
+{
+  "groups": 36000,
+  "windows": [
+    [
+      10000,
+      50000
+    ],
+    [
+      80000,
+      110000
+    ]
+  ],
+  "rows_sha256": "463e482ea3b8d8f2cf31cacc9ec3e03ca0c6736cdbf9b2c5537e1bef089d7a46",
+  "comparable_groups": 28381,
+  "pairs_per_epoch": 4558752,
+  "band_one_based": [
+    25,
+    100
+  ],
+  "radius": 32,
+  "train_anchor_ndcg": 0.25116550837354257,
+  "train_anchor_recall": 0.2033816566928839,
+  "ndcg_derivative": 0.400401457798026,
+  "recall_derivative": 0.6106496139983869,
+  "arms": {
+    "point_70619": {
+      "sha256": "0b37d04e3bb9fbecd2279207d0abb7dcb2a4d86fb4be08344f67babfe7379209",
+      "history": [
+        0.7591859102249146,
+        0.723125696182251,
+        0.7168521285057068,
+        0.7142714262008667
+      ],
+      "parameters": 22465,
+      "seconds": 3.1453431069967337
+    },
+    "paired_70619": {
+      "sha256": "b62e9065891f5e8b4dc7acf56a2d03ce470c8cc7b074805c901305c4cca91476",
+      "history": [
+        0.8420697450637817,
+        0.7598437666893005,
+        0.7473849058151245,
+        0.7412872910499573
+      ],
+      "parameters": 22465,
+      "seconds": 2.1997253439985798
+    },
+    "point_159607": {
+      "sha256": "898c41fb0d4357c5ff4a633ade06402d585b144de4ce562f485aa648358a5333",
+      "history": [
+        0.7607030272483826,
+        0.7227622270584106,
+        0.7158092260360718,
+        0.7129512429237366
+      ],
+      "parameters": 22465,
+      "seconds": 2.2728185759988264
+    },
+    "paired_159607": {
+      "sha256": "fdc974c2edb54b61f9b47a6b928e4546e6464d4c077fc15b98d3b9387192740e",
+      "history": [
+        0.8423444628715515,
+        0.7591937184333801,
+        0.7460392713546753,
+        0.7393660545349121
+      ],
+      "parameters": 22465,
+      "seconds": 2.2067728670008364
+    }
+  },
+  "seeds": [
+    70619,
+    159607
+  ],
+  "epochs": 4,
+  "batch": 192,
+  "features": 91,
+  "learning_rate": 0.00065,
+  "weight_decay": 0.03,
+  "site": "https://research.google/pubs/the-lambdaloss-framework-for-ranking-metric-optimization/",
+  "peak_gpu_bytes": 592985088
+}

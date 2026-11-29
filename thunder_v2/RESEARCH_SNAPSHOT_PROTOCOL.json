@@ -1,0 +1,21 @@
+{
+  "parent_score": 0.22780176570554186,
+  "metadata_count": 8249131,
+  "fit_windows": [[10000, 50000], [80000, 110000]],
+  "fit_queries": 18000,
+  "fit_seed": 72521,
+  "epochs_per_schedule": 6,
+  "batches_per_epoch": 225,
+  "snapshot_epochs": [2, 4, 6],
+  "selection_rows": [62000, 63500],
+  "confirmation_rows": [63500, 65000],
+  "fixed_validation_rows": [0, 10000],
+  "reserve_rows": [65000, 70000],
+  "reserve_used_for_selection": false,
+  "arms": ["frozen", "cosine_last", "cosine_mean", "cosine_swa", "monotone_last", "monotone_mean"],
+  "changed_library_member": "mlp",
+  "member_weight": 0.024999999999999998,
+  "selection_rule": "Choose the highest score on selection, preferring the frozen parent at a tie. A challenger must improve the subsequent confirmation and fixed scores to qualify. Other arms' fixed scores and the auxiliary reserve are diagnostic.",
+  "identity_control": "The unmodified six-source ensemble must exactly reproduce every stored parent top-50 in dev and fixed before reporting a challenger.",
+  "data_provenance": "Neither matched continuation uses either development half, the fixed validation labels, or the reserve. Some earlier ensemble ancestors calibrated on these development rows."
+}

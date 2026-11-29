@@ -1,0 +1,4 @@
+--name s_100_20 --split trainfull --ntr 20000 --k1 100 --frac 0.2
+--name s_50_10 --split trainfull --ntr 20000 --k1 50 --frac 0.1
+--name s_200_40 --split trainfull --ntr 20000 --k1 200 --frac 0.4
+--name o_logistic --ntr 20000 --obj binary:logistic

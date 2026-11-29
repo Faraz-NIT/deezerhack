@@ -1,0 +1,74 @@
+{
+  "papers": [
+    "https://proceedings.neurips.cc/paper_files/paper/2023/hash/20dcab0f14046a5c6b02b61da9f13229-Abstract.html",
+    "https://arxiv.org/abs/1801.02294"
+  ],
+  "eligible_metadata": 8249131,
+  "output_tracks": 196608,
+  "beam": 32,
+  "groups": 768,
+  "leaves_per_group": 256,
+  "fit_windows": [
+    [
+      10000,
+      50000
+    ],
+    [
+      80000,
+      110000
+    ]
+  ],
+  "drawn_queries": 48000,
+  "supported_queries": 44559,
+  "training_rows_sha256": "babd088062a80e98d7132f766a9f66c7283c3bd3b2a5a0985e2b05920415bb6a",
+  "popularity_control": "shuffle within integer log2 incidence bands, preserving every bucket histogram",
+  "training": {
+    "semantic": [
+      {
+        "epoch": 1,
+        "optimizer_steps": 233,
+        "coarse_nll": 4.116672992706299,
+        "conditional_leaf_nll": 4.530025959014893,
+        "seconds": 6.266782900001999
+      },
+      {
+        "epoch": 2,
+        "optimizer_steps": 233,
+        "coarse_nll": 3.8210301399230957,
+        "conditional_leaf_nll": 4.472714900970459,
+        "seconds": 7.6784104550024495
+      },
+      {
+        "epoch": 3,
+        "optimizer_steps": 233,
+        "coarse_nll": 3.7500109672546387,
+        "conditional_leaf_nll": 4.312600135803223,
+        "seconds": 9.058322158001829
+      }
+    ],
+    "shuffled": [
+      {
+        "epoch": 1,
+        "optimizer_steps": 233,
+        "coarse_nll": 6.236070156097412,
+        "conditional_leaf_nll": 2.245399236679077,
+        "seconds": 1.387814112000342
+      },
+      {
+        "epoch": 2,
+        "optimizer_steps": 233,
+        "coarse_nll": 6.185426712036133,
+        "conditional_leaf_nll": 2.2071683406829834,
+        "seconds": 2.7523839930036047
+      },
+      {
+        "epoch": 3,
+        "optimizer_steps": 233,
+        "coarse_nll": 6.157170295715332,
+        "conditional_leaf_nll": 2.0653109550476074,
+        "seconds": 4.244158252000489
+      }
+    ]
+  },
+  "seconds": 19.32313151500057
+}

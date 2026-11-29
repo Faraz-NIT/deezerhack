@@ -1,0 +1,53 @@
+{
+  "confirmation": {
+    "residual_locked": {
+      "harmonic": 0.2325191319606176,
+      "gained": 0,
+      "lost": 0
+    },
+    "ordinary_locked": {
+      "harmonic": 0.2325191319606176,
+      "gained": 0,
+      "lost": 0
+    },
+    "shuffled_locked": {
+      "harmonic": 0.2325012205945462,
+      "gained": 0,
+      "lost": 1
+    }
+  },
+  "fixed": {
+    "residual_locked": {
+      "harmonic": 0.227868153103115,
+      "gained": 0,
+      "lost": 0
+    },
+    "ordinary_locked": {
+      "harmonic": 0.227868153103115,
+      "gained": 0,
+      "lost": 0
+    },
+    "shuffled_locked": {
+      "harmonic": 0.2278418784644717,
+      "gained": 0,
+      "lost": 14
+    }
+  },
+  "reserve": {
+    "residual_locked": {
+      "harmonic": 0.2250183720630882,
+      "gained": 0,
+      "lost": 0
+    },
+    "ordinary_locked": {
+      "harmonic": 0.2250183720630882,
+      "gained": 0,
+      "lost": 0
+    },
+    "shuffled_locked": {
+      "harmonic": 0.22498580623171854,
+      "gained": 0,
+      "lost": 9
+    }
+  }
+}

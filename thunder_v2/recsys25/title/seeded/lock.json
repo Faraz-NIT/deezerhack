@@ -1,0 +1,88 @@
+{
+  "target_scenario": 4,
+  "train_ranges": [
+    [
+      60000,
+      62000
+    ],
+    [
+      70000,
+      80000
+    ]
+  ],
+  "train_limit": 3000,
+  "donors": 889999,
+  "grid": [
+    0.0,
+    0.025,
+    0.075,
+    0.15,
+    0.3,
+    0.5,
+    0.75
+  ],
+  "features": [
+    "native_rank",
+    "native_strength",
+    "native_dot",
+    "native_dot_delta",
+    "log_poprank",
+    "seed_cosine",
+    "max_seed_cosine",
+    "seed_artist_support",
+    "seed_album_support",
+    "log_title_frequency",
+    "log_title_words",
+    "log_frozen_raw_vote",
+    "log_frozen_conditioned_vote",
+    "frozen_conditioned_rank",
+    "frozen_seed_weight_ratio"
+  ],
+  "extra": [
+    "log_theme_raw_vote",
+    "log_theme_conditioned_vote",
+    "theme_conditioned_rank",
+    "theme_seed_weight_ratio",
+    "candidate_joint_theme",
+    "candidate_title_theme",
+    "seed_title_agreement",
+    "title_theme_confidence"
+  ],
+  "fit": {
+    "frozen": {
+      "queries": 3000,
+      "candidates": 595797,
+      "positives": 43915
+    },
+    "topic": {
+      "queries": 3000,
+      "candidates": 672380,
+      "positives": 44500
+    }
+  },
+  "candidates": {},
+  "chosen": {
+    "frozen": 0.025,
+    "topic": 0.0
+  },
+  "selection_results": {
+    "frozen": {
+      "0.0": 0.22227250472498797,
+      "0.025": 0.22228827108757673,
+      "0.075": 0.22215364497966053,
+      "0.15": 0.222028471608183,
+      "0.3": 0.2216936288526178,
+      "0.5": 0.22145113721385612,
+      "0.75": 0.2216708699597196
+    },
+    "topic": {
+      "0.0": 0.22227250472498797,
+      "0.025": 0.22215336810542624,
+      "0.075": 0.22223105532118886,
+      "0.15": 0.22205992511770178,
+      "0.3": 0.22166087874062002,
+      "0.5": 0.22186683463643844,
+      "0.75": 0.22133380341527767
+    }
+  }
+}

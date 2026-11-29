@@ -1,0 +1,340 @@
+{
+  "unique_seed_tracks": 122695,
+  "lookup_budget": 4,
+  "depth": 16,
+  "limit": 32,
+  "source": "https://doi.org/10.1145/3773078.3831883",
+  "router_action_examples": 21490,
+  "boundary_examples": 137948,
+  "thresholds": {
+    "learned": 1.1,
+    "uniform": 1.1,
+    "cf": 1.1,
+    "audio": 1.1
+  },
+  "confirmation": {
+    "parent": {
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "harmonic": 0.2325191319606176,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "locked": {
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "harmonic": 0.2325191319606176,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "learned_locked": {
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "harmonic": 0.2325191319606176,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "learned_forced": {
+      "ndcg": 0.2604066225718429,
+      "recall": 0.2082357621569201,
+      "harmonic": 0.23141727376341176,
+      "gained": 50,
+      "displaced": 127,
+      "slots": 1113
+    },
+    "uniform_locked": {
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "harmonic": 0.2325191319606176,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "uniform_forced": {
+      "ndcg": 0.2603529893918532,
+      "recall": 0.20819989366132688,
+      "harmonic": 0.2313739458930622,
+      "gained": 46,
+      "displaced": 127,
+      "slots": 1113
+    },
+    "cf_locked": {
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "harmonic": 0.2325191319606176,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "cf_forced": {
+      "ndcg": 0.2602584217043374,
+      "recall": 0.20799240024724577,
+      "harmonic": 0.23120845186873887,
+      "gained": 40,
+      "displaced": 127,
+      "slots": 1113
+    },
+    "audio_locked": {
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "harmonic": 0.2325191319606176,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "audio_forced": {
+      "ndcg": 0.2599807179254556,
+      "recall": 0.20778222545507416,
+      "harmonic": 0.23096901073676446,
+      "gained": 11,
+      "displaced": 127,
+      "slots": 1113
+    },
+    "retrieval": {
+      "learned": {
+        "hits": 958,
+        "recall32": 0.00967872668155995,
+        "eligible": 1113,
+        "proposals": 35443
+      },
+      "uniform": {
+        "hits": 550,
+        "recall32": 0.005947896718612078,
+        "eligible": 1113,
+        "proposals": 35443
+      },
+      "cf": {
+        "hits": 883,
+        "recall32": 0.009339677456454908,
+        "eligible": 1113,
+        "proposals": 35443
+      },
+      "audio": {
+        "hits": 208,
+        "recall32": 0.0028385173288574526,
+        "eligible": 1113,
+        "proposals": 35443
+      }
+    }
+  },
+  "elapsed": 105.17363290199864,
+  "fixed": {
+    "parent": {
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "harmonic": 0.227868153103115,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "locked": {
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "harmonic": 0.227868153103115,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "learned_locked": {
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "harmonic": 0.227868153103115,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "learned_forced": {
+      "ndcg": 0.2545639588863957,
+      "recall": 0.2046789075166496,
+      "harmonic": 0.22691206248265536,
+      "gained": 271,
+      "displaced": 763,
+      "slots": 7330
+    },
+    "uniform_locked": {
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "harmonic": 0.227868153103115,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "uniform_forced": {
+      "ndcg": 0.25456075708954523,
+      "recall": 0.20468742924309458,
+      "harmonic": 0.22691602713089093,
+      "gained": 252,
+      "displaced": 763,
+      "slots": 7330
+    },
+    "cf_locked": {
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "harmonic": 0.227868153103115,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "cf_forced": {
+      "ndcg": 0.25455349001985916,
+      "recall": 0.20464934354174247,
+      "harmonic": 0.22688973508625043,
+      "gained": 258,
+      "displaced": 763,
+      "slots": 7330
+    },
+    "audio_locked": {
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "harmonic": 0.227868153103115,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "audio_forced": {
+      "ndcg": 0.25429082935323444,
+      "recall": 0.20436553015876233,
+      "harmonic": 0.22661096517043197,
+      "gained": 91,
+      "displaced": 763,
+      "slots": 7330
+    },
+    "retrieval": {
+      "learned": {
+        "hits": 6312,
+        "recall32": 0.010876119397738254,
+        "eligible": 7330,
+        "proposals": 233547
+      },
+      "uniform": {
+        "hits": 3836,
+        "recall32": 0.006892805792870534,
+        "eligible": 7330,
+        "proposals": 233547
+      },
+      "cf": {
+        "hits": 5854,
+        "recall32": 0.010311613244419713,
+        "eligible": 7330,
+        "proposals": 233547
+      },
+      "audio": {
+        "hits": 1401,
+        "recall32": 0.002769176692906538,
+        "eligible": 7330,
+        "proposals": 233547
+      }
+    }
+  },
+  "reserve": {
+    "parent": {
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "harmonic": 0.2250183720630882,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "locked": {
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "harmonic": 0.2250183720630882,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "learned_locked": {
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "harmonic": 0.2250183720630882,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "learned_forced": {
+      "ndcg": 0.2513548483593925,
+      "recall": 0.20203106248352973,
+      "harmonic": 0.2240099917530435,
+      "gained": 103,
+      "displaced": 372,
+      "slots": 3606
+    },
+    "uniform_locked": {
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "harmonic": 0.2250183720630882,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "uniform_forced": {
+      "ndcg": 0.25139442278337826,
+      "recall": 0.2020786611490186,
+      "harmonic": 0.2240549667727085,
+      "gained": 109,
+      "displaced": 372,
+      "slots": 3606
+    },
+    "cf_locked": {
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "harmonic": 0.2250183720630882,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "cf_forced": {
+      "ndcg": 0.25139096612328893,
+      "recall": 0.20202686488155214,
+      "harmonic": 0.22402175332575439,
+      "gained": 117,
+      "displaced": 372,
+      "slots": 3606
+    },
+    "audio_locked": {
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "harmonic": 0.2250183720630882,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "audio_forced": {
+      "ndcg": 0.25118758154556364,
+      "recall": 0.2018273729698183,
+      "harmonic": 0.22381834948568674,
+      "gained": 46,
+      "displaced": 372,
+      "slots": 3606
+    },
+    "retrieval": {
+      "learned": {
+        "hits": 2950,
+        "recall32": 0.010448913359242988,
+        "eligible": 3606,
+        "proposals": 114985
+      },
+      "uniform": {
+        "hits": 1814,
+        "recall32": 0.006575480467400148,
+        "eligible": 3606,
+        "proposals": 114985
+      },
+      "cf": {
+        "hits": 2856,
+        "recall32": 0.01025654725626278,
+        "eligible": 3606,
+        "proposals": 114985
+      },
+      "audio": {
+        "hits": 702,
+        "recall32": 0.002909049631683094,
+        "eligible": 3606,
+        "proposals": 114985
+      }
+    }
+  }
+}

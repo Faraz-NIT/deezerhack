@@ -1,0 +1,188 @@
+{
+  "donors": 890000,
+  "memberships": 59508640,
+  "excluded": 110000,
+  "grid": [
+    0.0,
+    0.005,
+    0.015,
+    0.04,
+    0.1
+  ],
+  "paper": "https://doi.org/10.1080/18824889.2025.2547442",
+  "chosen": 0.005,
+  "selection": {
+    "0.0": {
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "harmonic": 0.22227250472498797,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "0.005": {
+      "ndcg": 0.25076581945300025,
+      "recall": 0.19962635897492692,
+      "harmonic": 0.22229279232821744,
+      "gained": 6,
+      "displaced": 3,
+      "slots": 43
+    },
+    "0.015": {
+      "ndcg": 0.25062676395935796,
+      "recall": 0.19935414700729026,
+      "harmonic": 0.22206935240423337,
+      "gained": 11,
+      "displaced": 14,
+      "slots": 150
+    },
+    "0.04": {
+      "ndcg": 0.25068830011641136,
+      "recall": 0.19926525014309068,
+      "harmonic": 0.22203832729770973,
+      "gained": 25,
+      "displaced": 29,
+      "slots": 346
+    },
+    "0.1": {
+      "ndcg": 0.25045494561818465,
+      "recall": 0.1990720847210004,
+      "harmonic": 0.2218268748612364,
+      "gained": 67,
+      "displaced": 77,
+      "slots": 862
+    }
+  },
+  "confirmation": {
+    "parent": {
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "harmonic": 0.2325191319606176,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "locked": {
+      "ndcg": 0.26132696557765783,
+      "recall": 0.20948050135463797,
+      "harmonic": 0.23254900404783194,
+      "gained": 5,
+      "displaced": 3,
+      "slots": 53
+    },
+    "residual": {
+      "ndcg": 0.26132696557765783,
+      "recall": 0.20948050135463797,
+      "harmonic": 0.23254900404783194,
+      "gained": 5,
+      "displaced": 3,
+      "slots": 53
+    },
+    "actual": {
+      "ndcg": 0.26117184316082037,
+      "recall": 0.20934371961653875,
+      "harmonic": 0.2324033015344262,
+      "gained": 10,
+      "displaced": 19,
+      "slots": 143
+    },
+    "margins": {
+      "ndcg": 0.26118326277823656,
+      "recall": 0.2093543849991087,
+      "harmonic": 0.23241439493433433,
+      "gained": 10,
+      "displaced": 19,
+      "slots": 155
+    },
+    "pair_supported": 1096,
+    "elapsed": 8.108222352006123
+  },
+  "fixed": {
+    "parent": {
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "harmonic": 0.227868153103115,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "locked": {
+      "ndcg": 0.25538925364424003,
+      "recall": 0.20570325848451945,
+      "harmonic": 0.2278692465163236,
+      "gained": 22,
+      "displaced": 24,
+      "slots": 341
+    },
+    "residual": {
+      "ndcg": 0.25538925364424003,
+      "recall": 0.20570325848451945,
+      "harmonic": 0.2278692465163236,
+      "gained": 22,
+      "displaced": 24,
+      "slots": 341
+    },
+    "actual": {
+      "ndcg": 0.25538143594532325,
+      "recall": 0.2057099762569476,
+      "harmonic": 0.22787025624208274,
+      "gained": 88,
+      "displaced": 77,
+      "slots": 843
+    },
+    "margins": {
+      "ndcg": 0.25537266960594734,
+      "recall": 0.20570577218909322,
+      "harmonic": 0.22786418724227855,
+      "gained": 91,
+      "displaced": 84,
+      "slots": 941
+    },
+    "pair_supported": 7213,
+    "elapsed": 14.675563232005516
+  },
+  "reserve": {
+    "parent": {
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "harmonic": 0.2250183720630882,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "locked": {
+      "ndcg": 0.2522453303109427,
+      "recall": 0.2030794235368753,
+      "harmonic": 0.22500791286447835,
+      "gained": 9,
+      "displaced": 11,
+      "slots": 153
+    },
+    "residual": {
+      "ndcg": 0.2522453303109427,
+      "recall": 0.2030794235368753,
+      "harmonic": 0.22500791286447835,
+      "gained": 9,
+      "displaced": 11,
+      "slots": 153
+    },
+    "actual": {
+      "ndcg": 0.25228022151827717,
+      "recall": 0.20307788797948273,
+      "harmonic": 0.2250208506067237,
+      "gained": 42,
+      "displaced": 53,
+      "slots": 398
+    },
+    "margins": {
+      "ndcg": 0.2522680049301639,
+      "recall": 0.20307868775236784,
+      "harmonic": 0.22501648184296066,
+      "gained": 42,
+      "displaced": 55,
+      "slots": 468
+    },
+    "pair_supported": 3558,
+    "elapsed": 18.462977648006927
+  }
+}

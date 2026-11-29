@@ -1,0 +1,111 @@
+{
+  "literature": [
+    "https://research.google/pubs/sampling-bias-corrected-neural-modeling-for-large-corpus-item-recommendations/",
+    "https://arxiv.org/abs/1809.07428"
+  ],
+  "initial_checkpoint_sha256": "e6191fd9aa750fca6e0664df416068249cf3232e6c7f1619387e3062659a4519",
+  "projection_sha256": "726c7a9e7afebcbdbdfd8ff61406bdb44491d5277f4f9152a8dbc604b817b422",
+  "fit_groups": 196000,
+  "readout_groups": 4000,
+  "excluded_evaluation_aliases": 110000,
+  "epochs": 2,
+  "batch": 256,
+  "lr": 0.00025,
+  "loss_weights": [
+    0.4,
+    0.35,
+    0.25
+  ],
+  "temperature": 2.0,
+  "sampled_negatives": "32 uniform + 32 occurrence-weighted donor catalog negatives; exact mixture-density correction in independent sampled partition only",
+  "teacher": "Native soft scores over mined pool, weighted .15/.40/1.0 for donor-count strata 0\u20139/10\u201399/100+.",
+  "readout_keys": [
+    "hard_nll",
+    "corrected_catalog_nll",
+    "true_common_weighted_teacher_kl",
+    "common_residual_rms"
+  ],
+  "training": {
+    "true_teacher": {
+      "history": [
+        {
+          "epoch": 1,
+          "seconds": 5.074664325002232,
+          "readout": [
+            7.392858982086182,
+            5.453650951385498,
+            0.24195313453674316,
+            3.0392086505889893
+          ]
+        },
+        {
+          "epoch": 2,
+          "seconds": 5.019178104004823,
+          "readout": [
+            7.399029731750488,
+            5.417155742645264,
+            0.22894728183746338,
+            2.978856086730957
+          ]
+        }
+      ],
+      "sha256": "5ac6135eb1558bae43315a205fc5c7a6354e9e4b2b424141fe422cd9b60df37c"
+    },
+    "shuffled_teacher": {
+      "history": [
+        {
+          "epoch": 1,
+          "seconds": 5.702418590997695,
+          "readout": [
+            7.236842155456543,
+            5.592280387878418,
+            0.41617250442504883,
+            3.871049404144287
+          ]
+        },
+        {
+          "epoch": 2,
+          "seconds": 5.708554592005385,
+          "readout": [
+            7.246424674987793,
+            5.559031009674072,
+            0.4065036177635193,
+            3.8716135025024414
+          ]
+        }
+      ],
+      "sha256": "f95feea53182406aa67661cd4aa6a56eb14c126663066ee4995f928c9299eb31"
+    },
+    "continued_joint": {
+      "history": [
+        {
+          "epoch": 1,
+          "seconds": 5.059338803999708,
+          "readout": [
+            6.8173508644104,
+            7.157531261444092,
+            0.7500303983688354,
+            6.610933303833008
+          ]
+        },
+        {
+          "epoch": 2,
+          "seconds": 5.681772149000608,
+          "readout": [
+            6.8050150871276855,
+            7.1032395362854,
+            0.7455437779426575,
+            6.490172386169434
+          ]
+        }
+      ],
+      "sha256": "97d4959579dc83ac0978e63348fe8a10684a63ac4d041145639ef20355601018"
+    }
+  },
+  "original_readout": [
+    6.83698034286499,
+    7.1454386711120605,
+    0.7632387280464172,
+    6.53826379776001
+  ]
+}

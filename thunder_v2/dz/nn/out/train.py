@@ -1,0 +1,117 @@
+"""Train the two-tower RTA model. Time-boxed (cosine schedule over wall-clock budget)."""
+import argparse, json
+from nnlib import *
+torch.set_num_threads(4)
+ap = argparse.ArgumentParser()
+ap.add_argument('--name', default='run1'); ap.add_argument('--d', type=int, default=256); ap.add_argument('--layers', type=int, default=4)
+ap.add_argument('--heads', type=int, default=8); ap.add_argument('--bs', type=int, default=1024); ap.add_argument('--T', type=int, default=32)
+ap.add_argument('--ku', type=int, default=65536); ap.add_argument('--kp', type=int, default=65536)
+ap.add_argument('--minutes', type=float, default=30); ap.add_argument('--lr', type=float, default=1e-3); ap.add_argument('--elr', type=float, default=2e-3)
+ap.add_argument('--warm', type=int, default=500); ap.add_argument('--id_drop', type=float, default=0.1); ap.add_argument('--dropout', type=float, default=0.1)
+ap.add_argument('--eval_min', type=float, default=6); ap.add_argument('--bench', type=int, default=0); ap.add_argument('--idmin', type=int, default=3)
+ap.add_argument('--qcorr', type=float, default=1.0); ap.add_argument('--init', default='')
+a = ap.parse_args()
+OUT = os.path.expanduser(f'~/dz/nn/{a.name}'); os.makedirs(OUT, exist_ok=True)
+torch.manual_seed(0)
+D = prep(idmin=a.idmin); N = D['N']
+model = Model(D, a.d, a.layers, a.heads, a.dropout).to(dev)
+if a.init: print('init from', a.init, model.load_state_dict(torch.load(a.init, map_location=dev)['model']))
+print('params dense', sum(p.numel() for p in model.dense_params()) / 1e6, 'M  sparse', sum(tb.w.numel() for tb in model.tables()) / 1e6, 'M', flush=True)
+opt = torch.optim.AdamW(model.dense_params(), lr=a.lr, weight_decay=0.02, betas=(0.9, 0.98))
+tables = model.tables()
+B, T = a.bs, a.T
+# pool inclusion probability for the logQ / Horvitz-Thompson correction of negatives
+lam = a.ku / N + a.kp * D['p75'] + B * T * D['pcnt']
+logQ = torch.as_tensor(a.qcorr * np.log(-np.expm1(-lam)), device=dev, dtype=torch.float32)
+# training scenarios: title-only, title+1, first5, first10, title+first10, title+random25, random-length
+scen_p = torch.tensor([0.10, 0.10, 0.10, 0.10, 0.38, 0.12, 0.10], device=dev)
+scen_k = torch.tensor([0, 1, 5, 10, 10, 25, 0], device=dev)
+scen_t = torch.tensor([1, 1, 0, 0, 1, 1, 0], device=dev, dtype=torch.bool)
+
+
+def make_batch():
+    p = D['train_pl'][torch.randint(len(D['train_pl']), (B,), device=dev)]
+    st = D['ptr'][p]; L = D['ptr'][p + 1] - st
+    sc = torch.multinomial(scen_p, B, replacement=True)
+    k = torch.where(sc == 6, torch.randint(1, S_MAX + 1, (B,), device=dev), scen_k[sc])
+    k = torch.where(L <= k, L // 2, k)
+    r1 = torch.rand(B, device=dev); r2 = torch.rand(B, device=dev)
+    has_title = torch.where(sc == 6, r1 < 0.5, scen_t[sc])
+    is_rand = (sc == 5) | ((sc == 6) & (r2 < 0.3))
+    Lmax = int(L.max()); ar = torch.arange(Lmax, device=dev).unsqueeze(0)
+    valid = ar < L.unsqueeze(1)
+    key = torch.where(is_rand.unsqueeze(1), torch.rand(B, Lmax, device=dev), (ar.float() / Lmax * 0.999).expand(B, -1))
+    key = key.masked_fill(~valid, 2.0)
+    perm = key.argsort(1)
+    S = min(S_MAX, Lmax)
+    smask = ar[:, :S] < k.unsqueeze(1)
+    sp = perm[:, :S].masked_fill(~smask, Lmax).sort(1).values
+    seeds = D['idx'][(st.unsqueeze(1) + sp).clamp(max=D['nnz'] - 1)].long().masked_fill(~smask, 0)
+    H = L - k
+    r = k.unsqueeze(1) + torch.minimum((torch.rand(B, T, device=dev) * H.unsqueeze(1)).long(), (H - 1).unsqueeze(1))
+    targets = D['idx'][st.unsqueeze(1) + perm.gather(1, r)].long()
+    allt = D['idx'][(st.unsqueeze(1) + ar).clamp(max=D['nnz'] - 1)].long()
+    tfeat = D['title_ng'][D['pl_tid'][p]]
+    return seeds, smask, tfeat, has_title, is_rand, targets, allt, valid
+
+
+def step_loss():
+    seeds, smask, tfeat, has_title, is_rand, targets, allt, valid = make_batch()
+    neg_u = torch.randint(N, (a.ku,), device=dev)
+    neg_p = torch.searchsorted(D['cdf'], torch.rand(a.kp, device=dev, dtype=torch.float64) * D['cdf'][-1]).clamp(max=N - 1)
+    uniq, inv = torch.unique(torch.cat([targets.reshape(-1), neg_u, neg_p]), return_inverse=True)
+    U = len(uniq)
+    with AC():
+        q = model.encode(seeds, smask, tfeat, has_title, is_rand, a.id_drop)
+        v, b = model.item_vec(uniq, a.id_drop)
+    lq = logQ[uniq]
+    neg = torch.addmm((b.float() - lq).unsqueeze(0), q.float(), v.float().T)      # logits - logQ
+    tix = inv[:B * T].view(B, T)
+    pos = torch.einsum('bd,btd->bt', q.float(), F.embedding(tix, v.float())) + F.embedding(tix, b.float().unsqueeze(1)).squeeze(-1)                                             # uncorrected positive logits
+    lk = D['lookup']; lk[uniq] = torch.arange(U, device=dev)
+    own = lk[allt].masked_fill(~valid, -1)                      # mask the playlist's own tracks (seeds + all hidden)
+    rr, cc = torch.nonzero(own >= 0, as_tuple=True)
+    neg[rr, own[rr, cc]] = float('-inf')
+    lk[uniq] = -1
+    lse = torch.logsumexp(neg, 1)
+    return (torch.logaddexp(pos, lse.unsqueeze(1)) - pos).mean(), U
+
+
+def run_eval(nq, tag):
+    model.eval(); t = time.time()
+    seeds, tt, hid, scen = holdout_queries(D, range(nq))
+    E, bias = all_items(model, N); Q = encode_queries(model, seeds, tt)
+    ix, _ = retrieve(Q, E, bias, seeds, 50, bs=256)
+    sc, out, _, _ = evaluate(ix, hid, scen, name=tag)
+    del E, bias; torch.cuda.empty_cache(); model.train()
+    print(f'  eval time {time.time()-t:.1f}s  gpu mem {torch.cuda.max_memory_allocated()/2**30:.1f}G', flush=True)
+    return sc, out
+
+
+model.train(); t0 = time.time(); step = 0; budget = a.minutes * 60; la = 0.0; ln_ = 0; last_eval = t0; tl = t0; best = -1; hist = []
+dense = model.dense_params()
+while True:
+    el = time.time() - t0; frac = el / budget
+    if frac >= 1 or (a.bench and step >= a.bench): break
+    mult = min(1.0, (step + 1) / a.warm) * (0.03 + 0.97 * 0.5 * (1 + math.cos(math.pi * frac)))
+    for g in opt.param_groups: g['lr'] = a.lr * mult
+    loss, U = step_loss()
+    loss.backward()
+    torch.nn.utils.clip_grad_norm_(dense, 1.0)
+    opt.step(); opt.zero_grad(set_to_none=True)
+    step += 1
+    for tb in tables: tb.step(a.elr * mult, step)
+    if step % 50 == 0: la += loss.item(); ln_ += 1
+    if step % 500 == 0 or (a.bench and step % 20 == 0):
+        now = time.time()
+        print(f'step {step} el {el/60:.1f}m frac {frac:.2f} loss {la/max(ln_,1):.4f} U {U} lr {mult:.3f} it/s {(500 if not a.bench else 20)/(now-tl):.1f} mem {torch.cuda.max_memory_allocated()/2**30:.1f}G', flush=True)
+        tl = now; la = 0.0; ln_ = 0
+    if not a.bench and time.time() - last_eval > a.eval_min * 60 and frac < 0.93:
+        sc, out = run_eval(3000, f'[val3k step {step}]'); hist.append((step, el, sc)); last_eval = time.time(); tl = last_eval
+        torch.save({'model': model.state_dict(), 'args': vars(a), 'step': step}, OUT + '/last.pt')
+if a.bench:
+    run_eval(1000, '[bench eval]'); sys.exit()
+torch.save({'model': model.state_dict(), 'args': vars(a), 'step': step}, OUT + '/last.pt')
+print('training done', step, 'steps', (time.time() - t0) / 60, 'min', flush=True)
+sc, out = run_eval(10000, f'[val10k final step {step}]')
+json.dump({'step': step, 'train_min': (time.time() - t0) / 60, 'val10k': {k: list(map(float, v)) for k, v in out.items()}, 'hist': hist, 'args': vars(a)}, open(OUT + '/train_metrics.json', 'w'), indent=1)

@@ -1,0 +1,1271 @@
+{
+  "top500_source": "Full-metadata exhaustive retrieval with original visible seeds excluded.",
+  "training_scope": "All candidate adaptation tags sourced from 8192 disjoint fit groups. Candidate admission calibrated on 60000\u201362000 only; older R16 parent components historically fit on these rows.",
+  "selection": [
+    62000,
+    63500
+  ],
+  "confirmation": [
+    63500,
+    65000
+  ],
+  "fixed": [
+    0,
+    10000
+  ],
+  "reserve": [
+    65000,
+    70000
+  ],
+  "fallback_diagnostic_slots": 25,
+  "fallback_diagnostic_admission_strength": 1.0,
+  "top500": {
+    "select": {
+      "focused": {
+        "rows": 1500,
+        "native_recall": 0.4034974459862897,
+        "single_recall": 0.25422440666195434,
+        "union_recall": 0.4015411239804837,
+        "native_hits": 30338,
+        "new_hits": 350,
+        "lost_hits": 540,
+        "selected_new_slots": 34000,
+        "hidden_total": 90747,
+        "competition_mix_recall": 0.4046546603840802,
+        "sizes": {
+          "1": {
+            "rows": 253,
+            "hits_gained": 8,
+            "hits_lost": 7,
+            "native_recall": 0.4802308802308803,
+            "union_recall": 0.4779973649538867
+          },
+          "11": {
+            "rows": 267,
+            "hits_gained": 8,
+            "hits_lost": 23,
+            "native_recall": 0.48423981562008817,
+            "union_recall": 0.48106870137083496
+          },
+          "26": {
+            "rows": 304,
+            "hits_gained": 60,
+            "hits_lost": 58,
+            "native_recall": 0.42672771521143227,
+            "union_recall": 0.4270591714139542
+          },
+          "51": {
+            "rows": 676,
+            "hits_gained": 274,
+            "hits_lost": 452,
+            "native_recall": 0.3324415681748269,
+            "union_recall": 0.33003997228038046
+          }
+        }
+      },
+      "ordinary": {
+        "rows": 1500,
+        "native_recall": 0.4034974459862897,
+        "single_recall": 0.2962621480514141,
+        "union_recall": 0.40190708193383734,
+        "native_hits": 30338,
+        "new_hits": 412,
+        "lost_hits": 540,
+        "selected_new_slots": 34000,
+        "hidden_total": 90747,
+        "competition_mix_recall": 0.4049943664636454,
+        "sizes": {
+          "1": {
+            "rows": 253,
+            "hits_gained": 7,
+            "hits_lost": 7,
+            "native_recall": 0.4802308802308803,
+            "union_recall": 0.4779973649538868
+          },
+          "11": {
+            "rows": 267,
+            "hits_gained": 11,
+            "hits_lost": 23,
+            "native_recall": 0.48423981562008817,
+            "union_recall": 0.48152684053863537
+          },
+          "26": {
+            "rows": 304,
+            "hits_gained": 56,
+            "hits_lost": 58,
+            "native_recall": 0.42672771521143227,
+            "union_recall": 0.4265266148722963
+          },
+          "51": {
+            "rows": 676,
+            "hits_gained": 338,
+            "hits_lost": 452,
+            "native_recall": 0.3324415681748269,
+            "union_recall": 0.33091055062489483
+          }
+        }
+      },
+      "shuffled_misses": {
+        "rows": 1500,
+        "native_recall": 0.4034974459862897,
+        "single_recall": 0.29733410789927406,
+        "union_recall": 0.40202756392678235,
+        "native_hits": 30338,
+        "new_hits": 417,
+        "lost_hits": 540,
+        "selected_new_slots": 34000,
+        "hidden_total": 90747,
+        "competition_mix_recall": 0.40512144577052744,
+        "sizes": {
+          "1": {
+            "rows": 253,
+            "hits_gained": 7,
+            "hits_lost": 7,
+            "native_recall": 0.4802308802308803,
+            "union_recall": 0.478052261747914
+          },
+          "11": {
+            "rows": 267,
+            "hits_gained": 12,
+            "hits_lost": 23,
+            "native_recall": 0.48423981562008817,
+            "union_recall": 0.4817349137804164
+          },
+          "26": {
+            "rows": 304,
+            "hits_gained": 60,
+            "hits_lost": 58,
+            "native_recall": 0.42672771521143227,
+            "union_recall": 0.42687505801604114
+          },
+          "51": {
+            "rows": 676,
+            "hits_gained": 338,
+            "hits_lost": 452,
+            "native_recall": 0.3324415681748269,
+            "union_recall": 0.33091846753210585
+          }
+        }
+      },
+      "warm": {
+        "rows": 1500,
+        "native_recall": 0.4034974459862897,
+        "single_recall": 0.2872674635235209,
+        "union_recall": 0.40165254887999496,
+        "native_hits": 30338,
+        "new_hits": 402,
+        "lost_hits": 540,
+        "selected_new_slots": 34000,
+        "hidden_total": 90747,
+        "competition_mix_recall": 0.4048822682029685,
+        "sizes": {
+          "1": {
+            "rows": 253,
+            "hits_gained": 7,
+            "hits_lost": 7,
+            "native_recall": 0.4802308802308803,
+            "union_recall": 0.4761198945981555
+          },
+          "11": {
+            "rows": 267,
+            "hits_gained": 11,
+            "hits_lost": 23,
+            "native_recall": 0.48423981562008817,
+            "union_recall": 0.48157235966695855
+          },
+          "26": {
+            "rows": 304,
+            "hits_gained": 64,
+            "hits_lost": 58,
+            "native_recall": 0.42672771521143227,
+            "union_recall": 0.4273696304016596
+          },
+          "51": {
+            "rows": 676,
+            "hits_gained": 320,
+            "hits_lost": 452,
+            "native_recall": 0.3324415681748269,
+            "union_recall": 0.33065133478324954
+          }
+        }
+      }
+    },
+    "confirm": {
+      "focused": {
+        "rows": 1500,
+        "native_recall": 0.41499928241445394,
+        "single_recall": 0.264502639496106,
+        "union_recall": 0.4134814506275687,
+        "native_hits": 32234,
+        "new_hits": 366,
+        "lost_hits": 524,
+        "selected_new_slots": 33925,
+        "hidden_total": 90312,
+        "competition_mix_recall": 0.4166066179250222,
+        "sizes": {
+          "1": {
+            "rows": 254,
+            "hits_gained": 7,
+            "hits_lost": 8,
+            "native_recall": 0.4758014623172103,
+            "union_recall": 0.47519528808898887
+          },
+          "11": {
+            "rows": 253,
+            "hits_gained": 16,
+            "hits_lost": 19,
+            "native_recall": 0.4669175376352197,
+            "union_recall": 0.4663343963477427
+          },
+          "26": {
+            "rows": 332,
+            "hits_gained": 70,
+            "hits_lost": 93,
+            "native_recall": 0.4540404147083155,
+            "union_recall": 0.4519726805183505
+          },
+          "51": {
+            "rows": 661,
+            "hits_gained": 273,
+            "hits_lost": 404,
+            "native_recall": 0.3521540052772135,
+            "union_recall": 0.35020429736562564
+          }
+        }
+      },
+      "ordinary": {
+        "rows": 1500,
+        "native_recall": 0.41499928241445394,
+        "single_recall": 0.30916199541068423,
+        "union_recall": 0.41442666860945965,
+        "native_hits": 32234,
+        "new_hits": 443,
+        "lost_hits": 524,
+        "selected_new_slots": 33925,
+        "hidden_total": 90312,
+        "competition_mix_recall": 0.41763349067441136,
+        "sizes": {
+          "1": {
+            "rows": 254,
+            "hits_gained": 9,
+            "hits_lost": 8,
+            "native_recall": 0.4758014623172103,
+            "union_recall": 0.4773325209348831
+          },
+          "11": {
+            "rows": 253,
+            "hits_gained": 16,
+            "hits_lost": 19,
+            "native_recall": 0.4669175376352197,
+            "union_recall": 0.4666256161180018
+          },
+          "26": {
+            "rows": 332,
+            "hits_gained": 77,
+            "hits_lost": 93,
+            "native_recall": 0.4540404147083155,
+            "union_recall": 0.4527645535569379
+          },
+          "51": {
+            "rows": 661,
+            "hits_gained": 341,
+            "hits_lost": 404,
+            "native_recall": 0.3521540052772135,
+            "union_recall": 0.3510188047473092
+          }
+        }
+      },
+      "shuffled_misses": {
+        "rows": 1500,
+        "native_recall": 0.41499928241445394,
+        "single_recall": 0.31054564566918746,
+        "union_recall": 0.41420881162558604,
+        "native_hits": 32234,
+        "new_hits": 438,
+        "lost_hits": 524,
+        "selected_new_slots": 33925,
+        "hidden_total": 90312,
+        "competition_mix_recall": 0.4174100355346005,
+        "sizes": {
+          "1": {
+            "rows": 254,
+            "hits_gained": 8,
+            "hits_lost": 8,
+            "native_recall": 0.4758014623172103,
+            "union_recall": 0.47637639045119357
+          },
+          "11": {
+            "rows": 253,
+            "hits_gained": 16,
+            "hits_lost": 19,
+            "native_recall": 0.4669175376352197,
+            "union_recall": 0.4665341726471116
+          },
+          "26": {
+            "rows": 332,
+            "hits_gained": 75,
+            "hits_lost": 93,
+            "native_recall": 0.4540404147083155,
+            "union_recall": 0.4525911673253248
+          },
+          "51": {
+            "rows": 661,
+            "hits_gained": 339,
+            "hits_lost": 404,
+            "native_recall": 0.3521540052772135,
+            "union_recall": 0.35101391986694214
+          }
+        }
+      },
+      "warm": {
+        "rows": 1500,
+        "native_recall": 0.41499928241445394,
+        "single_recall": 0.29844478574599337,
+        "union_recall": 0.4139760442728781,
+        "native_hits": 32234,
+        "new_hits": 415,
+        "lost_hits": 524,
+        "selected_new_slots": 33925,
+        "hidden_total": 90312,
+        "competition_mix_recall": 0.4171020374208141,
+        "sizes": {
+          "1": {
+            "rows": 254,
+            "hits_gained": 10,
+            "hits_lost": 8,
+            "native_recall": 0.4758014623172103,
+            "union_recall": 0.4769122609673791
+          },
+          "11": {
+            "rows": 253,
+            "hits_gained": 15,
+            "hits_lost": 19,
+            "native_recall": 0.4669175376352197,
+            "union_recall": 0.46605481253611886
+          },
+          "26": {
+            "rows": 332,
+            "hits_gained": 72,
+            "hits_lost": 93,
+            "native_recall": 0.4540404147083155,
+            "union_recall": 0.4521912625155015
+          },
+          "51": {
+            "rows": 661,
+            "hits_gained": 318,
+            "hits_lost": 404,
+            "native_recall": 0.3521540052772135,
+            "union_recall": 0.3506641231419338
+          }
+        }
+      }
+    },
+    "fresh": {
+      "focused": {
+        "rows": 1280,
+        "native_recall": 0.4430188877692463,
+        "single_recall": 0.2706494376921377,
+        "union_recall": 0.44180167038467777,
+        "native_hits": 31926,
+        "new_hits": 342,
+        "lost_hits": 537,
+        "selected_new_slots": 32000,
+        "hidden_total": 85307,
+        "sizes": {
+          "1": {
+            "rows": 135,
+            "hits_gained": 3,
+            "hits_lost": 4,
+            "native_recall": 0.5615990593768372,
+            "union_recall": 0.5708994708994708
+          },
+          "11": {
+            "rows": 237,
+            "hits_gained": 24,
+            "hits_lost": 37,
+            "native_recall": 0.5350904624963565,
+            "union_recall": 0.5321162726530588
+          },
+          "26": {
+            "rows": 285,
+            "hits_gained": 42,
+            "hits_lost": 72,
+            "native_recall": 0.47215039189637154,
+            "union_recall": 0.46929634391667496
+          },
+          "51": {
+            "rows": 623,
+            "hits_gained": 273,
+            "hits_lost": 424,
+            "native_recall": 0.36897111079720685,
+            "union_recall": 0.3668919661090394
+          }
+        }
+      },
+      "ordinary": {
+        "rows": 1280,
+        "native_recall": 0.4430188877692463,
+        "single_recall": 0.31746936394248504,
+        "union_recall": 0.44246363331021676,
+        "native_hits": 31926,
+        "new_hits": 460,
+        "lost_hits": 537,
+        "selected_new_slots": 32000,
+        "hidden_total": 85307,
+        "sizes": {
+          "1": {
+            "rows": 135,
+            "hits_gained": 3,
+            "hits_lost": 4,
+            "native_recall": 0.5615990593768372,
+            "union_recall": 0.5691710758377425
+          },
+          "11": {
+            "rows": 237,
+            "hits_gained": 17,
+            "hits_lost": 37,
+            "native_recall": 0.5350904624963565,
+            "union_recall": 0.530859427251006
+          },
+          "26": {
+            "rows": 285,
+            "hits_gained": 51,
+            "hits_lost": 72,
+            "native_recall": 0.47215039189637154,
+            "union_recall": 0.47029428143546154
+          },
+          "51": {
+            "rows": 623,
+            "hits_gained": 389,
+            "hits_lost": 424,
+            "native_recall": 0.36897111079720685,
+            "union_recall": 0.3686481555881015
+          }
+        }
+      },
+      "shuffled_misses": {
+        "rows": 1280,
+        "native_recall": 0.4430188877692463,
+        "single_recall": 0.3182011230039521,
+        "union_recall": 0.44251281350400673,
+        "native_hits": 31926,
+        "new_hits": 460,
+        "lost_hits": 537,
+        "selected_new_slots": 32000,
+        "hidden_total": 85307,
+        "sizes": {
+          "1": {
+            "rows": 135,
+            "hits_gained": 3,
+            "hits_lost": 4,
+            "native_recall": 0.5615990593768372,
+            "union_recall": 0.5691710758377425
+          },
+          "11": {
+            "rows": 237,
+            "hits_gained": 18,
+            "hits_lost": 37,
+            "native_recall": 0.5350904624963565,
+            "union_recall": 0.5310235153897775
+          },
+          "26": {
+            "rows": 285,
+            "hits_gained": 53,
+            "hits_lost": 72,
+            "native_recall": 0.47215039189637154,
+            "union_recall": 0.4704473000480272
+          },
+          "51": {
+            "rows": 623,
+            "hits_gained": 386,
+            "hits_lost": 424,
+            "native_recall": 0.36897111079720685,
+            "union_recall": 0.36861677750556693
+          }
+        }
+      },
+      "warm": {
+        "rows": 1280,
+        "native_recall": 0.4430188877692463,
+        "single_recall": 0.30109132619278994,
+        "union_recall": 0.4420080823603187,
+        "native_hits": 31926,
+        "new_hits": 421,
+        "lost_hits": 537,
+        "selected_new_slots": 32000,
+        "hidden_total": 85307,
+        "sizes": {
+          "1": {
+            "rows": 135,
+            "hits_gained": 2,
+            "hits_lost": 4,
+            "native_recall": 0.5615990593768372,
+            "union_recall": 0.5684303350970017
+          },
+          "11": {
+            "rows": 237,
+            "hits_gained": 21,
+            "hits_lost": 37,
+            "native_recall": 0.5350904624963565,
+            "union_recall": 0.5315082368208928
+          },
+          "26": {
+            "rows": 285,
+            "hits_gained": 42,
+            "hits_lost": 72,
+            "native_recall": 0.47215039189637154,
+            "union_recall": 0.4691854793408646
+          },
+          "51": {
+            "rows": 623,
+            "hits_gained": 356,
+            "hits_lost": 424,
+            "native_recall": 0.36897111079720685,
+            "union_recall": 0.36813312430885187
+          }
+        }
+      }
+    },
+    "fixed": {
+      "focused": {
+        "rows": 10000,
+        "native_recall": 0.41310989489437905,
+        "single_recall": 0.26486137670765436,
+        "union_recall": 0.41115569798754115,
+        "native_hits": 206541,
+        "new_hits": 2325,
+        "lost_hits": 3439,
+        "selected_new_slots": 223750,
+        "hidden_total": 587503,
+        "competition_mix_recall": 0.4151868689419515,
+        "sizes": {
+          "1": {
+            "rows": 1674,
+            "hits_gained": 31,
+            "hits_lost": 50,
+            "native_recall": 0.49220856801501967,
+            "union_recall": 0.48962849177902945
+          },
+          "11": {
+            "rows": 1822,
+            "hits_gained": 140,
+            "hits_lost": 192,
+            "native_recall": 0.47479085244164126,
+            "union_recall": 0.47309954437887436
+          },
+          "26": {
+            "rows": 2148,
+            "hits_gained": 308,
+            "hits_lost": 473,
+            "native_recall": 0.4373794728759787,
+            "union_recall": 0.43534419218078363
+          },
+          "51": {
+            "rows": 4356,
+            "hits_gained": 1846,
+            "hits_lost": 2724,
+            "native_recall": 0.34494530881551316,
+            "union_recall": 0.34316165977380264
+          }
+        }
+      },
+      "ordinary": {
+        "rows": 10000,
+        "native_recall": 0.41310989489437905,
+        "single_recall": 0.3053064483584814,
+        "union_recall": 0.4119002695174121,
+        "native_hits": 206541,
+        "new_hits": 2773,
+        "lost_hits": 3439,
+        "selected_new_slots": 223750,
+        "hidden_total": 587503,
+        "competition_mix_recall": 0.4159352614723369,
+        "sizes": {
+          "1": {
+            "rows": 1674,
+            "hits_gained": 37,
+            "hits_lost": 50,
+            "native_recall": 0.49220856801501967,
+            "union_recall": 0.4908040336803778
+          },
+          "11": {
+            "rows": 1822,
+            "hits_gained": 157,
+            "hits_lost": 192,
+            "native_recall": 0.47479085244164126,
+            "union_recall": 0.4735652987662917
+          },
+          "26": {
+            "rows": 2148,
+            "hits_gained": 351,
+            "hits_lost": 473,
+            "native_recall": 0.4373794728759787,
+            "union_recall": 0.43590662075239583
+          },
+          "51": {
+            "rows": 4356,
+            "hits_gained": 2228,
+            "hits_lost": 2724,
+            "native_recall": 0.34494530881551316,
+            "union_recall": 0.3439470493720934
+          }
+        }
+      },
+      "shuffled_misses": {
+        "rows": 10000,
+        "native_recall": 0.41310989489437905,
+        "single_recall": 0.3061054691333101,
+        "union_recall": 0.41189858024693965,
+        "native_hits": 206541,
+        "new_hits": 2792,
+        "lost_hits": 3439,
+        "selected_new_slots": 223750,
+        "hidden_total": 587503,
+        "competition_mix_recall": 0.41592933508393787,
+        "sizes": {
+          "1": {
+            "rows": 1674,
+            "hits_gained": 38,
+            "hits_lost": 50,
+            "native_recall": 0.49220856801501967,
+            "union_recall": 0.49091284064402346
+          },
+          "11": {
+            "rows": 1822,
+            "hits_gained": 153,
+            "hits_lost": 192,
+            "native_recall": 0.47479085244164126,
+            "union_recall": 0.4734250328610336
+          },
+          "26": {
+            "rows": 2148,
+            "hits_gained": 350,
+            "hits_lost": 473,
+            "native_recall": 0.4373794728759787,
+            "union_recall": 0.43587346132458776
+          },
+          "51": {
+            "rows": 4356,
+            "hits_gained": 2251,
+            "hits_lost": 2724,
+            "native_recall": 0.34494530881551316,
+            "union_recall": 0.3439763779690735
+          }
+        }
+      },
+      "warm": {
+        "rows": 10000,
+        "native_recall": 0.41310989489437905,
+        "single_recall": 0.29501745434921706,
+        "union_recall": 0.41160265800338747,
+        "native_hits": 206541,
+        "new_hits": 2582,
+        "lost_hits": 3439,
+        "selected_new_slots": 223750,
+        "hidden_total": 587503,
+        "competition_mix_recall": 0.4156299060196247,
+        "sizes": {
+          "1": {
+            "rows": 1674,
+            "hits_gained": 36,
+            "hits_lost": 50,
+            "native_recall": 0.49220856801501967,
+            "union_recall": 0.49056864083745805
+          },
+          "11": {
+            "rows": 1822,
+            "hits_gained": 149,
+            "hits_lost": 192,
+            "native_recall": 0.47479085244164126,
+            "union_recall": 0.473354920754315
+          },
+          "26": {
+            "rows": 2148,
+            "hits_gained": 332,
+            "hits_lost": 473,
+            "native_recall": 0.4373794728759787,
+            "union_recall": 0.435676386518893
+          },
+          "51": {
+            "rows": 4356,
+            "hits_gained": 2065,
+            "hits_lost": 2724,
+            "native_recall": 0.34494530881551316,
+            "union_recall": 0.3435558152927058
+          }
+        }
+      }
+    },
+    "reserve": {
+      "focused": {
+        "rows": 5000,
+        "native_recall": 0.4144296678340819,
+        "single_recall": 0.2590225043159694,
+        "union_recall": 0.4122933801652348,
+        "native_hits": 104847,
+        "new_hits": 1054,
+        "lost_hits": 1705,
+        "selected_new_slots": 111075,
+        "hidden_total": 293952,
+        "competition_mix_recall": 0.4186729788485003,
+        "sizes": {
+          "1": {
+            "rows": 826,
+            "hits_gained": 10,
+            "hits_lost": 28,
+            "native_recall": 0.47213862946308466,
+            "union_recall": 0.4688184595872247
+          },
+          "11": {
+            "rows": 930,
+            "hits_gained": 71,
+            "hits_lost": 92,
+            "native_recall": 0.4638175778340163,
+            "union_recall": 0.46238275123472844
+          },
+          "26": {
+            "rows": 1128,
+            "hits_gained": 197,
+            "hits_lost": 245,
+            "native_recall": 0.44310622929992405,
+            "union_recall": 0.4419373547643492
+          },
+          "51": {
+            "rows": 2116,
+            "hits_gained": 776,
+            "hits_lost": 1340,
+            "native_recall": 0.3549091007551759,
+            "union_recall": 0.35241094441618287
+          }
+        }
+      },
+      "ordinary": {
+        "rows": 5000,
+        "native_recall": 0.4144296678340819,
+        "single_recall": 0.3018525142978318,
+        "union_recall": 0.41276093689808674,
+        "native_hits": 104847,
+        "new_hits": 1261,
+        "lost_hits": 1705,
+        "selected_new_slots": 111075,
+        "hidden_total": 293952,
+        "competition_mix_recall": 0.4191285194205445,
+        "sizes": {
+          "1": {
+            "rows": 826,
+            "hits_gained": 11,
+            "hits_lost": 28,
+            "native_recall": 0.47213862946308466,
+            "union_recall": 0.4687036396479496
+          },
+          "11": {
+            "rows": 930,
+            "hits_gained": 83,
+            "hits_lost": 92,
+            "native_recall": 0.4638175778340163,
+            "union_recall": 0.4632419494324876
+          },
+          "26": {
+            "rows": 1128,
+            "hits_gained": 194,
+            "hits_lost": 245,
+            "native_recall": 0.44310622929992405,
+            "union_recall": 0.44183330285187356
+          },
+          "51": {
+            "rows": 2116,
+            "hits_gained": 973,
+            "hits_lost": 1340,
+            "native_recall": 0.3549091007551759,
+            "union_recall": 0.3532384213384219
+          }
+        }
+      },
+      "shuffled_misses": {
+        "rows": 5000,
+        "native_recall": 0.4144296678340819,
+        "single_recall": 0.3021925990657495,
+        "union_recall": 0.4128543850693826,
+        "native_hits": 104847,
+        "new_hits": 1271,
+        "lost_hits": 1705,
+        "selected_new_slots": 111075,
+        "hidden_total": 293952,
+        "competition_mix_recall": 0.4192355097127165,
+        "sizes": {
+          "1": {
+            "rows": 826,
+            "hits_gained": 12,
+            "hits_lost": 28,
+            "native_recall": 0.47213862946308466,
+            "union_recall": 0.4689270340904723
+          },
+          "11": {
+            "rows": 930,
+            "hits_gained": 89,
+            "hits_lost": 92,
+            "native_recall": 0.4638175778340163,
+            "union_recall": 0.4635341024618323
+          },
+          "26": {
+            "rows": 1128,
+            "hits_gained": 195,
+            "hits_lost": 245,
+            "native_recall": 0.44310622929992405,
+            "union_recall": 0.441876524283505
+          },
+          "51": {
+            "rows": 2116,
+            "hits_gained": 975,
+            "hits_lost": 1340,
+            "native_recall": 0.3549091007551759,
+            "union_recall": 0.35322058625089114
+          }
+        }
+      },
+      "warm": {
+        "rows": 5000,
+        "native_recall": 0.4144296678340819,
+        "single_recall": 0.29264422389914047,
+        "union_recall": 0.4127402537462211,
+        "native_hits": 104847,
+        "new_hits": 1225,
+        "lost_hits": 1705,
+        "selected_new_slots": 111075,
+        "hidden_total": 293952,
+        "competition_mix_recall": 0.4191726097318485,
+        "sizes": {
+          "1": {
+            "rows": 826,
+            "hits_gained": 10,
+            "hits_lost": 28,
+            "native_recall": 0.47213862946308466,
+            "union_recall": 0.4688722664206926
+          },
+          "11": {
+            "rows": 930,
+            "hits_gained": 81,
+            "hits_lost": 92,
+            "native_recall": 0.4638175778340163,
+            "union_recall": 0.46300463782206863
+          },
+          "26": {
+            "rows": 1128,
+            "hits_gained": 195,
+            "hits_lost": 245,
+            "native_recall": 0.44310622929992405,
+            "union_recall": 0.44186851206920874
+          },
+          "51": {
+            "rows": 2116,
+            "hits_gained": 939,
+            "hits_lost": 1340,
+            "native_recall": 0.3549091007551759,
+            "union_recall": 0.35320925419613525
+          }
+        }
+      }
+    }
+  },
+  "top50": {
+    "fixed": {
+      "scores": {
+        "r16": {
+          "ndcg": 0.25538944473387776,
+          "recall": 0.2057013524524984,
+          "score": 0.227868153103115
+        },
+        "r13": {
+          "ndcg": 0.255343117564343,
+          "recall": 0.20564297187423528,
+          "score": 0.2278138917706327
+        },
+        "focused": {
+          "ndcg": 0.25538944473387776,
+          "recall": 0.2057013524524984,
+          "score": 0.227868153103115
+        },
+        "ordinary": {
+          "ndcg": 0.25538944473387776,
+          "recall": 0.2057013524524984,
+          "score": 0.227868153103115
+        },
+        "shuffled_misses": {
+          "ndcg": 0.25538944473387776,
+          "recall": 0.2057013524524984,
+          "score": 0.227868153103115
+        },
+        "warm": {
+          "ndcg": 0.25538944473387776,
+          "recall": 0.2057013524524984,
+          "score": 0.227868153103115
+        }
+      },
+      "outside": {
+        "focused": {
+          "admitted": 0,
+          "gained_hits": 0,
+          "lost_hits": 0
+        },
+        "ordinary": {
+          "admitted": 0,
+          "gained_hits": 0,
+          "lost_hits": 0
+        },
+        "shuffled_misses": {
+          "admitted": 0,
+          "gained_hits": 0,
+          "lost_hits": 0
+        },
+        "warm": {
+          "admitted": 0,
+          "gained_hits": 0,
+          "lost_hits": 0
+        }
+      },
+      "paired_r16": {
+        "parent": {
+          "title_only": {
+            "ndcg": 0.1298564011339738,
+            "recall": 0.09268166515927614,
+            "score": 0.1081640340383659
+          },
+          "title_first_1": {
+            "ndcg": 0.24242436303426002,
+            "recall": 0.17339070952817195,
+            "score": 0.20217704978510284
+          },
+          "first_5": {
+            "ndcg": 0.23884840124609696,
+            "recall": 0.22858781066335637,
+            "score": 0.23360549195903668
+          },
+          "first_10": {
+            "ndcg": 0.2496615136086456,
+            "recall": 0.2031964752908468,
+            "score": 0.22404524519634209
+          },
+          "title_first_10": {
+            "ndcg": 0.2570179677478797,
+            "recall": 0.20672469409084074,
+            "score": 0.22914415744225033
+          },
+          "title_random_25": {
+            "ndcg": 0.41203602211108126,
+            "recall": 0.3275626378341327,
+            "score": 0.3649752591368583
+          },
+          "overall": {
+            "ndcg": 0.25538944473387776,
+            "recall": 0.2057013524524984,
+            "score": 0.227868153103115
+          }
+        },
+        "challenger": {
+          "title_only": {
+            "ndcg": 0.1298564011339738,
+            "recall": 0.09268166515927614,
+            "score": 0.1081640340383659
+          },
+          "title_first_1": {
+            "ndcg": 0.24242436303426002,
+            "recall": 0.17339070952817195,
+            "score": 0.20217704978510284
+          },
+          "first_5": {
+            "ndcg": 0.23884840124609696,
+            "recall": 0.22858781066335637,
+            "score": 0.23360549195903668
+          },
+          "first_10": {
+            "ndcg": 0.2496615136086456,
+            "recall": 0.2031964752908468,
+            "score": 0.22404524519634209
+          },
+          "title_first_10": {
+            "ndcg": 0.2570179677478797,
+            "recall": 0.20672469409084074,
+            "score": 0.22914415744225033
+          },
+          "title_random_25": {
+            "ndcg": 0.41203602211108126,
+            "recall": 0.3275626378341327,
+            "score": 0.3649752591368583
+          },
+          "overall": {
+            "ndcg": 0.25538944473387776,
+            "recall": 0.2057013524524984,
+            "score": 0.227868153103115
+          }
+        },
+        "changed_lists": 0,
+        "score_difference": 0.0,
+        "paired_bootstrap_95pct": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_draws": 500,
+        "bootstrap_seed": 13817
+      }
+    },
+    "reserve": {
+      "scores": {
+        "r16": {
+          "ndcg": 0.25225959348185084,
+          "recall": 0.20308721848545097,
+          "score": 0.2250183720630882
+        },
+        "r13": {
+          "ndcg": 0.25224021106071876,
+          "recall": 0.20309730702515003,
+          "score": 0.22501685257671422
+        },
+        "focused": {
+          "ndcg": 0.25225959348185084,
+          "recall": 0.20308721848545097,
+          "score": 0.2250183720630882
+        },
+        "ordinary": {
+          "ndcg": 0.25225959348185084,
+          "recall": 0.20308721848545097,
+          "score": 0.2250183720630882
+        },
+        "shuffled_misses": {
+          "ndcg": 0.25225959348185084,
+          "recall": 0.20308721848545097,
+          "score": 0.2250183720630882
+        },
+        "warm": {
+          "ndcg": 0.25225959348185084,
+          "recall": 0.20308721848545097,
+          "score": 0.2250183720630882
+        }
+      },
+      "outside": {
+        "focused": {
+          "admitted": 0,
+          "gained_hits": 0,
+          "lost_hits": 0
+        },
+        "ordinary": {
+          "admitted": 0,
+          "gained_hits": 0,
+          "lost_hits": 0
+        },
+        "shuffled_misses": {
+          "admitted": 0,
+          "gained_hits": 0,
+          "lost_hits": 0
+        },
+        "warm": {
+          "admitted": 0,
+          "gained_hits": 0,
+          "lost_hits": 0
+        }
+      },
+      "paired_r16": {
+        "parent": {
+          "title_only": {
+            "ndcg": 0.13506569350103473,
+            "recall": 0.09364125156824382,
+            "score": 0.11060198088465163
+          },
+          "title_first_1": {
+            "ndcg": 0.23682553490871106,
+            "recall": 0.17307277195855525,
+            "score": 0.1999913203373685
+          },
+          "first_5": {
+            "ndcg": 0.22685449081505837,
+            "recall": 0.21928836929831996,
+            "score": 0.22300727325858252
+          },
+          "first_10": {
+            "ndcg": 0.2766917699648213,
+            "recall": 0.21358506557734602,
+            "score": 0.24107698160895677
+          },
+          "title_first_10": {
+            "ndcg": 0.2470243758012043,
+            "recall": 0.19945694761744137,
+            "score": 0.22070678167298383
+          },
+          "title_random_25": {
+            "ndcg": 0.41529614185669744,
+            "recall": 0.3360179299880397,
+            "score": 0.37147434115288297
+          },
+          "overall": {
+            "ndcg": 0.25225959348185084,
+            "recall": 0.20308721848545097,
+            "score": 0.2250183720630882
+          }
+        },
+        "challenger": {
+          "title_only": {
+            "ndcg": 0.13506569350103473,
+            "recall": 0.09364125156824382,
+            "score": 0.11060198088465163
+          },
+          "title_first_1": {
+            "ndcg": 0.23682553490871106,
+            "recall": 0.17307277195855525,
+            "score": 0.1999913203373685
+          },
+          "first_5": {
+            "ndcg": 0.22685449081505837,
+            "recall": 0.21928836929831996,
+            "score": 0.22300727325858252
+          },
+          "first_10": {
+            "ndcg": 0.2766917699648213,
+            "recall": 0.21358506557734602,
+            "score": 0.24107698160895677
+          },
+          "title_first_10": {
+            "ndcg": 0.2470243758012043,
+            "recall": 0.19945694761744137,
+            "score": 0.22070678167298383
+          },
+          "title_random_25": {
+            "ndcg": 0.41529614185669744,
+            "recall": 0.3360179299880397,
+            "score": 0.37147434115288297
+          },
+          "overall": {
+            "ndcg": 0.25225959348185084,
+            "recall": 0.20308721848545097,
+            "score": 0.2250183720630882
+          }
+        },
+        "changed_lists": 0,
+        "score_difference": 0.0,
+        "paired_bootstrap_95pct": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_draws": 500,
+        "bootstrap_seed": 13817
+      }
+    }
+  },
+  "selected_slots": 0,
+  "diagnostic_slots": 25,
+  "retrieval_grid": {
+    "0": [
+      0.40671280687101496,
+      0.41831715636526906
+    ],
+    "10": [
+      0.40660580436938765,
+      0.41809658663169613
+    ],
+    "25": [
+      0.4046546603840802,
+      0.4166066179250222
+    ],
+    "50": [
+      0.4015138808701186,
+      0.41361972281076925
+    ],
+    "100": [
+      0.39380204425919485,
+      0.4056650323516179
+    ]
+  },
+  "selected_admission_weight": 0.0,
+  "reported_admission_weight": 1.0,
+  "confirmed": false,
+  "fit_candidate_hits": 1439,
+  "admission_grid": {
+    "focused": {
+      "0.0": [
+        0.22227250472498797,
+        0.2325191319606176
+      ],
+      "0.5": [
+        0.22227250472498797,
+        0.2325191319606176
+      ],
+      "1.0": [
+        0.22227250472498797,
+        0.2325191319606176
+      ],
+      "1.5": [
+        0.22227236264666464,
+        0.23250213001456685
+      ],
+      "2.5": [
+        0.22223911904764146,
+        0.23237178720308452
+      ]
+    },
+    "ordinary": {
+      "0.0": [
+        0.22227250472498797,
+        0.2325191319606176
+      ],
+      "0.5": [
+        0.22227250472498797,
+        0.2325191319606176
+      ],
+      "1.0": [
+        0.22227953928977048,
+        0.2325191319606176
+      ],
+      "1.5": [
+        0.22227957178171937,
+        0.2325191319606176
+      ],
+      "2.5": [
+        0.22223809842427011,
+        0.2324579012573221
+      ]
+    },
+    "shuffled_misses": {
+      "0.0": [
+        0.22227250472498797,
+        0.2325191319606176
+      ],
+      "0.5": [
+        0.22227250472498797,
+        0.2325191319606176
+      ],
+      "1.0": [
+        0.22227953928977048,
+        0.2325191319606176
+      ],
+      "1.5": [
+        0.22227968424201042,
+        0.2325191319606176
+      ],
+      "2.5": [
+        0.22225286559423446,
+        0.23245795170995665
+      ]
+    },
+    "warm": {
+      "0.0": [
+        0.22227250472498797,
+        0.2325191319606176
+      ],
+      "0.5": [
+        0.22227250472498797,
+        0.2325191319606176
+      ],
+      "1.0": [
+        0.22227953928977048,
+        0.2325191319606176
+      ],
+      "1.5": [
+        0.2222867409164027,
+        0.23250213001456685
+      ],
+      "2.5": [
+        0.22225358297274786,
+        0.23249156937444276
+      ]
+    }
+  },
+  "qualified": false
+}

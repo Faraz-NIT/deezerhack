@@ -1,0 +1,147 @@
+{
+  "training": {
+    "donors_for_popularity": 160000,
+    "supervised_donors": 20000,
+    "tuning_playlists": 2000,
+    "independent_playlists": 4000,
+    "frequency_catalog": 2760871,
+    "roster_sha256": "96d6c17cfb1781e921ed2f50c69f753bef0f20fba65afd364bb0896e7b9fe777",
+    "initial_rng": 7310841,
+    "seeded_scenarios_only": true,
+    "catalog_index": "tracks observed in the disjoint 160k popularity donors",
+    "features": "popularity; artist and album support, frequency & rank; 32 collaborative / 16 audio dimensions; seed affinity; occurrence in final seed"
+  },
+  "supervised_candidates": 2866607,
+  "positive_candidates": 93699,
+  "model_sha256": "6a550ae2426ce6b80914b224bf6a3fdb98f3281b2dd86a47df4f912513b6a93a",
+  "tuning": {
+    "popularity": {
+      "evaluated": 2000,
+      "long_hidden": 828,
+      "recall50": 0.07434669836300227,
+      "recall100": 0.09936799097374678,
+      "hits50": 5599,
+      "hits100": 7625,
+      "pool_oracle_recall": 0.117893554307239,
+      "long_recall50": 0.04681606715444669,
+      "long_recall100": 0.06298121753097793,
+      "hits100_outside_parent": 0
+    },
+    "trees_48": {
+      "evaluated": 2000,
+      "long_hidden": 828,
+      "recall50": 0.09068977469104415,
+      "recall100": 0.10955289461018305,
+      "hits50": 6814,
+      "hits100": 8371,
+      "pool_oracle_recall": 0.117893554307239,
+      "long_recall50": 0.05607531391624157,
+      "long_recall100": 0.06967749920032439,
+      "hits100_outside_parent": 0
+    },
+    "trees_96": {
+      "evaluated": 2000,
+      "long_hidden": 828,
+      "recall50": 0.09260050283177168,
+      "recall100": 0.10935117778226934,
+      "hits50": 6895,
+      "hits100": 8405,
+      "pool_oracle_recall": 0.117893554307239,
+      "long_recall50": 0.05675332403066347,
+      "long_recall100": 0.06994536400461122,
+      "hits100_outside_parent": 0
+    },
+    "trees_128": {
+      "evaluated": 2000,
+      "long_hidden": 828,
+      "recall50": 0.09234364797874017,
+      "recall100": 0.10955644938643462,
+      "hits50": 6902,
+      "hits100": 8424,
+      "pool_oracle_recall": 0.117893554307239,
+      "long_recall50": 0.05684979810930306,
+      "long_recall100": 0.07013306091152434,
+      "hits100_outside_parent": 0
+    }
+  },
+  "selected_trees": 128,
+  "untouched_donors": {
+    "popularity": {
+      "evaluated": 4000,
+      "long_hidden": 1756,
+      "recall50": 0.06817060566118414,
+      "recall100": 0.09238378575531726,
+      "hits50": 10812,
+      "hits100": 14903,
+      "pool_oracle_recall": 0.11116152110575504,
+      "long_recall50": 0.04240448624612309,
+      "long_recall100": 0.05909421014148136,
+      "hits100_outside_parent": 0
+    },
+    "trees_128": {
+      "evaluated": 4000,
+      "long_hidden": 1756,
+      "recall50": 0.08683324645237821,
+      "recall100": 0.104143516243544,
+      "hits50": 13389,
+      "hits100": 16476,
+      "pool_oracle_recall": 0.11116152110575504,
+      "long_recall50": 0.05172844268599742,
+      "long_recall100": 0.06454835404923975,
+      "hits100_outside_parent": 0
+    }
+  },
+  "fixed": {
+    "popularity": {
+      "evaluated": 8955,
+      "long_hidden": 3825,
+      "recall50": 0.07031575143231882,
+      "recall100": 0.09725501531998025,
+      "hits50": 25168,
+      "hits100": 34746,
+      "pool_oracle_recall": 0.11660366898565794,
+      "long_recall50": 0.044930004915059,
+      "long_recall100": 0.06206113323914178,
+      "hits100_outside_parent": 13373
+    },
+    "trees_128": {
+      "evaluated": 8955,
+      "long_hidden": 3825,
+      "recall50": 0.09052853951280322,
+      "recall100": 0.10777984830914987,
+      "hits50": 30979,
+      "hits100": 38253,
+      "pool_oracle_recall": 0.11660366898565794,
+      "long_recall50": 0.05467345275185714,
+      "long_recall100": 0.06827952190787817,
+      "hits100_outside_parent": 14599
+    }
+  },
+  "reserve": {
+    "popularity": {
+      "evaluated": 4444,
+      "long_hidden": 1827,
+      "recall50": 0.0693098130774739,
+      "recall100": 0.0951111204837504,
+      "hits50": 12244,
+      "hits100": 17273,
+      "pool_oracle_recall": 0.11490148793493457,
+      "long_recall50": 0.04380587278724935,
+      "long_recall100": 0.062393290575936566,
+      "hits100_outside_parent": 6609
+    },
+    "trees_128": {
+      "evaluated": 4444,
+      "long_hidden": 1827,
+      "recall50": 0.08874758833043395,
+      "recall100": 0.10679552082079098,
+      "hits50": 15548,
+      "hits100": 19369,
+      "pool_oracle_recall": 0.11490148793493457,
+      "long_recall50": 0.05532183123555413,
+      "long_recall100": 0.07016952826632893,
+      "hits100_outside_parent": 7400
+    }
+  },
+  "seconds": 48.62624071299797
+}

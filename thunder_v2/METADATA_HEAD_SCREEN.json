@@ -1,0 +1,328 @@
+{
+  "presets": {
+    "baseline": {
+      "duplicate_version": 0,
+      "visible_version": 0,
+      "album": 0,
+      "artist": 0
+    },
+    "version_mild": {
+      "duplicate_version": 0.18,
+      "visible_version": 0.28,
+      "album": 0,
+      "artist": 0
+    },
+    "version_strong": {
+      "duplicate_version": 0.35,
+      "visible_version": 0.48,
+      "album": 0,
+      "artist": 0
+    },
+    "continuation": {
+      "duplicate_version": 0,
+      "visible_version": 0,
+      "album": 0.16,
+      "artist": 0.07
+    },
+    "combined": {
+      "duplicate_version": 0.18,
+      "visible_version": 0.28,
+      "album": 0.16,
+      "artist": 0.07
+    }
+  },
+  "has_song_title_key": true,
+  "has_same_artist_lyrics_key": true,
+  "validation": {
+    "baseline": {
+      "title_only": {
+        "playlists": 1045,
+        "ndcg_at_50": 0.12702160803346602,
+        "recall_at_50": 0.09108167260228274,
+        "score": 0.10609047679194142,
+        "changed_order_fraction": 0.0,
+        "mean_tracks_replaced": 0.0
+      },
+      "title_first_1": {
+        "playlists": 939,
+        "ndcg_at_50": 0.23657652010872857,
+        "recall_at_50": 0.16836448806724214,
+        "score": 0.1967253693378883,
+        "changed_order_fraction": 0.0,
+        "mean_tracks_replaced": 0.0
+      },
+      "first_5": {
+        "playlists": 1386,
+        "ndcg_at_50": 0.23541983317155388,
+        "recall_at_50": 0.22572548893491817,
+        "score": 0.2304707622524306,
+        "changed_order_fraction": 0.0,
+        "mean_tracks_replaced": 0.0
+      },
+      "first_10": {
+        "playlists": 922,
+        "ndcg_at_50": 0.24785757350063312,
+        "recall_at_50": 0.20115132697170332,
+        "score": 0.22207524063367426,
+        "changed_order_fraction": 0.0,
+        "mean_tracks_replaced": 0.0
+      },
+      "title_first_10": {
+        "playlists": 4993,
+        "ndcg_at_50": 0.2501941593553735,
+        "recall_at_50": 0.2005447125932269,
+        "score": 0.22263496185009643,
+        "changed_order_fraction": 0.0,
+        "mean_tracks_replaced": 0.0
+      },
+      "title_random_25": {
+        "playlists": 715,
+        "ndcg_at_50": 0.4049983191358669,
+        "recall_at_50": 0.3232848008607253,
+        "score": 0.3595574230834846,
+        "changed_order_fraction": 0.0,
+        "mean_tracks_replaced": 0.0
+      },
+      "overall": {
+        "playlists": 10000,
+        "ndcg_at_50": 0.24990200188652092,
+        "recall_at_50": 0.20104193830157907,
+        "score": 0.2228249605644681,
+        "changed_order_fraction": 0.0,
+        "mean_tracks_replaced": 0.0
+      }
+    },
+    "version_mild": {
+      "title_only": {
+        "playlists": 1045,
+        "ndcg_at_50": 0.12698131333168702,
+        "recall_at_50": 0.09092725514274146,
+        "score": 0.10597162246947298,
+        "changed_order_fraction": 0.6602870813397129,
+        "mean_tracks_replaced": 0.3703349282296651
+      },
+      "title_first_1": {
+        "playlists": 939,
+        "ndcg_at_50": 0.2365889814593451,
+        "recall_at_50": 0.1684072349626438,
+        "score": 0.1967588563769845,
+        "changed_order_fraction": 0.7305644302449414,
+        "mean_tracks_replaced": 0.45154419595314166
+      },
+      "first_5": {
+        "playlists": 1386,
+        "ndcg_at_50": 0.23521358865448508,
+        "recall_at_50": 0.22500670832689765,
+        "score": 0.22999696312363455,
+        "changed_order_fraction": 0.7337662337662337,
+        "mean_tracks_replaced": 0.48124098124098125
+      },
+      "first_10": {
+        "playlists": 922,
+        "ndcg_at_50": 0.2475928445096877,
+        "recall_at_50": 0.20050787754823268,
+        "score": 0.22157659340811944,
+        "changed_order_fraction": 0.6854663774403471,
+        "mean_tracks_replaced": 0.4067245119305857
+      },
+      "title_first_10": {
+        "playlists": 4993,
+        "ndcg_at_50": 0.25020719154380994,
+        "recall_at_50": 0.20041023918567882,
+        "score": 0.2225572278550527,
+        "changed_order_fraction": 0.6765471660324455,
+        "mean_tracks_replaced": 0.4189865812136992
+      },
+      "title_random_25": {
+        "playlists": 715,
+        "ndcg_at_50": 0.4053169110036715,
+        "recall_at_50": 0.32338346935191076,
+        "score": 0.3597439836746834,
+        "changed_order_fraction": 0.7538461538461538,
+        "mean_tracks_replaced": 0.5230769230769231
+      },
+      "overall": {
+        "playlists": 10000,
+        "ndcg_at_50": 0.24988859807494895,
+        "recall_at_50": 0.20083374972046164,
+        "score": 0.22269170547740477,
+        "changed_order_fraction": 0.6944561533368305,
+        "mean_tracks_replaced": 0.43250030074068707
+      }
+    },
+    "version_strong": {
+      "title_only": {
+        "playlists": 1045,
+        "ndcg_at_50": 0.12684440796629431,
+        "recall_at_50": 0.09071746376972106,
+        "score": 0.10578143028649309,
+        "changed_order_fraction": 0.6660287081339713,
+        "mean_tracks_replaced": 0.6564593301435406
+      },
+      "title_first_1": {
+        "playlists": 939,
+        "ndcg_at_50": 0.2364015785765817,
+        "recall_at_50": 0.16812786864933316,
+        "score": 0.19650333899734018,
+        "changed_order_fraction": 0.7337593184238551,
+        "mean_tracks_replaced": 0.7784877529286475
+      },
+      "first_5": {
+        "playlists": 1386,
+        "ndcg_at_50": 0.2349883740454976,
+        "recall_at_50": 0.22452254184046086,
+        "score": 0.22963627291340047,
+        "changed_order_fraction": 0.740981240981241,
+        "mean_tracks_replaced": 0.8282828282828283
+      },
+      "first_10": {
+        "playlists": 922,
+        "ndcg_at_50": 0.24729479420933834,
+        "recall_at_50": 0.20011877303111023,
+        "score": 0.22121962505194714,
+        "changed_order_fraction": 0.6887201735357917,
+        "mean_tracks_replaced": 0.735357917570499
+      },
+      "title_first_10": {
+        "playlists": 4993,
+        "ndcg_at_50": 0.2501323991835335,
+        "recall_at_50": 0.20019815093146914,
+        "score": 0.2223968318014233,
+        "changed_order_fraction": 0.6795513719206889,
+        "mean_tracks_replaced": 0.7388343681153615
+      },
+      "title_random_25": {
+        "playlists": 715,
+        "ndcg_at_50": 0.40446630476416817,
+        "recall_at_50": 0.3212388558952468,
+        "score": 0.35808011306514304,
+        "changed_order_fraction": 0.7552447552447552,
+        "mean_tracks_replaced": 0.9258741258741259
+      },
+      "overall": {
+        "playlists": 10000,
+        "ndcg_at_50": 0.2496825125105816,
+        "recall_at_50": 0.20038064721612414,
+        "score": 0.22233121007144024,
+        "changed_order_fraction": 0.6980494098534948,
+        "mean_tracks_replaced": 0.7614272160466398
+      }
+    },
+    "continuation": {
+      "title_only": {
+        "playlists": 1045,
+        "ndcg_at_50": 0.12702160803346602,
+        "recall_at_50": 0.09108167260228274,
+        "score": 0.10609047679194142,
+        "changed_order_fraction": 0.0,
+        "mean_tracks_replaced": 0.0
+      },
+      "title_first_1": {
+        "playlists": 939,
+        "ndcg_at_50": 0.23657652010872857,
+        "recall_at_50": 0.16836448806724214,
+        "score": 0.1967253693378883,
+        "changed_order_fraction": 0.0,
+        "mean_tracks_replaced": 0.0
+      },
+      "first_5": {
+        "playlists": 1386,
+        "ndcg_at_50": 0.2354271448945469,
+        "recall_at_50": 0.22577920303967447,
+        "score": 0.2305022616716567,
+        "changed_order_fraction": 0.47835497835497837,
+        "mean_tracks_replaced": 0.1847041847041847
+      },
+      "first_10": {
+        "playlists": 922,
+        "ndcg_at_50": 0.248017419207784,
+        "recall_at_50": 0.20109036836884864,
+        "score": 0.22210220160906588,
+        "changed_order_fraction": 0.4804772234273319,
+        "mean_tracks_replaced": 0.15509761388286333
+      },
+      "title_first_10": {
+        "playlists": 4993,
+        "ndcg_at_50": 0.2502082069531781,
+        "recall_at_50": 0.20053753005318917,
+        "score": 0.22263609703582143,
+        "changed_order_fraction": 0.47286200680953333,
+        "mean_tracks_replaced": 0.1806529140797116
+      },
+      "title_random_25": {
+        "playlists": 715,
+        "ndcg_at_50": 0.4044811088262686,
+        "recall_at_50": 0.3225562058158045,
+        "score": 0.3589028765359087,
+        "changed_order_fraction": 0.26153846153846155,
+        "mean_tracks_replaced": 0.07692307692307693
+      },
+      "overall": {
+        "playlists": 10000,
+        "ndcg_at_50": 0.2498757154100122,
+        "recall_at_50": 0.20096631358761594,
+        "score": 0.222768056884826,
+        "changed_order_fraction": 0.3600637030674632,
+        "mean_tracks_replaced": 0.13257443317968196
+      }
+    },
+    "combined": {
+      "title_only": {
+        "playlists": 1045,
+        "ndcg_at_50": 0.12698131333168702,
+        "recall_at_50": 0.09092725514274146,
+        "score": 0.10597162246947298,
+        "changed_order_fraction": 0.6602870813397129,
+        "mean_tracks_replaced": 0.3703349282296651
+      },
+      "title_first_1": {
+        "playlists": 939,
+        "ndcg_at_50": 0.2365889814593451,
+        "recall_at_50": 0.1684072349626438,
+        "score": 0.1967588563769845,
+        "changed_order_fraction": 0.7305644302449414,
+        "mean_tracks_replaced": 0.45154419595314166
+      },
+      "first_5": {
+        "playlists": 1386,
+        "ndcg_at_50": 0.23520552821980026,
+        "recall_at_50": 0.22531023499450126,
+        "score": 0.23015156947161003,
+        "changed_order_fraction": 0.8275613275613276,
+        "mean_tracks_replaced": 0.5634920634920635
+      },
+      "first_10": {
+        "playlists": 922,
+        "ndcg_at_50": 0.2477198155255856,
+        "recall_at_50": 0.20038325379615846,
+        "score": 0.22155127274546207,
+        "changed_order_fraction": 0.8058568329718004,
+        "mean_tracks_replaced": 0.48590021691973967
+      },
+      "title_first_10": {
+        "playlists": 4993,
+        "ndcg_at_50": 0.25026136159246687,
+        "recall_at_50": 0.2004512747931377,
+        "score": 0.2226039605405983,
+        "changed_order_fraction": 0.8061285800120168,
+        "mean_tracks_replaced": 0.516723412777889
+      },
+      "title_random_25": {
+        "playlists": 715,
+        "ndcg_at_50": 0.40486969056643296,
+        "recall_at_50": 0.32311009152776227,
+        "score": 0.3593986701093037,
+        "changed_order_fraction": 0.7986013986013986,
+        "mean_tracks_replaced": 0.5454545454545454
+      },
+      "overall": {
+        "playlists": 10000,
+        "ndcg_at_50": 0.24988426186867468,
+        "recall_at_50": 0.20084548683180303,
+        "score": 0.222697198803533,
+        "changed_order_fraction": 0.7855510050267324,
+        "mean_tracks_replaced": 0.5000643481094579
+      }
+    }
+  }
+}

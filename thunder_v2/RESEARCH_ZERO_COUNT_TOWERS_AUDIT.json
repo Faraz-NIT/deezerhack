@@ -1,0 +1,74 @@
+{
+  "panels": {
+    "development": {
+      "rank_sha256": "7133318937e5ca4e7fb4113cfab494ec7e191063e04ff1544bd80c92aece0bed",
+      "checks": {
+        "joint": {
+          "score": 0.22518189678495432,
+          "admitted": 853,
+          "new_hits": 106,
+          "lost_hits": 83
+        },
+        "native": {
+          "score": 0.22501947833071728,
+          "admitted": 1126,
+          "new_hits": 121,
+          "lost_hits": 111
+        },
+        "shuffled": {
+          "score": 0.22511460790879798,
+          "admitted": 0,
+          "new_hits": 0,
+          "lost_hits": 0
+        }
+      }
+    },
+    "fixed": {
+      "rank_sha256": "4153e5cc4c17673682f9ac22a32e50a0dd006843bf95f703202831a905123a6d",
+      "checks": {
+        "joint": {
+          "score": 0.22773630119447094,
+          "admitted": 1630,
+          "new_hits": 180,
+          "lost_hits": 183
+        },
+        "native": {
+          "score": 0.22753286231167147,
+          "admitted": 2185,
+          "new_hits": 187,
+          "lost_hits": 220
+        },
+        "shuffled": {
+          "score": 0.2278138917706327,
+          "admitted": 0,
+          "new_hits": 0,
+          "lost_hits": 0
+        }
+      }
+    },
+    "reserve": {
+      "rank_sha256": "712109c35413720a6eb6aacb550d2f3d3ca410a1165fa7fb4ee8eb08e1f2deaa",
+      "checks": {
+        "joint": {
+          "score": 0.22507948960364574,
+          "admitted": 861,
+          "new_hits": 98,
+          "lost_hits": 68
+        },
+        "native": {
+          "score": 0.22495837630880247,
+          "admitted": 1159,
+          "new_hits": 96,
+          "lost_hits": 87
+        },
+        "shuffled": {
+          "score": 0.2250168525767142,
+          "admitted": 0,
+          "new_hits": 0,
+          "lost_hits": 0
+        }
+      }
+    }
+  },
+  "admission_model_sha256": "f51b20d6b3222dd5eb7f31e08ea2ecf58e4b67bc3df2acfd0731a64738490771"
+}

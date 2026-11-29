@@ -1,0 +1,111 @@
+{
+  "metadata_count": 8249131,
+  "catalog_count_including_playlist_only_ids": 8315750,
+  "complete": true,
+  "source_heads": "/home/ubuntu/dz/experiment_parallel/research_next/plain_interest_heads",
+  "files": {
+    "development_60000_65000.npz": {
+      "removed_prediction_rows": 31,
+      "affected_playlists": 16,
+      "reranked_playlists": 16,
+      "source_metrics": {
+        "ndcg": 0.25427007296905546,
+        "recall": 0.2017049251479815,
+        "score": 0.2249576237617789
+      },
+      "metrics": {
+        "ndcg": 0.2542534501732467,
+        "recall": 0.20168576165295082,
+        "score": 0.22493919988013375
+      },
+      "selection": {
+        "ndcg": 0.25077904117359345,
+        "recall": 0.19969012425808458,
+        "score": 0.22233751713189545
+      },
+      "confirmation": {
+        "ndcg": 0.2607178258954449,
+        "recall": 0.2092610533457727,
+        "score": 0.23217250511761198
+      },
+      "rows": [
+        60000,
+        65000
+      ],
+      "sha256": "ab50a237003ac14b2ee3a0c9b4dd5f56dd4278db664c15167590eeceda5a1783"
+    },
+    "validation.npz": {
+      "removed_prediction_rows": 40,
+      "affected_playlists": 32,
+      "reranked_playlists": 32,
+      "source_metrics": {
+        "ndcg": 0.2550365226048772,
+        "recall": 0.20555901362880943,
+        "score": 0.2276403130376056
+      },
+      "metrics": {
+        "ndcg": 0.2550361564331524,
+        "recall": 0.2055596110151863,
+        "score": 0.2276405334840039
+      },
+      "rows": [
+        0,
+        10000
+      ],
+      "sha256": "1824bdf5d8d463c7dc5b5613db3a4f012cdb231f57f8fc3596ce7723b5672b66"
+    },
+    "test.npz": {
+      "removed_prediction_rows": 25,
+      "affected_playlists": 14,
+      "reranked_playlists": 14,
+      "rows": [
+        0,
+        7000
+      ],
+      "sha256": "44db0c5ea87624b6e69960525ef285a4e587e76befd88abe92fa3075d5e29388"
+    },
+    "development_70000_80000.npz": {
+      "removed_prediction_rows": 40,
+      "affected_playlists": 27,
+      "reranked_playlists": 27,
+      "source_metrics": {
+        "ndcg": 0.25224213659356365,
+        "recall": 0.20170192777319937,
+        "score": 0.22415856582473528
+      },
+      "metrics": {
+        "ndcg": 0.25219331751711566,
+        "recall": 0.20163937133769466,
+        "score": 0.22410065757069064
+      },
+      "rows": [
+        70000,
+        80000
+      ],
+      "sha256": "8c577bf8ce4c2ce63f1f30b5919ce2d0d0a63b9822a49ee131efdbfb2f3f12db"
+    },
+    "reserve_65000_70000.npz": {
+      "removed_prediction_rows": 25,
+      "affected_playlists": 13,
+      "reranked_playlists": 13,
+      "source_metrics": {
+        "ndcg": 0.2521604743187622,
+        "recall": 0.20306040600387387,
+        "score": 0.22496247648836654
+      },
+      "metrics": {
+        "ndcg": 0.25216279364310007,
+        "recall": 0.2030580076735375,
+        "score": 0.22496192765561063
+      },
+      "rows": [
+        65000,
+        70000
+      ],
+      "sha256": "f972909c2b775e1f74c7ec0f579c4ac416fb222d1fe7a736a9fd9a38c2b69b81"
+    }
+  },
+  "validation_score": 0.2276405334840039,
+  "test_sha256": "3e3b567668dc1f6107282b3afac160c7f918f06c13ff131e17ffa7612267e1d1",
+  "source_manifest_sha256": "e9b1d165d7557e11062f02d83f2402a857f8f4f29230ebd10e3cbe7d9dce9d89"
+}

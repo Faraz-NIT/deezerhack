@@ -1,0 +1,95 @@
+{
+  "confirmation": {
+    "parent": {
+      "harmonic": 0.2325191319606176,
+      "title_ndcg": 0.1394353314032876,
+      "title_recall": 0.0998499817318825,
+      "gained": 0,
+      "displaced": 0
+    },
+    "frozen": {
+      "harmonic": 0.2325191319606176,
+      "title_ndcg": 0.1394353314032876,
+      "title_recall": 0.0998499817318825,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ]
+    },
+    "adapted": {
+      "harmonic": 0.2325191319606176,
+      "title_ndcg": 0.1394353314032876,
+      "title_recall": 0.0998499817318825,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "fixed": {
+    "parent": {
+      "harmonic": 0.227868153103115,
+      "title_ndcg": 0.12985640113397384,
+      "title_recall": 0.0926816651592761,
+      "gained": 0,
+      "displaced": 0
+    },
+    "frozen": {
+      "harmonic": 0.227868153103115,
+      "title_ndcg": 0.12985640113397384,
+      "title_recall": 0.0926816651592761,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ]
+    },
+    "adapted": {
+      "harmonic": 0.227868153103115,
+      "title_ndcg": 0.12985640113397384,
+      "title_recall": 0.0926816651592761,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "reserve": {
+    "parent": {
+      "harmonic": 0.2250183720630882,
+      "title_ndcg": 0.13506569350103476,
+      "title_recall": 0.09364125156824374,
+      "gained": 0,
+      "displaced": 0
+    },
+    "frozen": {
+      "harmonic": 0.2250183720630882,
+      "title_ndcg": 0.13506569350103476,
+      "title_recall": 0.09364125156824374,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ]
+    },
+    "adapted": {
+      "harmonic": 0.2250183720630882,
+      "title_ndcg": 0.13506569350103476,
+      "title_recall": 0.09364125156824374,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

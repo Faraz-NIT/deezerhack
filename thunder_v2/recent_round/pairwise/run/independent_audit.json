@@ -1,0 +1,200 @@
+{
+  "fixed": {
+    "pair_locked": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0,
+      "paired_delta_vs_parent": [
+        0.0,
+        0.0
+      ],
+      "paired_delta_vs_item_matched": [
+        0.0,
+        0.0
+      ]
+    },
+    "item_active20": {
+      "harmonic": 0.22775514951272705,
+      "ndcg": 0.2553008552324289,
+      "recall": 0.2055746559493422,
+      "swaps": 1001,
+      "gained": 53,
+      "displaced": 103
+    },
+    "pair_active20": {
+      "harmonic": 0.22781385172067997,
+      "ndcg": 0.25532468591680507,
+      "recall": 0.2056548629919452,
+      "swaps": 929,
+      "gained": 28,
+      "displaced": 75,
+      "paired_delta_vs_parent": [
+        -0.00011773385386897733,
+        6.0354886627138275e-06
+      ],
+      "paired_delta_vs_item_active20": [
+        -1.698731597814806e-05,
+        0.00014094303795478128
+      ]
+    },
+    "item_matched": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0
+    },
+    "parent": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0
+    },
+    "item_locked": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0
+    }
+  },
+  "confirmation": {
+    "pair_locked": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0,
+      "paired_delta_vs_parent": [
+        0.0,
+        0.0
+      ],
+      "paired_delta_vs_item_matched": [
+        0.0,
+        0.0
+      ]
+    },
+    "item_active20": {
+      "harmonic": 0.23243354524760534,
+      "ndcg": 0.26121927147022084,
+      "recall": 0.20936232767660298,
+      "swaps": 160,
+      "gained": 7,
+      "displaced": 15
+    },
+    "pair_active20": {
+      "harmonic": 0.23241619166839678,
+      "ndcg": 0.2611964936108757,
+      "recall": 0.2093488005008619,
+      "swaps": 139,
+      "gained": 4,
+      "displaced": 14,
+      "paired_delta_vs_parent": [
+        -0.00017920237639757337,
+        -3.353926608812979e-05
+      ],
+      "paired_delta_vs_item_active20": [
+        -0.00012662787990907128,
+        0.00010010370960535015
+      ]
+    },
+    "item_matched": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0
+    },
+    "parent": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0
+    },
+    "item_locked": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0
+    }
+  },
+  "reserve": {
+    "pair_locked": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0,
+      "paired_delta_vs_parent": [
+        0.0,
+        0.0
+      ],
+      "paired_delta_vs_item_matched": [
+        0.0,
+        0.0
+      ]
+    },
+    "item_active20": {
+      "harmonic": 0.22488803485054615,
+      "ndcg": 0.2521836020891445,
+      "recall": 0.20292415650074028,
+      "swaps": 501,
+      "gained": 30,
+      "displaced": 46
+    },
+    "pair_active20": {
+      "harmonic": 0.22494372184444497,
+      "ndcg": 0.25218957035465456,
+      "recall": 0.20301098835778425,
+      "swaps": 480,
+      "gained": 18,
+      "displaced": 39,
+      "paired_delta_vs_parent": [
+        -0.00012796889598706008,
+        -2.7156683079512135e-05
+      ],
+      "paired_delta_vs_item_active20": [
+        -5.822436014035134e-05,
+        0.00019849628922421475
+      ]
+    },
+    "item_matched": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0
+    },
+    "parent": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0
+    },
+    "item_locked": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0
+    }
+  }
+}

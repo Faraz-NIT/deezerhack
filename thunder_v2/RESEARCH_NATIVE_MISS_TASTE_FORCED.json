@@ -1,0 +1,404 @@
+{
+  "origin": "After detecting zero accepted tracks in the locked release and weight-1 diagnostic, run the same one-compulsory-swap stress test on every arm. This is descriptive only.",
+  "panels": {
+    "development": {
+      "scores": {
+        "focused": {
+          "overall": {
+            "ndcg": 0.2530659337573586,
+            "recall": 0.20004218934289034,
+            "score": 0.2234515818897578
+          },
+          "admitted": 4502,
+          "gained": 104,
+          "displaced": 498,
+          "hidden_sizes": {
+            "1": {
+              "admitted": 808,
+              "gained": 4,
+              "displaced": 12
+            },
+            "11": {
+              "admitted": 800,
+              "gained": 8,
+              "displaced": 38
+            },
+            "26": {
+              "admitted": 974,
+              "gained": 16,
+              "displaced": 82
+            },
+            "51": {
+              "admitted": 1920,
+              "gained": 76,
+              "displaced": 366
+            }
+          }
+        },
+        "ordinary": {
+          "overall": {
+            "ndcg": 0.2530617660171066,
+            "recall": 0.20004575879774497,
+            "score": 0.22345218400985678
+          },
+          "admitted": 4502,
+          "gained": 104,
+          "displaced": 498,
+          "hidden_sizes": {
+            "1": {
+              "admitted": 808,
+              "gained": 4,
+              "displaced": 12
+            },
+            "11": {
+              "admitted": 800,
+              "gained": 7,
+              "displaced": 38
+            },
+            "26": {
+              "admitted": 974,
+              "gained": 17,
+              "displaced": 82
+            },
+            "51": {
+              "admitted": 1920,
+              "gained": 76,
+              "displaced": 366
+            }
+          }
+        },
+        "shuffled_misses": {
+          "overall": {
+            "ndcg": 0.2530800324170179,
+            "recall": 0.20006356725779625,
+            "score": 0.22347041477978297
+          },
+          "admitted": 4502,
+          "gained": 110,
+          "displaced": 498,
+          "hidden_sizes": {
+            "1": {
+              "admitted": 808,
+              "gained": 5,
+              "displaced": 12
+            },
+            "11": {
+              "admitted": 800,
+              "gained": 6,
+              "displaced": 38
+            },
+            "26": {
+              "admitted": 974,
+              "gained": 18,
+              "displaced": 82
+            },
+            "51": {
+              "admitted": 1920,
+              "gained": 81,
+              "displaced": 366
+            }
+          }
+        },
+        "warm": {
+          "overall": {
+            "ndcg": 0.25303923313639354,
+            "recall": 0.19998583650020735,
+            "score": 0.2234060148006618
+          },
+          "admitted": 4502,
+          "gained": 101,
+          "displaced": 498,
+          "hidden_sizes": {
+            "1": {
+              "admitted": 808,
+              "gained": 3,
+              "displaced": 12
+            },
+            "11": {
+              "admitted": 800,
+              "gained": 5,
+              "displaced": 38
+            },
+            "26": {
+              "admitted": 974,
+              "gained": 18,
+              "displaced": 82
+            },
+            "51": {
+              "admitted": 1920,
+              "gained": 75,
+              "displaced": 366
+            }
+          }
+        }
+      },
+      "sha256": "7b040289942b2a70a1a661c4fd9106b924ee8968fba21a818578848a53d9f83b"
+    },
+    "fixed": {
+      "scores": {
+        "focused": {
+          "overall": {
+            "ndcg": 0.2541216870653341,
+            "recall": 0.2040998196923068,
+            "score": 0.22638042843926215
+          },
+          "admitted": 8950,
+          "gained": 170,
+          "displaced": 939,
+          "hidden_sizes": {
+            "1": {
+              "admitted": 1620,
+              "gained": 2,
+              "displaced": 25
+            },
+            "11": {
+              "admitted": 1615,
+              "gained": 13,
+              "displaced": 56
+            },
+            "26": {
+              "admitted": 1894,
+              "gained": 28,
+              "displaced": 136
+            },
+            "51": {
+              "admitted": 3821,
+              "gained": 127,
+              "displaced": 722
+            }
+          }
+        },
+        "ordinary": {
+          "overall": {
+            "ndcg": 0.2541346478278961,
+            "recall": 0.20410273026376835,
+            "score": 0.22638736146888044
+          },
+          "admitted": 8950,
+          "gained": 182,
+          "displaced": 939,
+          "hidden_sizes": {
+            "1": {
+              "admitted": 1620,
+              "gained": 1,
+              "displaced": 25
+            },
+            "11": {
+              "admitted": 1615,
+              "gained": 14,
+              "displaced": 56
+            },
+            "26": {
+              "admitted": 1894,
+              "gained": 25,
+              "displaced": 136
+            },
+            "51": {
+              "admitted": 3821,
+              "gained": 142,
+              "displaced": 722
+            }
+          }
+        },
+        "shuffled_misses": {
+          "overall": {
+            "ndcg": 0.2541378754610925,
+            "recall": 0.20410494355237532,
+            "score": 0.2263900036106507
+          },
+          "admitted": 8950,
+          "gained": 185,
+          "displaced": 939,
+          "hidden_sizes": {
+            "1": {
+              "admitted": 1620,
+              "gained": 1,
+              "displaced": 25
+            },
+            "11": {
+              "admitted": 1615,
+              "gained": 16,
+              "displaced": 56
+            },
+            "26": {
+              "admitted": 1894,
+              "gained": 24,
+              "displaced": 136
+            },
+            "51": {
+              "admitted": 3821,
+              "gained": 144,
+              "displaced": 722
+            }
+          }
+        },
+        "warm": {
+          "overall": {
+            "ndcg": 0.2541641244992586,
+            "recall": 0.20416311325400052,
+            "score": 0.2264361995574069
+          },
+          "admitted": 8950,
+          "gained": 193,
+          "displaced": 939,
+          "hidden_sizes": {
+            "1": {
+              "admitted": 1620,
+              "gained": 3,
+              "displaced": 25
+            },
+            "11": {
+              "admitted": 1615,
+              "gained": 15,
+              "displaced": 56
+            },
+            "26": {
+              "admitted": 1894,
+              "gained": 30,
+              "displaced": 136
+            },
+            "51": {
+              "admitted": 3821,
+              "gained": 145,
+              "displaced": 722
+            }
+          }
+        }
+      },
+      "sha256": "671104b14e6b182951e650e4979ad7ebd98aa95cc81cb3d8cb969e54fcf47682"
+    },
+    "reserve": {
+      "scores": {
+        "focused": {
+          "overall": {
+            "ndcg": 0.25105436025269456,
+            "recall": 0.20159952878407772,
+            "score": 0.2236253435658418
+          },
+          "admitted": 4443,
+          "gained": 73,
+          "displaced": 435,
+          "hidden_sizes": {
+            "1": {
+              "admitted": 790,
+              "gained": 0,
+              "displaced": 10
+            },
+            "11": {
+              "admitted": 825,
+              "gained": 6,
+              "displaced": 33
+            },
+            "26": {
+              "admitted": 1001,
+              "gained": 15,
+              "displaced": 81
+            },
+            "51": {
+              "admitted": 1827,
+              "gained": 52,
+              "displaced": 311
+            }
+          }
+        },
+        "ordinary": {
+          "overall": {
+            "ndcg": 0.251093172328456,
+            "recall": 0.2016837999276563,
+            "score": 0.22369258259206537
+          },
+          "admitted": 4443,
+          "gained": 81,
+          "displaced": 435,
+          "hidden_sizes": {
+            "1": {
+              "admitted": 790,
+              "gained": 2,
+              "displaced": 10
+            },
+            "11": {
+              "admitted": 825,
+              "gained": 9,
+              "displaced": 33
+            },
+            "26": {
+              "admitted": 1001,
+              "gained": 8,
+              "displaced": 81
+            },
+            "51": {
+              "admitted": 1827,
+              "gained": 62,
+              "displaced": 311
+            }
+          }
+        },
+        "shuffled_misses": {
+          "overall": {
+            "ndcg": 0.2510898668665971,
+            "recall": 0.20170645106139282,
+            "score": 0.22370520226356358
+          },
+          "admitted": 4443,
+          "gained": 77,
+          "displaced": 435,
+          "hidden_sizes": {
+            "1": {
+              "admitted": 790,
+              "gained": 2,
+              "displaced": 10
+            },
+            "11": {
+              "admitted": 825,
+              "gained": 10,
+              "displaced": 33
+            },
+            "26": {
+              "admitted": 1001,
+              "gained": 10,
+              "displaced": 81
+            },
+            "51": {
+              "admitted": 1827,
+              "gained": 55,
+              "displaced": 311
+            }
+          }
+        },
+        "warm": {
+          "overall": {
+            "ndcg": 0.2510975826709242,
+            "recall": 0.20170222023329032,
+            "score": 0.22370566239248763
+          },
+          "admitted": 4443,
+          "gained": 80,
+          "displaced": 435,
+          "hidden_sizes": {
+            "1": {
+              "admitted": 790,
+              "gained": 3,
+              "displaced": 10
+            },
+            "11": {
+              "admitted": 825,
+              "gained": 8,
+              "displaced": 33
+            },
+            "26": {
+              "admitted": 1001,
+              "gained": 13,
+              "displaced": 81
+            },
+            "51": {
+              "admitted": 1827,
+              "gained": 56,
+              "displaced": 311
+            }
+          }
+        }
+      },
+      "sha256": "7412987faef5192aa2e0a437255b7346923874f4d00ec7bc9e6e73cca736926b"
+    }
+  }
+}

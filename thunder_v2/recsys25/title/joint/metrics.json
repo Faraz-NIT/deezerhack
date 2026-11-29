@@ -1,0 +1,649 @@
+{
+  "train_ranges": [
+    [
+      60000,
+      62000
+    ],
+    [
+      70000,
+      80000
+    ]
+  ],
+  "donors": 889999,
+  "excluded_raw_donors": 110000,
+  "features": [
+    "native_member",
+    "native_rank",
+    "native_strength",
+    "native_dot",
+    "native_dot_delta",
+    "log_popularity_rank",
+    "log_train_frequency",
+    "log_exact_title_track",
+    "exact_title_track_fraction",
+    "log_title_support",
+    "log_title_word_count",
+    "native_artist_support",
+    "native_album_support",
+    "frozen_rank",
+    "frozen_logvote",
+    "frozen_relative_vote",
+    "frozen_support",
+    "frozen_best_fraction",
+    "theme_rank",
+    "theme_logvote",
+    "theme_relative_vote",
+    "theme_support",
+    "theme_best_fraction",
+    "relative_vote_delta",
+    "support_delta"
+  ],
+  "grid": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "source": "Frozen content-topic adapter; per query candidate union of R16 top 120 and source top 150; both arms use frozen native logits on new songs. Both protect unmodified non-title playlists.",
+  "selection": "62k:63.5k, by highest official-mix harmonic, prefer zero or smaller strength",
+  "fit": {
+    "frozen": {
+      "queries": 1255,
+      "candidates": 261347,
+      "positives": 12843
+    },
+    "topic": {
+      "queries": 1255,
+      "candidates": 302665,
+      "positives": 13403
+    }
+  },
+  "chosen": {
+    "frozen": 0.0,
+    "topic": 0.75
+  },
+  "selection_results": {
+    "frozen": {
+      "0.0": {
+        "overall": {
+          "ndcg": 0.2507449966367018,
+          "recall": 0.199606832435334,
+          "harmonic": 0.22227250472498797
+        },
+        "title_only": {
+          "ndcg": 0.11929893146128545,
+          "recall": 0.08834443371616922,
+          "harmonic": 0.1015144070111197
+        },
+        "title_only_count": 139,
+        "added": 0,
+        "displaced": 0,
+        "membership_slots": 0
+      },
+      "0.1": {
+        "overall": {
+          "ndcg": 0.25073296536177897,
+          "recall": 0.19959257689670928,
+          "harmonic": 0.22225893924882079
+        },
+        "title_only": {
+          "ndcg": 0.11917896148342236,
+          "recall": 0.08820228447062388,
+          "harmonic": 0.10137711937562258
+        },
+        "title_only_count": 139,
+        "added": 9,
+        "displaced": 11,
+        "membership_slots": 166
+      },
+      "0.25": {
+        "overall": {
+          "ndcg": 0.2507107147179649,
+          "recall": 0.19948016787523826,
+          "harmonic": 0.2221804900711495
+        },
+        "title_only": {
+          "ndcg": 0.11895708896675763,
+          "recall": 0.08708139679213768,
+          "harmonic": 0.10055353908661326
+        },
+        "title_only_count": 139,
+        "added": 21,
+        "displaced": 25,
+        "membership_slots": 382
+      },
+      "0.5": {
+        "overall": {
+          "ndcg": 0.25077979914127274,
+          "recall": 0.1993667653447326,
+          "harmonic": 0.2221372384600379
+        },
+        "title_only": {
+          "ndcg": 0.11964596498264801,
+          "recall": 0.08595060232840612,
+          "harmonic": 0.10003710558905884
+        },
+        "title_only_count": 139,
+        "added": 39,
+        "displaced": 44,
+        "membership_slots": 771
+      },
+      "0.75": {
+        "overall": {
+          "ndcg": 0.2508027240964995,
+          "recall": 0.19935708991939857,
+          "harmonic": 0.2221402251511067
+        },
+        "title_only": {
+          "ndcg": 0.11987456140228817,
+          "recall": 0.08585412372820923,
+          "harmonic": 0.10005143832974615
+        },
+        "title_only_count": 139,
+        "added": 58,
+        "displaced": 63,
+        "membership_slots": 1196
+      },
+      "1.0": {
+        "overall": {
+          "ndcg": 0.2506929076797184,
+          "recall": 0.1993063780338593,
+          "harmonic": 0.22206566550073872
+        },
+        "title_only": {
+          "ndcg": 0.11877952590731976,
+          "recall": 0.08534844965588052,
+          "harmonic": 0.09932639912858499
+        },
+        "title_only_count": 139,
+        "added": 71,
+        "displaced": 75,
+        "membership_slots": 1592
+      }
+    },
+    "topic": {
+      "0.0": {
+        "overall": {
+          "ndcg": 0.2507449966367018,
+          "recall": 0.199606832435334,
+          "harmonic": 0.22227250472498797
+        },
+        "title_only": {
+          "ndcg": 0.11929893146128545,
+          "recall": 0.08834443371616922,
+          "harmonic": 0.1015144070111197
+        },
+        "title_only_count": 139,
+        "added": 0,
+        "displaced": 0,
+        "membership_slots": 0
+      },
+      "0.1": {
+        "overall": {
+          "ndcg": 0.2507408372084181,
+          "recall": 0.19963406886854057,
+          "harmonic": 0.22228775576971144
+        },
+        "title_only": {
+          "ndcg": 0.11925745568067846,
+          "recall": 0.08861602208147705,
+          "harmonic": 0.10167840014753202
+        },
+        "title_only_count": 139,
+        "added": 9,
+        "displaced": 12,
+        "membership_slots": 171
+      },
+      "0.25": {
+        "overall": {
+          "ndcg": 0.2508139255820183,
+          "recall": 0.19958747718265593,
+          "harmonic": 0.22228757877714
+        },
+        "title_only": {
+          "ndcg": 0.11998625712683443,
+          "recall": 0.0881514326210889,
+          "harmonic": 0.1016342640622427
+        },
+        "title_only_count": 139,
+        "added": 24,
+        "displaced": 24,
+        "membership_slots": 380
+      },
+      "0.5": {
+        "overall": {
+          "ndcg": 0.2510130139048284,
+          "recall": 0.1996282060479562,
+          "harmonic": 0.22239100837585038
+        },
+        "title_only": {
+          "ndcg": 0.12197146832294634,
+          "recall": 0.08855756090755884,
+          "harmonic": 0.10261288692085598
+        },
+        "title_only_count": 139,
+        "added": 41,
+        "displaced": 36,
+        "membership_slots": 760
+      },
+      "0.75": {
+        "overall": {
+          "ndcg": 0.25119369081949355,
+          "recall": 0.1995484567217053,
+          "harmonic": 0.22241236420731017
+        },
+        "title_only": {
+          "ndcg": 0.12377308997915172,
+          "recall": 0.08776233970562672,
+          "harmonic": 0.10270256840995805
+        },
+        "title_only_count": 139,
+        "added": 59,
+        "displaced": 56,
+        "membership_slots": 1183
+      },
+      "1.0": {
+        "overall": {
+          "ndcg": 0.25110452603675604,
+          "recall": 0.1995347006802094,
+          "harmonic": 0.2223688639234196
+        },
+        "title_only": {
+          "ndcg": 0.12288398245897698,
+          "recall": 0.08762517120068175,
+          "harmonic": 0.10230177466010043
+        },
+        "title_only_count": 139,
+        "added": 74,
+        "displaced": 70,
+        "membership_slots": 1562
+      }
+    }
+  },
+  "confirmation": {
+    "parent": {
+      "overall": {
+        "ndcg": 0.2612949386296183,
+        "recall": 0.20945260182413494,
+        "harmonic": 0.2325191319606176
+      },
+      "title_only": {
+        "ndcg": 0.13943533140328762,
+        "recall": 0.09984998173188252,
+        "harmonic": 0.11636832291108892
+      },
+      "title_only_count": 143,
+      "added": 0,
+      "displaced": 0,
+      "membership_slots": 0,
+      "outside_native_120": 0,
+      "correct_outside_native_120": 0
+    },
+    "locked": {
+      "overall": {
+        "ndcg": 0.2609672482402345,
+        "recall": 0.20903411238656872,
+        "harmonic": 0.23213148585405102
+      },
+      "title_only": {
+        "ndcg": 0.13616776341797932,
+        "recall": 0.09567701013221917,
+        "harmonic": 0.11238661351495
+      },
+      "title_only_count": 143,
+      "added": 68,
+      "displaced": 70,
+      "membership_slots": 1130,
+      "outside_native_120": 41,
+      "correct_outside_native_120": 2
+    },
+    "frozen_locked": {
+      "overall": {
+        "ndcg": 0.2612949386296183,
+        "recall": 0.20945260182413494,
+        "harmonic": 0.2325191319606176
+      },
+      "title_only": {
+        "ndcg": 0.13943533140328762,
+        "recall": 0.09984998173188252,
+        "harmonic": 0.11636832291108892
+      },
+      "title_only_count": 143,
+      "added": 0,
+      "displaced": 0,
+      "membership_slots": 0,
+      "outside_native_120": 0,
+      "correct_outside_native_120": 0
+    },
+    "frozen_matched": {
+      "overall": {
+        "ndcg": 0.26115077309748075,
+        "recall": 0.20921870447816485,
+        "harmonic": 0.23231790762673027
+      },
+      "title_only": {
+        "ndcg": 0.13799778336203047,
+        "recall": 0.09751767201423199,
+        "harmonic": 0.11427889142213703
+      },
+      "title_only_count": 143,
+      "added": 75,
+      "displaced": 72,
+      "membership_slots": 1134,
+      "outside_native_120": 27,
+      "correct_outside_native_120": 2
+    },
+    "topic_frozen_pool": {
+      "overall": {
+        "ndcg": 0.2609672482402345,
+        "recall": 0.20903411238656872,
+        "harmonic": 0.23213148585405102
+      },
+      "title_only": {
+        "ndcg": 0.13616776341797932,
+        "recall": 0.09567701013221917,
+        "harmonic": 0.11238661351495
+      },
+      "title_only_count": 143,
+      "added": 68,
+      "displaced": 70,
+      "membership_slots": 1125,
+      "outside_native_120": 30,
+      "correct_outside_native_120": 2
+    },
+    "topic_025": {
+      "overall": {
+        "ndcg": 0.26131091131968415,
+        "recall": 0.2095256788391547,
+        "harmonic": 0.23257048082802725
+      },
+      "title_only": {
+        "ndcg": 0.1395946032415516,
+        "recall": 0.10057866991584015,
+        "harmonic": 0.11691758484936629
+      },
+      "title_only_count": 143,
+      "added": 29,
+      "displaced": 24,
+      "membership_slots": 351,
+      "outside_native_120": 0,
+      "correct_outside_native_120": 0
+    },
+    "frozen_025": {
+      "overall": {
+        "ndcg": 0.2612581873452397,
+        "recall": 0.20931686374929404,
+        "harmonic": 0.2324209253199242
+      },
+      "title_only": {
+        "ndcg": 0.13906886560464096,
+        "recall": 0.09849646816509271,
+        "harmonic": 0.11531810535168413
+      },
+      "title_only_count": 143,
+      "added": 28,
+      "displaced": 28,
+      "membership_slots": 354,
+      "outside_native_120": 0,
+      "correct_outside_native_120": 0
+    }
+  },
+  "fixed": {
+    "parent": {
+      "overall": {
+        "ndcg": 0.25538944473387776,
+        "recall": 0.2057013524524984,
+        "harmonic": 0.227868153103115
+      },
+      "title_only": {
+        "ndcg": 0.12985640113397376,
+        "recall": 0.09268166515927614,
+        "harmonic": 0.10816403403836589
+      },
+      "title_only_count": 1045,
+      "added": 0,
+      "displaced": 0,
+      "membership_slots": 0,
+      "outside_native_120": 0,
+      "correct_outside_native_120": 0
+    },
+    "locked": {
+      "overall": {
+        "ndcg": 0.25521951778640234,
+        "recall": 0.20548608154566997,
+        "harmonic": 0.2276684230447221
+      },
+      "title_only": {
+        "ndcg": 0.12816197288279454,
+        "recall": 0.09053508916526032,
+        "harmonic": 0.10611167369033872
+      },
+      "title_only_count": 1045,
+      "added": 411,
+      "displaced": 467,
+      "membership_slots": 8596,
+      "outside_native_120": 192,
+      "correct_outside_native_120": 3
+    },
+    "frozen_locked": {
+      "overall": {
+        "ndcg": 0.25538944473387776,
+        "recall": 0.2057013524524984,
+        "harmonic": 0.227868153103115
+      },
+      "title_only": {
+        "ndcg": 0.12985640113397376,
+        "recall": 0.09268166515927614,
+        "harmonic": 0.10816403403836589
+      },
+      "title_only_count": 1045,
+      "added": 0,
+      "displaced": 0,
+      "membership_slots": 0,
+      "outside_native_120": 0,
+      "correct_outside_native_120": 0
+    },
+    "frozen_matched": {
+      "overall": {
+        "ndcg": 0.25523724870168246,
+        "recall": 0.20549217794490304,
+        "harmonic": 0.22767921949385783
+      },
+      "title_only": {
+        "ndcg": 0.12833877688131384,
+        "recall": 0.09059587947100332,
+        "harmonic": 0.10621401431379585
+      },
+      "title_only_count": 1045,
+      "added": 410,
+      "displaced": 465,
+      "membership_slots": 8711,
+      "outside_native_120": 104,
+      "correct_outside_native_120": 5
+    },
+    "topic_frozen_pool": {
+      "overall": {
+        "ndcg": 0.2552195312699989,
+        "recall": 0.20548608154566997,
+        "harmonic": 0.22766842840952253
+      },
+      "title_only": {
+        "ndcg": 0.12816210733461203,
+        "recall": 0.09053508916526032,
+        "harmonic": 0.10611171977372409
+      },
+      "title_only_count": 1045,
+      "added": 411,
+      "displaced": 467,
+      "membership_slots": 8575,
+      "outside_native_120": 151,
+      "correct_outside_native_120": 3
+    },
+    "topic_025": {
+      "overall": {
+        "ndcg": 0.25542826663066337,
+        "recall": 0.20572119758913018,
+        "harmonic": 0.22789578211167874
+      },
+      "title_only": {
+        "ndcg": 0.13024351406488413,
+        "recall": 0.09287955113708583,
+        "harmonic": 0.10843306687197986
+      },
+      "title_only_count": 1045,
+      "added": 139,
+      "displaced": 135,
+      "membership_slots": 2606,
+      "outside_native_120": 0,
+      "correct_outside_native_120": 0
+    },
+    "frozen_025": {
+      "overall": {
+        "ndcg": 0.25542862327010274,
+        "recall": 0.20573690395131633,
+        "harmonic": 0.2279055611496597
+      },
+      "title_only": {
+        "ndcg": 0.13024707029861013,
+        "recall": 0.09303616728424098,
+        "harmonic": 0.10854095768015203
+      },
+      "title_only_count": 1045,
+      "added": 142,
+      "displaced": 131,
+      "membership_slots": 2669,
+      "outside_native_120": 1,
+      "correct_outside_native_120": 0
+    }
+  },
+  "reserve": {
+    "parent": {
+      "overall": {
+        "ndcg": 0.25225959348185084,
+        "recall": 0.20308721848545097,
+        "harmonic": 0.2250183720630882
+      },
+      "title_only": {
+        "ndcg": 0.13506569350103473,
+        "recall": 0.09364125156824382,
+        "harmonic": 0.11060198088465163
+      },
+      "title_only_count": 556,
+      "added": 0,
+      "displaced": 0,
+      "membership_slots": 0,
+      "outside_native_120": 0,
+      "correct_outside_native_120": 0
+    },
+    "locked": {
+      "overall": {
+        "ndcg": 0.25230833310831585,
+        "recall": 0.20304607865126317,
+        "harmonic": 0.22501250158405875
+      },
+      "title_only": {
+        "ndcg": 0.1355517011723381,
+        "recall": 0.0932310253014138,
+        "harmonic": 0.11047708257028613
+      },
+      "title_only_count": 556,
+      "added": 237,
+      "displaced": 231,
+      "membership_slots": 4589,
+      "outside_native_120": 128,
+      "correct_outside_native_120": 3
+    },
+    "frozen_locked": {
+      "overall": {
+        "ndcg": 0.25225959348185084,
+        "recall": 0.20308721848545097,
+        "harmonic": 0.2250183720630882
+      },
+      "title_only": {
+        "ndcg": 0.13506569350103473,
+        "recall": 0.09364125156824382,
+        "harmonic": 0.11060198088465163
+      },
+      "title_only_count": 556,
+      "added": 0,
+      "displaced": 0,
+      "membership_slots": 0,
+      "outside_native_120": 0,
+      "correct_outside_native_120": 0
+    },
+    "frozen_matched": {
+      "overall": {
+        "ndcg": 0.2522290798657241,
+        "recall": 0.2029911045060393,
+        "harmonic": 0.22494722891580643
+      },
+      "title_only": {
+        "ndcg": 0.13476142667356034,
+        "recall": 0.0926828500641389,
+        "harmonic": 0.10982974187756112
+      },
+      "title_only_count": 556,
+      "added": 238,
+      "displaced": 251,
+      "membership_slots": 4686,
+      "outside_native_120": 65,
+      "correct_outside_native_120": 1
+    },
+    "topic_frozen_pool": {
+      "overall": {
+        "ndcg": 0.25230864647827583,
+        "recall": 0.20304607865126317,
+        "harmonic": 0.2250126262010251
+      },
+      "title_only": {
+        "ndcg": 0.13555482594401932,
+        "recall": 0.0932310253014138,
+        "harmonic": 0.11047812037780355
+      },
+      "title_only_count": 556,
+      "added": 237,
+      "displaced": 231,
+      "membership_slots": 4569,
+      "outside_native_120": 94,
+      "correct_outside_native_120": 3
+    },
+    "topic_025": {
+      "overall": {
+        "ndcg": 0.2523280491889786,
+        "recall": 0.20314803375757767,
+        "harmonic": 0.22508293617972902
+      },
+      "title_only": {
+        "ndcg": 0.13574830026726592,
+        "recall": 0.09424767166067528,
+        "harmonic": 0.1112537852279643
+      },
+      "title_only_count": 556,
+      "added": 85,
+      "displaced": 75,
+      "membership_slots": 1448,
+      "outside_native_120": 0,
+      "correct_outside_native_120": 0
+    },
+    "frozen_025": {
+      "overall": {
+        "ndcg": 0.2523159864096033,
+        "recall": 0.20312643136461422,
+        "harmonic": 0.2250648771192545
+      },
+      "title_only": {
+        "ndcg": 0.13562801614244094,
+        "recall": 0.0940322631838318,
+        "harmonic": 0.11106325696737951
+      },
+      "title_only_count": 556,
+      "added": 76,
+      "displaced": 66,
+      "membership_slots": 1446,
+      "outside_native_120": 0,
+      "correct_outside_native_120": 0
+    }
+  }
+}

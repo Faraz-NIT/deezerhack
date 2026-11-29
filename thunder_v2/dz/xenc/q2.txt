@@ -1,0 +1,4 @@
+e_seq|--audio 0 --blocks X,cooc,nn,ver,seqsc --epochs 3
+e_tp|--audio 0 --blocks X,cooc,nn,ver --epochs 3 --cself 2 --twopass 1
+e_cs1|--audio 0 --blocks X,cooc,nn,ver --epochs 3 --cself 1
+e_big|--audio 0 --blocks X,cooc,nn,ver --epochs 3 --d 256 --dp 96 --layers 3

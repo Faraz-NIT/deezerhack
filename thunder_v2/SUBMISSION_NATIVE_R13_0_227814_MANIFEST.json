@@ -1,0 +1,567 @@
+{
+  "complete": true,
+  "selected": "deep_native_0.010",
+  "native_amount": 0.01,
+  "validation_score": 0.2278138917706327,
+  "test_sha256": "5aa0f2874223a3e4b286fbfdf37d81c0b8fc673a8cc811798ecaa637cc2fc1b9",
+  "metadata_count": 8249131,
+  "catalog_limit": 8249131,
+  "source_heads": "/dev/shm/deezer_equal_aligned_heads",
+  "parent_manifest": "/dev/shm/deezer_equal_aligned_heads/manifest.json",
+  "parent_manifest_sha256": "4309eeb706a92fd979d6951666d572631618e45587cf14d32305bbb206f2e72f",
+  "study_sha256": "0573b2d21fb78b940feec9f64cd9f83c4348b991af6944909eb318beabe2464f",
+  "files": {
+    "development_60000_65000.npz": {
+      "parent_sha256": "dd440cf9b5e7e23f44345f6580466151b75ce5b30df157c118f717eb31b8ef9d",
+      "rows": [
+        60000,
+        65000
+      ],
+      "changed_playlists": 4185,
+      "original_path": "/dev/shm/deezer_equal_aligned_heads/development_60000_65000.npz",
+      "parent_metrics": {
+        "ndcg": 0.2543220454004609,
+        "recall": 0.20181908341797108,
+        "score": 0.2250489546016601
+      },
+      "metrics": {
+        "ndcg": 0.2543974979911788,
+        "recall": 0.20187716677267603,
+        "score": 0.225114607908798
+      },
+      "sha256": "fa79b38a1fc8fbabb59a83f5db84edfcf9f534d62916a07be10d46468568a9ae",
+      "bytes": 11157814,
+      "score": 0.225114607908798,
+      "candidate_evidence": {
+        "file": "development_60000_65000_native_evidence.npz",
+        "sha256": "ad74700d4aa8c24e77ddda5734d905b7872e6da07f18154e70057534b134770e",
+        "bytes": 22794582
+      }
+    },
+    "development_70000_80000.npz": {
+      "parent_sha256": "1378aeee91b3c77c5a62c7b7854341cdc02ed7bd5c3172eceb467a642cc56957",
+      "rows": [
+        70000,
+        80000
+      ],
+      "changed_playlists": 8267,
+      "original_path": "/dev/shm/deezer_equal_scenario_heads/development_70000_80000.npz",
+      "parent_metrics": {
+        "ndcg": 0.2523693662608768,
+        "recall": 0.2015502472715072,
+        "score": 0.2241150488202221
+      },
+      "metrics": {
+        "ndcg": 0.2523706263160275,
+        "recall": 0.2015353913271306,
+        "score": 0.22410636103995835
+      },
+      "sha256": "13e8123a0906807341e88882fad9970851ec07328b765dd5469ad923126ffae8",
+      "bytes": 22180139,
+      "score": 0.22410636103995835,
+      "candidate_evidence": {
+        "file": "development_70000_80000_native_evidence.npz",
+        "sha256": "51812a6bdfc14434b2fc73c3b99712d31ebfb4ff4f636bb46dab2fe65331f05b",
+        "bytes": 45307626
+      }
+    },
+    "validation.npz": {
+      "parent_sha256": "2eabea2b5b4a9000fe81ddf34e57cf83c1668c7c5bf3d233b87e0ab24cc69113",
+      "rows": [
+        0,
+        10000
+      ],
+      "changed_playlists": 8223,
+      "original_path": "/dev/shm/deezer_equal_scenario_heads/validation.npz",
+      "parent_metrics": {
+        "ndcg": 0.25531247992787603,
+        "recall": 0.20564308351365687,
+        "score": 0.22780176570554186
+      },
+      "metrics": {
+        "ndcg": 0.255343117564343,
+        "recall": 0.20564297187423528,
+        "score": 0.2278138917706327
+      },
+      "sha256": "b6062334ef0c31f526640872c41333867f1492f80910590ff65d68d6363ca7e0",
+      "bytes": 22261121,
+      "score": 0.2278138917706327,
+      "candidate_evidence": {
+        "file": "validation_native_evidence.npz",
+        "sha256": "8cf790d5ca9262e55bfddf0653d396377392de37afdd941a35ef09358c0e826a",
+        "bytes": 45527860
+      }
+    },
+    "reserve_65000_70000.npz": {
+      "parent_sha256": "046ce74c49291f6be50c5799785672fd9e76beaed8b73086415198319ab4aa9b",
+      "rows": [
+        65000,
+        70000
+      ],
+      "changed_playlists": 4148,
+      "original_path": "/dev/shm/deezer_equal_scenario_heads/reserve_65000_70000.npz",
+      "parent_metrics": {
+        "ndcg": 0.25216110419931476,
+        "recall": 0.20303238073946173,
+        "score": 0.22494552760290204
+      },
+      "metrics": {
+        "ndcg": 0.25219555426526663,
+        "recall": 0.2030790488880733,
+        "score": 0.22498787737887946
+      },
+      "paired_diagnostic": {
+        "parent": {
+          "title_only": {
+            "ndcg": 0.1352522666352017,
+            "recall": 0.09381004078267693,
+            "score": 0.11078226524498415
+          },
+          "title_first_1": {
+            "ndcg": 0.23710725214999892,
+            "recall": 0.17350111716541747,
+            "score": 0.20037766499808457
+          },
+          "first_5": {
+            "ndcg": 0.2266454753211692,
+            "recall": 0.218625348597113,
+            "score": 0.22256318352061022
+          },
+          "first_10": {
+            "ndcg": 0.27648354861063434,
+            "recall": 0.21332831203229946,
+            "score": 0.24083438344015007
+          },
+          "title_first_10": {
+            "ndcg": 0.24665903293045738,
+            "recall": 0.1993588769219473,
+            "score": 0.22050086645149317
+          },
+          "title_random_25": {
+            "ndcg": 0.41612202839105766,
+            "recall": 0.33631746582147964,
+            "score": 0.37198766714774195
+          },
+          "overall": {
+            "ndcg": 0.25216110419931476,
+            "recall": 0.20303238073946173,
+            "score": 0.22494552760290204
+          }
+        },
+        "challenger": {
+          "title_only": {
+            "ndcg": 0.1352612947303703,
+            "recall": 0.09382733463989885,
+            "score": 0.11079735209363029
+          },
+          "title_first_1": {
+            "ndcg": 0.23711166849943424,
+            "recall": 0.17345685059577343,
+            "score": 0.20034971676863278
+          },
+          "first_5": {
+            "ndcg": 0.22672822542806517,
+            "recall": 0.21867768110298955,
+            "score": 0.2226301979843561
+          },
+          "first_10": {
+            "ndcg": 0.2764264711458777,
+            "recall": 0.21312258253779878,
+            "score": 0.2406815944964992
+          },
+          "title_first_10": {
+            "ndcg": 0.2467041851456686,
+            "recall": 0.1994739624831554,
+            "score": 0.22058929436016778
+          },
+          "title_random_25": {
+            "ndcg": 0.4162042292521085,
+            "recall": 0.3363954010621776,
+            "score": 0.3720681833568523
+          },
+          "overall": {
+            "ndcg": 0.25219555426526663,
+            "recall": 0.2030790488880733,
+            "score": 0.22498787737887946
+          }
+        },
+        "changed_lists": 4148,
+        "score_difference": 4.234977597741829e-05,
+        "paired_bootstrap_95pct": [
+          -4.078530935782351e-05,
+          0.00013644962161057925
+        ],
+        "bootstrap_draws": 1000,
+        "bootstrap_seed": 5461
+      },
+      "sha256": "27fd46459b939c5799c25f4f56f4c40a4a4fe718aca4ea66e85a2e0bfc902e89",
+      "bytes": 11122284,
+      "score": 0.22498787737887946,
+      "candidate_evidence": {
+        "file": "reserve_65000_70000_native_evidence.npz",
+        "sha256": "aea37667209e3c26c54e15629f444b49a34ced058f0c4461d578aecbafe959b0",
+        "bytes": 22668140
+      }
+    },
+    "test.npz": {
+      "parent_sha256": "e94f3a13eb7114bc790081917d670d331a5b27cbd62aeb5a869605e3acb5c048",
+      "rows": [
+        0,
+        7000
+      ],
+      "changed_playlists": 5783,
+      "original_path": "/dev/shm/deezer_equal_scenario_heads/test.npz",
+      "submission_sha256": "5aa0f2874223a3e4b286fbfdf37d81c0b8fc673a8cc811798ecaa637cc2fc1b9",
+      "submission_predictions": 350000,
+      "submission_bytes": 26887026,
+      "sha256": "61b68fe3a93f7e988f0f6f810d7c9ad739cacb2e674fce69c99145d285ea4dde",
+      "bytes": 14409875,
+      "score": null,
+      "candidate_evidence": {
+        "file": "test_native_evidence.npz",
+        "sha256": "ca0f7968d9e4b5c311c24dd29e214158d2f11cb76927abff79845a3e5cfcf2f3",
+        "bytes": 31637646
+      }
+    }
+  },
+  "aligned_development": {
+    "selection": {
+      "rows": [
+        62000,
+        63500
+      ],
+      "before": {
+        "ndcg": 0.25059412171844136,
+        "recall": 0.1995488703031851,
+        "score": 0.22217728490653205
+      },
+      "after": {
+        "ndcg": 0.2506752007819073,
+        "recall": 0.19962348155465948,
+        "score": 0.22225539750567486
+      },
+      "delta": 7.811259914280999e-05
+    },
+    "confirmation": {
+      "rows": [
+        63500,
+        65000
+      ],
+      "before": {
+        "ndcg": 0.2611604343290614,
+        "recall": 0.20935231940339694,
+        "score": 0.23240408354276587
+      },
+      "after": {
+        "ndcg": 0.26120306350083866,
+        "recall": 0.20942242032973762,
+        "score": 0.23246415519470787
+      },
+      "delta": 6.007165194199526e-05
+    }
+  },
+  "fixed_paired": {
+    "parent": {
+      "title_only": {
+        "ndcg": 0.12983871944989384,
+        "recall": 0.09273399984334618,
+        "score": 0.1081935272872628
+      },
+      "title_first_1": {
+        "ndcg": 0.24212727489686506,
+        "recall": 0.1730380334182878,
+        "score": 0.20183395214360453
+      },
+      "first_5": {
+        "ndcg": 0.2388404104906211,
+        "recall": 0.22838612923979987,
+        "score": 0.2334963116156488
+      },
+      "first_10": {
+        "ndcg": 0.24987559993598096,
+        "recall": 0.2033404680501144,
+        "score": 0.2242189764853807
+      },
+      "title_first_10": {
+        "ndcg": 0.2569471012503884,
+        "recall": 0.20672895715313355,
+        "score": 0.22911860693392203
+      },
+      "title_random_25": {
+        "ndcg": 0.41170767249000906,
+        "recall": 0.3272997926694281,
+        "score": 0.3646832872447932
+      },
+      "overall": {
+        "ndcg": 0.25531247992787603,
+        "recall": 0.20564308351365687,
+        "score": 0.22780176570554186
+      }
+    },
+    "challenger": {
+      "title_only": {
+        "ndcg": 0.1298564011339738,
+        "recall": 0.09268166515927614,
+        "score": 0.1081640340383659
+      },
+      "title_first_1": {
+        "ndcg": 0.2422455379341216,
+        "recall": 0.1731758280933347,
+        "score": 0.20196877226042428
+      },
+      "first_5": {
+        "ndcg": 0.23886384696377924,
+        "recall": 0.22836154911625364,
+        "score": 0.23349466265387997
+      },
+      "first_10": {
+        "ndcg": 0.24982090791057096,
+        "recall": 0.20326189589654917,
+        "score": 0.22414918840361375
+      },
+      "title_first_10": {
+        "ndcg": 0.25696000545649095,
+        "recall": 0.206708885135325,
+        "score": 0.2291114082917333
+      },
+      "title_random_25": {
+        "ndcg": 0.4118525241664428,
+        "recall": 0.32742612972908575,
+        "score": 0.36481853573450995
+      },
+      "overall": {
+        "ndcg": 0.255343117564343,
+        "recall": 0.20564297187423528,
+        "score": 0.2278138917706327
+      }
+    },
+    "changed_lists": 8223,
+    "score_difference": 1.2126065090822813e-05,
+    "paired_bootstrap_95pct": [
+      -2.6719520906347966e-05,
+      5.3912813285689196e-05
+    ],
+    "bootstrap_draws": 1000,
+    "bootstrap_seed": 5461
+  },
+  "native_tower_inputs": {
+    "nn/out_v2/item_emb.npy": {
+      "shape": [
+        8315750,
+        512
+      ],
+      "dtype": "float16",
+      "bytes": 8515328128,
+      "sha256": "4b9bad73ae5cf3f5971fb14535e51ee09b2f79cff9f75ffdaaf6d926288b037a"
+    },
+    "nn/out_v2/item_bias.npy": {
+      "shape": [
+        8315750
+      ],
+      "dtype": "float32",
+      "bytes": 33263128,
+      "sha256": "7efd175d23570cf79b4dc01fb28886e38c036dfb0de5f1f0d5b8456e391e422d"
+    },
+    "nn/out_v2/q_holdout.npy": {
+      "shape": [
+        110000,
+        512
+      ],
+      "dtype": "float32",
+      "bytes": 225280128,
+      "sha256": "69b9c3726011164de99a31dba613395d80e5bf9261b470e812030a001f367b49"
+    },
+    "nn/out_v2/q_test.npy": {
+      "shape": [
+        7000,
+        512
+      ],
+      "dtype": "float32",
+      "bytes": 14336128,
+      "sha256": "f61e4022e2fbf47dbc9376ebf479dcf82ca905a53c3f78ff8b7aa74f2498985b"
+    }
+  },
+  "aligned_reserve": {
+    "parent_file": "/dev/shm/deezer_equal_scenario_heads/reserve_65000_70000.npz",
+    "parent_sha256": "046ce74c49291f6be50c5799785672fd9e76beaed8b73086415198319ab4aa9b",
+    "metrics": {
+      "parent": {
+        "title_only": {
+          "ndcg": 0.1352522666352017,
+          "recall": 0.09381004078267693,
+          "score": 0.11078226524498415
+        },
+        "title_first_1": {
+          "ndcg": 0.23710725214999892,
+          "recall": 0.17350111716541747,
+          "score": 0.20037766499808457
+        },
+        "first_5": {
+          "ndcg": 0.2266454753211692,
+          "recall": 0.218625348597113,
+          "score": 0.22256318352061022
+        },
+        "first_10": {
+          "ndcg": 0.27648354861063434,
+          "recall": 0.21332831203229946,
+          "score": 0.24083438344015007
+        },
+        "title_first_10": {
+          "ndcg": 0.24665903293045738,
+          "recall": 0.1993588769219473,
+          "score": 0.22050086645149317
+        },
+        "title_random_25": {
+          "ndcg": 0.41612202839105766,
+          "recall": 0.33631746582147964,
+          "score": 0.37198766714774195
+        },
+        "overall": {
+          "ndcg": 0.25216110419931476,
+          "recall": 0.20303238073946173,
+          "score": 0.22494552760290204
+        }
+      },
+      "challenger": {
+        "title_only": {
+          "ndcg": 0.1352612947303703,
+          "recall": 0.09382733463989885,
+          "score": 0.11079735209363029
+        },
+        "title_first_1": {
+          "ndcg": 0.23711166849943424,
+          "recall": 0.17345685059577343,
+          "score": 0.20034971676863278
+        },
+        "first_5": {
+          "ndcg": 0.22672822542806517,
+          "recall": 0.21867768110298955,
+          "score": 0.2226301979843561
+        },
+        "first_10": {
+          "ndcg": 0.2764264711458777,
+          "recall": 0.21312258253779878,
+          "score": 0.2406815944964992
+        },
+        "title_first_10": {
+          "ndcg": 0.2467041851456686,
+          "recall": 0.1994739624831554,
+          "score": 0.22058929436016778
+        },
+        "title_random_25": {
+          "ndcg": 0.4162042292521085,
+          "recall": 0.3363954010621776,
+          "score": 0.3720681833568523
+        },
+        "overall": {
+          "ndcg": 0.25219555426526663,
+          "recall": 0.2030790488880733,
+          "score": 0.22498787737887946
+        }
+      },
+      "changed_lists": 4148,
+      "score_difference": 4.234977597741829e-05,
+      "paired_bootstrap_95pct": [
+        -4.078530935782351e-05,
+        0.00013644962161057925
+      ],
+      "bootstrap_draws": 1000,
+      "bootstrap_seed": 5461
+    }
+  },
+  "historical_reserve": {
+    "parent_file": "/dev/shm/deezer_equal_scenario_heads/reserve_65000_70000.npz",
+    "parent_sha256": "046ce74c49291f6be50c5799785672fd9e76beaed8b73086415198319ab4aa9b",
+    "metrics": {
+      "parent": {
+        "title_only": {
+          "ndcg": 0.1352522666352017,
+          "recall": 0.09381004078267693,
+          "score": 0.11078226524498415
+        },
+        "title_first_1": {
+          "ndcg": 0.23710725214999892,
+          "recall": 0.17350111716541747,
+          "score": 0.20037766499808457
+        },
+        "first_5": {
+          "ndcg": 0.2266454753211692,
+          "recall": 0.218625348597113,
+          "score": 0.22256318352061022
+        },
+        "first_10": {
+          "ndcg": 0.27648354861063434,
+          "recall": 0.21332831203229946,
+          "score": 0.24083438344015007
+        },
+        "title_first_10": {
+          "ndcg": 0.24665903293045738,
+          "recall": 0.1993588769219473,
+          "score": 0.22050086645149317
+        },
+        "title_random_25": {
+          "ndcg": 0.41612202839105766,
+          "recall": 0.33631746582147964,
+          "score": 0.37198766714774195
+        },
+        "overall": {
+          "ndcg": 0.25216110419931476,
+          "recall": 0.20303238073946173,
+          "score": 0.22494552760290204
+        }
+      },
+      "challenger": {
+        "title_only": {
+          "ndcg": 0.1352612947303703,
+          "recall": 0.09382733463989885,
+          "score": 0.11079735209363029
+        },
+        "title_first_1": {
+          "ndcg": 0.23711166849943424,
+          "recall": 0.17345685059577343,
+          "score": 0.20034971676863278
+        },
+        "first_5": {
+          "ndcg": 0.22672822542806517,
+          "recall": 0.21867768110298955,
+          "score": 0.2226301979843561
+        },
+        "first_10": {
+          "ndcg": 0.2764264711458777,
+          "recall": 0.21312258253779878,
+          "score": 0.2406815944964992
+        },
+        "title_first_10": {
+          "ndcg": 0.2467041851456686,
+          "recall": 0.1994739624831554,
+          "score": 0.22058929436016778
+        },
+        "title_random_25": {
+          "ndcg": 0.4162042292521085,
+          "recall": 0.3363954010621776,
+          "score": 0.3720681833568523
+        },
+        "overall": {
+          "ndcg": 0.25219555426526663,
+          "recall": 0.2030790488880733,
+          "score": 0.22498787737887946
+        }
+      },
+      "changed_lists": 4148,
+      "score_difference": 4.234977597741829e-05,
+      "paired_bootstrap_95pct": [
+        -4.078530935782351e-05,
+        0.00013644962161057925
+      ],
+      "bootstrap_draws": 1000,
+      "bootstrap_seed": 5461
+    },
+    "same_parent_bytes_as_aligned": true
+  },
+  "method": {
+    "score": "B+C float32 dot product plus item bias",
+    "residual": "sqrt of shifted native values scaled to one, multiplied by 0.010 and the parent's score span from rank 1 to 50",
+    "ranking": "stable dense resort followed by the parent near-vote replay without changing its weights"
+  },
+  "seconds": 46.88590892600041
+}

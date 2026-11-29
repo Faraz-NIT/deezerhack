@@ -1,0 +1,66 @@
+{
+  "development": {
+    "playlist": {
+      "queries": 1583,
+      "mean_ndcg_recall": [
+        0.044501543241965466,
+        0.04091831878615901
+      ],
+      "extra_hits_outside_parent": 1043,
+      "slots_outside_candidate_pool": 64575,
+      "hits_outside_candidate_pool": 561
+    },
+    "forward_window": {
+      "queries": 1583,
+      "mean_ndcg_recall": [
+        0.048184325784969215,
+        0.043584147901476765
+      ],
+      "extra_hits_outside_parent": 1002,
+      "slots_outside_candidate_pool": 63967,
+      "hits_outside_candidate_pool": 531
+    },
+    "shuffled": {
+      "queries": 1583,
+      "mean_ndcg_recall": [
+        4.648556446371937e-05,
+        3.0976326132850946e-05
+      ],
+      "extra_hits_outside_parent": 4,
+      "slots_outside_candidate_pool": 79131,
+      "hits_outside_candidate_pool": 4
+    }
+  },
+  "fixed": {
+    "playlist": {
+      "queries": 1568,
+      "mean_ndcg_recall": [
+        0.04655137429354279,
+        0.042217437723433726
+      ],
+      "extra_hits_outside_parent": 1084,
+      "slots_outside_candidate_pool": 63459,
+      "hits_outside_candidate_pool": 552
+    },
+    "forward_window": {
+      "queries": 1568,
+      "mean_ndcg_recall": [
+        0.0530598326026438,
+        0.04619466188306808
+      ],
+      "extra_hits_outside_parent": 1125,
+      "slots_outside_candidate_pool": 62748,
+      "hits_outside_candidate_pool": 578
+    },
+    "shuffled": {
+      "queries": 1568,
+      "mean_ndcg_recall": [
+        9.811283496996432e-05,
+        8.499162853372551e-05
+      ],
+      "extra_hits_outside_parent": 6,
+      "slots_outside_candidate_pool": 78375,
+      "hits_outside_candidate_pool": 6
+    }
+  }
+}

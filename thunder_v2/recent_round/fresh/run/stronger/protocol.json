@@ -1,0 +1,16 @@
+{
+  "primary": "previously locked equal probability blend on shared candidates; combined-only probability on new ALS or artist tracks",
+  "controls": [
+    "ordinary",
+    "fresh selected single-seed",
+    "fresh selected pair-seed"
+  ],
+  "models": {
+    "ordinary": "665590787d47013b03760e522e326b1e00bf502bdd22de93d1b3bd9b3eeddc13",
+    "combined": "6b953725969c01818c96599743d91b32a5336a2c62919564c60bd4ee140ed21e",
+    "als": "ed1cb05d1beaeb99369c00727916437899e8219154de63919ee754d8939b4449",
+    "artist": "6a550ae2426ce6b80914b224bf6a3fdb98f3281b2dd86a47df4f912513b6a93a"
+  },
+  "recipe_source": "tools/replicate_fresh_retrieval.py",
+  "rows_sha256": "31cfed6887bbe1a0ffc5551f19407f7d58320bedbd43d8fefbba8daa5d4a7cee"
+}

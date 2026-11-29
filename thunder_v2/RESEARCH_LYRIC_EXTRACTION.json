@@ -1,0 +1,11 @@
+{
+  "catalog_hash": "73c8fa8ba8cfd2b080e9c9afee24714d40550aaf38e379b0993795becf4e69e3",
+  "metadata_rows": 8249131,
+  "source_shards": 6,
+  "shortlisted": 985903,
+  "embedded": 342037,
+  "sampled_documents": 59900,
+  "vocabulary": 32768,
+  "dimensions": 48,
+  "explained_variance": 0.11630259454250336
+}

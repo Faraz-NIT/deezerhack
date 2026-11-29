@@ -1,0 +1,3 @@
+n_bce|--entdim 0 --audio 0 --blocks X,cooc,nn,ver --epochs 3 --loss bce
+n_notab|--entdim 0 --audio 0 --blocks X,cooc,nn,ver --epochs 3 --notab 1
+n_aud|--entdim 0 --audio 1 --blocks X,cooc,nn,ver --epochs 3

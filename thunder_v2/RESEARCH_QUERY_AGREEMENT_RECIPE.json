@@ -1,0 +1,77 @@
+{
+  "selected": "constant_tower",
+  "locked_gate_quantile": 0.95,
+  "locked_threshold": 0.0009715017513372004,
+  "action_names": [
+    "parent",
+    "constant_half_rrf",
+    "constant_tower"
+  ],
+  "fit_rows": [
+    60000,
+    62000
+  ],
+  "selection_rows": [
+    62000,
+    63500
+  ],
+  "confirmation_rows": [
+    63500,
+    65000
+  ],
+  "thresholds_from_fit": {
+    "0.5": 0.00015661210636608303,
+    "0.65": 0.00031190848676487803,
+    "0.8": 0.0005110757192596793,
+    "0.9": 0.0007663317956030369,
+    "0.95": 0.0009715017513372004
+  },
+  "shuffle_seed": 90431,
+  "feature_names": [
+    "scenario",
+    "seen_count",
+    "score_span_10",
+    "score_span_50",
+    "near_weight",
+    "near_depth",
+    "title_donor_count",
+    "seed_popularity",
+    "seed_artist_diversity",
+    "seed_album_diversity",
+    "tower_new_tracks",
+    "tower_rank_movements",
+    "native_mm_overlap",
+    "title_song_overlap",
+    "native_coverage",
+    "native_head_overlap",
+    "native_tower_overlap",
+    "native_tower_minus_head_discounted",
+    "native_score_concentration",
+    "multimodal_coverage",
+    "multimodal_head_overlap",
+    "multimodal_tower_overlap",
+    "multimodal_tower_minus_head_discounted",
+    "multimodal_score_concentration",
+    "title_knn_coverage",
+    "title_knn_head_overlap",
+    "title_knn_tower_overlap",
+    "title_knn_tower_minus_head_discounted",
+    "title_knn_score_concentration",
+    "song_knn_coverage",
+    "song_knn_head_overlap",
+    "song_knn_tower_overlap",
+    "song_knn_tower_minus_head_discounted",
+    "song_knn_score_concentration"
+  ],
+  "paper_sources": [
+    "https://people.engr.tamu.edu/caverlee/pubs/zhao18recsyschallenge.pdf",
+    "https://ssanner.github.io/papers/recsys18_challenge.pdf",
+    "https://research.ibm.com/publications/an-enhanced-approach-to-query-performance-prediction-using-reference-lists"
+  ],
+  "tower_recipe_sha256": "ff5225f6f744d4dd61ce064bbeab9f81c7a36ac1a7e3fe8f9747ce7d99bc42e0",
+  "model_sha256": "485de3473b57c5e2c94698c355f08be8cfb6517b45879739e3a7cdbbaf0db3db",
+  "train_donor_recipe_sha256": "0dda01d0e21c9e4f26cf92cce6cbd5637489438521a4fa91f82495e35e0e4c8f",
+  "risk_target": "Delta of macro harmonic score's first derivative at the fit-slice native metrics per playlist.",
+  "constant_half_rrf": "Equal reciprocal rank weights k=60, censored at rank 50, incumbent priority on ties.",
+  "retrieval_inputs": "Archived native, multimodal, title and song-level KNN vote lists, formed without original evaluation donor aliases."
+}

@@ -1,0 +1,85 @@
+{
+  "graph": {
+    "train_playlists": 890000,
+    "nonempty_projected_train_playlists": 858989,
+    "binary_edges": 38313643,
+    "vocabulary": 262144,
+    "min_track_degree": 28,
+    "max_track_degree": 18847
+  },
+  "holdout_aliases_excluded": 110000,
+  "training_trace": [
+    {
+      "epoch": 0,
+      "negative_log_likelihood_per_observed_edge": 8.45421868138668,
+      "all_pairs_rate": 38313643.7602095
+    },
+    {
+      "epoch": 1,
+      "negative_log_likelihood_per_observed_edge": 8.299421709749142,
+      "all_pairs_rate": 38313643.02365628
+    },
+    {
+      "epoch": 2,
+      "negative_log_likelihood_per_observed_edge": 8.221004679071799,
+      "all_pairs_rate": 38313641.90050115
+    },
+    {
+      "epoch": 3,
+      "negative_log_likelihood_per_observed_edge": 8.135127150499924,
+      "all_pairs_rate": 38313642.976138964
+    },
+    {
+      "epoch": 4,
+      "negative_log_likelihood_per_observed_edge": 8.006162001214106,
+      "all_pairs_rate": 38313642.73500548
+    },
+    {
+      "epoch": 5,
+      "negative_log_likelihood_per_observed_edge": 7.791344161172815,
+      "all_pairs_rate": 38313642.54510991
+    },
+    {
+      "epoch": 6,
+      "negative_log_likelihood_per_observed_edge": 7.470497823733942,
+      "all_pairs_rate": 38313643.015265286
+    },
+    {
+      "epoch": 7,
+      "negative_log_likelihood_per_observed_edge": 7.088836039336807,
+      "all_pairs_rate": 38313641.17206004
+    },
+    {
+      "epoch": 8,
+      "negative_log_likelihood_per_observed_edge": 6.727407576791475,
+      "all_pairs_rate": 38313640.2984923
+    },
+    {
+      "epoch": 9,
+      "negative_log_likelihood_per_observed_edge": 6.439628191474666,
+      "all_pairs_rate": 38313638.15693977
+    },
+    {
+      "epoch": 10,
+      "negative_log_likelihood_per_observed_edge": 6.2278912459093325,
+      "all_pairs_rate": 38313636.683701396
+    },
+    {
+      "epoch": 11,
+      "negative_log_likelihood_per_observed_edge": 6.073239856215128,
+      "all_pairs_rate": 38313636.291210964
+    },
+    {
+      "epoch": 12,
+      "negative_log_likelihood_per_observed_edge": 5.959573348705246,
+      "all_pairs_rate": 38313635.502510235
+    }
+  ],
+  "rank": 64,
+  "posterior_iterations": 20,
+  "gamma_shape_pseudocount": 0.35,
+  "gamma_rate": 0.1,
+  "permuted_factor_tracks": 262117,
+  "gpu_peak_bytes": 1637989376,
+  "seconds": 27.333971599000506
+}

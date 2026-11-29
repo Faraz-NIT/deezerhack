@@ -1,0 +1,381 @@
+{
+  "note": "Only visible features are compared. Each scenario contains the same number of masked training and official playlists. Source labels are used only for this diagnostic.",
+  "scenarios": {
+    "title_only": {
+      "n_each": 702,
+      "cross_validated_auc": 0.492039431498121,
+      "visible_features": {
+        "title_length": {
+          "masked_mean": 9.091168091168091,
+          "official_mean": 8.806267806267806,
+          "standardized_difference": -0.060974510247961
+        },
+        "title_words": {
+          "masked_mean": 1.5142450142450143,
+          "official_mean": 1.5213675213675213,
+          "standardized_difference": 0.009754607500358524
+        },
+        "title_train_frequency": {
+          "masked_mean": 4.447904295506885,
+          "official_mean": 4.336577969179973,
+          "standardized_difference": -0.045160132321789
+        }
+      }
+    },
+    "title_first_1": {
+      "n_each": 682,
+      "cross_validated_auc": 0.5206138578099604,
+      "visible_features": {
+        "title_length": {
+          "masked_mean": 9.32258064516129,
+          "official_mean": 8.894428152492669,
+          "standardized_difference": -0.08886697383374036
+        },
+        "title_words": {
+          "masked_mean": 1.5821114369501466,
+          "official_mean": 1.5175953079178885,
+          "standardized_difference": -0.08454990255918668
+        },
+        "title_train_frequency": {
+          "masked_mean": 4.4675697510831185,
+          "official_mean": 4.534231245182511,
+          "standardized_difference": 0.02638195919130696
+        },
+        "log_seed_frequency_mean": {
+          "masked_mean": 4.58385693228037,
+          "official_mean": 4.813432582698671,
+          "standardized_difference": 0.0908794736682043
+        },
+        "log_seed_frequency_min": {
+          "masked_mean": 4.58385693228037,
+          "official_mean": 4.813432582698671,
+          "standardized_difference": 0.0908794736682043
+        },
+        "log_seed_frequency_max": {
+          "masked_mean": 4.58385693228037,
+          "official_mean": 4.813432582698671,
+          "standardized_difference": 0.0908794736682043
+        },
+        "log_seed_frequency_first": {
+          "masked_mean": 4.58385693228037,
+          "official_mean": 4.813432582698671,
+          "standardized_difference": 0.0908794736682043
+        },
+        "artist_diversity": {
+          "masked_mean": 1.0,
+          "official_mean": 1.0,
+          "standardized_difference": 0.0
+        },
+        "album_diversity": {
+          "masked_mean": 1.0,
+          "official_mean": 1.0,
+          "standardized_difference": 0.0
+        },
+        "collab_coverage": {
+          "masked_mean": 0.875366568914956,
+          "official_mean": 0.9105571847507331,
+          "standardized_difference": 0.11401071394768796
+        },
+        "audio_coverage": {
+          "masked_mean": 0.966275659824047,
+          "official_mean": 0.9780058651026393,
+          "standardized_difference": 0.07132346042275799
+        }
+      }
+    },
+    "first_5": {
+      "n_each": 710,
+      "cross_validated_auc": 0.5334973219599286,
+      "visible_features": {
+        "log_seed_frequency_mean": {
+          "masked_mean": 4.421061656974115,
+          "official_mean": 4.67835995724486,
+          "standardized_difference": 0.1269528581426855
+        },
+        "log_seed_frequency_min": {
+          "masked_mean": 2.6711196317756682,
+          "official_mean": 2.8952062227164417,
+          "standardized_difference": 0.10573690160903366
+        },
+        "log_seed_frequency_max": {
+          "masked_mean": 6.099385003777182,
+          "official_mean": 6.305174211409558,
+          "standardized_difference": 0.09357401940695112
+        },
+        "log_seed_frequency_first": {
+          "masked_mean": 4.489585160670081,
+          "official_mean": 4.8149894502946875,
+          "standardized_difference": 0.12940848617479192
+        },
+        "artist_diversity": {
+          "masked_mean": 0.7416901408450705,
+          "official_mean": 0.7231924882629108,
+          "standardized_difference": -0.06487152079376036
+        },
+        "album_diversity": {
+          "masked_mean": 0.8542957746478873,
+          "official_mean": 0.8349295774647888,
+          "standardized_difference": -0.07867384669910024
+        },
+        "neighbor_artist_match": {
+          "masked_mean": 0.28661971830985916,
+          "official_mean": 0.3120592383638928,
+          "standardized_difference": 0.07065584857821841
+        },
+        "neighbor_album_match": {
+          "masked_mean": 0.15669014084507044,
+          "official_mean": 0.18053596614950634,
+          "standardized_difference": 0.07919372403711919
+        },
+        "mean_collab_similarity": {
+          "masked_mean": 0.7860454944491209,
+          "official_mean": 0.7994325026978542,
+          "standardized_difference": 0.07790402914053735
+        },
+        "consecutive_collab_similarity": {
+          "masked_mean": 0.805201181253039,
+          "official_mean": 0.8164279553205219,
+          "standardized_difference": 0.0670673388704532
+        },
+        "collab_coverage": {
+          "masked_mean": 0.8557746478873239,
+          "official_mean": 0.887887323943662,
+          "standardized_difference": 0.14254499786729893
+        },
+        "audio_coverage": {
+          "masked_mean": 0.964507042253521,
+          "official_mean": 0.9771830985915494,
+          "standardized_difference": 0.11216523069280336
+        }
+      }
+    },
+    "first_10": {
+      "n_each": 722,
+      "cross_validated_auc": 0.4888515665165246,
+      "visible_features": {
+        "log_seed_frequency_mean": {
+          "masked_mean": 4.447702923328407,
+          "official_mean": 4.609300372725912,
+          "standardized_difference": 0.08102084918148768
+        },
+        "log_seed_frequency_min": {
+          "masked_mean": 2.1885629751675877,
+          "official_mean": 2.3002935302084073,
+          "standardized_difference": 0.057828662799015246
+        },
+        "log_seed_frequency_max": {
+          "masked_mean": 6.580686516040879,
+          "official_mean": 6.743206246370841,
+          "standardized_difference": 0.07690577266295029
+        },
+        "log_seed_frequency_first": {
+          "masked_mean": 4.627118363695137,
+          "official_mean": 4.821926635652255,
+          "standardized_difference": 0.0792619848026414
+        },
+        "artist_diversity": {
+          "masked_mean": 0.6442443828870421,
+          "official_mean": 0.666112650046168,
+          "standardized_difference": 0.07542408526229473
+        },
+        "album_diversity": {
+          "masked_mean": 0.7955216989843027,
+          "official_mean": 0.8066943674976916,
+          "standardized_difference": 0.04428234924183565
+        },
+        "neighbor_artist_match": {
+          "masked_mean": 0.3265537747878468,
+          "official_mean": 0.30301631271160356,
+          "standardized_difference": -0.0716938423788212
+        },
+        "neighbor_album_match": {
+          "masked_mean": 0.17918975069252077,
+          "official_mean": 0.1723607263773469,
+          "standardized_difference": -0.02530675121756115
+        },
+        "mean_collab_similarity": {
+          "masked_mean": 0.7880983581229791,
+          "official_mean": 0.7825481797272291,
+          "standardized_difference": -0.03340315128954739
+        },
+        "consecutive_collab_similarity": {
+          "masked_mean": 0.8218221850427513,
+          "official_mean": 0.8152692089735092,
+          "standardized_difference": -0.04338525016096469
+        },
+        "collab_coverage": {
+          "masked_mean": 0.874792243767313,
+          "official_mean": 0.8799168975069251,
+          "standardized_difference": 0.024395526327688002
+        },
+        "audio_coverage": {
+          "masked_mean": 0.9663434903047092,
+          "official_mean": 0.9704986149584488,
+          "standardized_difference": 0.03469270051728781
+        }
+      }
+    },
+    "title_first_10": {
+      "n_each": 3500,
+      "cross_validated_auc": 0.5120727346938775,
+      "visible_features": {
+        "title_length": {
+          "masked_mean": 8.815142857142858,
+          "official_mean": 8.840857142857143,
+          "standardized_difference": 0.005504334195797313
+        },
+        "title_words": {
+          "masked_mean": 1.5274285714285714,
+          "official_mean": 1.526857142857143,
+          "standardized_difference": -0.0007708303053042207
+        },
+        "title_train_frequency": {
+          "masked_mean": 4.503344898606675,
+          "official_mean": 4.454275324528202,
+          "standardized_difference": -0.01993637612966889
+        },
+        "log_seed_frequency_mean": {
+          "masked_mean": 4.556271899138019,
+          "official_mean": 4.616347728355647,
+          "standardized_difference": 0.030992300400990536
+        },
+        "log_seed_frequency_min": {
+          "masked_mean": 2.2272127716275905,
+          "official_mean": 2.2687394951821687,
+          "standardized_difference": 0.021714250747045583
+        },
+        "log_seed_frequency_max": {
+          "masked_mean": 6.741881313944127,
+          "official_mean": 6.783699896487395,
+          "standardized_difference": 0.0202073135863181
+        },
+        "log_seed_frequency_first": {
+          "masked_mean": 4.708810934474728,
+          "official_mean": 4.828501176506679,
+          "standardized_difference": 0.048855401500801914
+        },
+        "artist_diversity": {
+          "masked_mean": 0.6562367025499349,
+          "official_mean": 0.6647415134482868,
+          "standardized_difference": 0.0286441547217053
+        },
+        "album_diversity": {
+          "masked_mean": 0.7915078911435014,
+          "official_mean": 0.804155949318853,
+          "standardized_difference": 0.0482829491034956
+        },
+        "neighbor_artist_match": {
+          "masked_mean": 0.3131449263524735,
+          "official_mean": 0.3090610922848705,
+          "standardized_difference": -0.012099530113875403
+        },
+        "neighbor_album_match": {
+          "masked_mean": 0.1858885349451387,
+          "official_mean": 0.17366186257298002,
+          "standardized_difference": -0.04364414589627387
+        },
+        "mean_collab_similarity": {
+          "masked_mean": 0.7850320702323513,
+          "official_mean": 0.7818061453024037,
+          "standardized_difference": -0.019869910007043703
+        },
+        "consecutive_collab_similarity": {
+          "masked_mean": 0.8167252238361135,
+          "official_mean": 0.8113734788540039,
+          "standardized_difference": -0.03579645129774656
+        },
+        "collab_coverage": {
+          "masked_mean": 0.8828,
+          "official_mean": 0.8894000000000002,
+          "standardized_difference": 0.03373944772522055
+        },
+        "audio_coverage": {
+          "masked_mean": 0.9709714285714286,
+          "official_mean": 0.9754571428571428,
+          "standardized_difference": 0.042777256578100414
+        }
+      }
+    },
+    "title_random_25": {
+      "n_each": 684,
+      "cross_validated_auc": 0.5086949830717145,
+      "visible_features": {
+        "title_length": {
+          "masked_mean": 8.77046783625731,
+          "official_mean": 8.293859649122806,
+          "standardized_difference": -0.10569016809385709
+        },
+        "title_words": {
+          "masked_mean": 1.4956140350877194,
+          "official_mean": 1.4663742690058479,
+          "standardized_difference": -0.04149672319798478
+        },
+        "title_train_frequency": {
+          "masked_mean": 4.484058515440086,
+          "official_mean": 4.703306201269148,
+          "standardized_difference": 0.0901166476773314
+        },
+        "log_seed_frequency_mean": {
+          "masked_mean": 4.4261273580841,
+          "official_mean": 4.448032557456142,
+          "standardized_difference": 0.012338593596987022
+        },
+        "log_seed_frequency_min": {
+          "masked_mean": 1.087311620078347,
+          "official_mean": 1.1043940453944279,
+          "standardized_difference": 0.01242676135160351
+        },
+        "log_seed_frequency_max": {
+          "masked_mean": 7.532032158902556,
+          "official_mean": 7.512544104940216,
+          "standardized_difference": -0.010975338451582137
+        },
+        "log_seed_frequency_first": {
+          "masked_mean": 4.896684953438301,
+          "official_mean": 4.820823167303239,
+          "standardized_difference": -0.030581002084006912
+        },
+        "artist_diversity": {
+          "masked_mean": 0.7114145674014095,
+          "official_mean": 0.7110049277783832,
+          "standardized_difference": -0.0016905640866860107
+        },
+        "album_diversity": {
+          "masked_mean": 0.8495331009146799,
+          "official_mean": 0.8561206458174422,
+          "standardized_difference": 0.034156968250199045
+        },
+        "neighbor_artist_match": {
+          "masked_mean": 0.20940102782208048,
+          "official_mean": 0.2116186187393618,
+          "standardized_difference": 0.008957353395072845
+        },
+        "neighbor_album_match": {
+          "masked_mean": 0.11586035796562112,
+          "official_mean": 0.11232943469785577,
+          "standardized_difference": -0.019132578539034772
+        },
+        "mean_collab_similarity": {
+          "masked_mean": 0.6979815178605564,
+          "official_mean": 0.7077536627211991,
+          "standardized_difference": 0.05505061683630918
+        },
+        "consecutive_collab_similarity": {
+          "masked_mean": 0.7528592530175073,
+          "official_mean": 0.7629535772609676,
+          "standardized_difference": 0.06386877787116682
+        },
+        "collab_coverage": {
+          "masked_mean": 0.8819298245614036,
+          "official_mean": 0.87953216374269,
+          "standardized_difference": -0.014336157283187531
+        },
+        "audio_coverage": {
+          "masked_mean": 0.9698830409356727,
+          "official_mean": 0.9702339181286551,
+          "standardized_difference": 0.003978133508585607
+        }
+      }
+    }
+  }
+}

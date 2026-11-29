@@ -1,0 +1,53 @@
+{
+  "confirmation": {
+    "gated_locked": {
+      "harmonic": 0.22757260838536747,
+      "gained": 14,
+      "lost": 20
+    },
+    "static_locked": {
+      "harmonic": 0.2279369711212874,
+      "gained": 6,
+      "lost": 11
+    },
+    "shuffle_locked": {
+      "harmonic": 0.2275958136145613,
+      "gained": 12,
+      "lost": 19
+    }
+  },
+  "fixed": {
+    "gated_locked": {
+      "harmonic": 0.2278026880912986,
+      "gained": 277,
+      "lost": 296
+    },
+    "static_locked": {
+      "harmonic": 0.22783677130624094,
+      "gained": 198,
+      "lost": 207
+    },
+    "shuffle_locked": {
+      "harmonic": 0.22767499973678315,
+      "gained": 336,
+      "lost": 400
+    }
+  },
+  "reserve": {
+    "gated_locked": {
+      "harmonic": 0.22493947318358365,
+      "gained": 154,
+      "lost": 159
+    },
+    "static_locked": {
+      "harmonic": 0.22502056716592142,
+      "gained": 103,
+      "lost": 105
+    },
+    "shuffle_locked": {
+      "harmonic": 0.22488856258955656,
+      "gained": 170,
+      "lost": 203
+    }
+  }
+}

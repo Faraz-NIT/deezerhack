@@ -1,0 +1,60 @@
+{
+  "chosen": 0.025,
+  "selection": {
+    "0.0": {
+      "playlists": 1500,
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "plain_recall": 0.19754923913377603,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "membership_slots": 0,
+      "changed_playlists": 0
+    },
+    "0.01": {
+      "playlists": 1500,
+      "harmonic": 0.2223121919011137,
+      "ndcg": 0.2506413340885169,
+      "recall": 0.19973663559697324,
+      "plain_recall": 0.19771870790809187,
+      "correct_added": 114,
+      "correct_displaced": 91,
+      "membership_slots": 1360,
+      "changed_playlists": 859
+    },
+    "0.025": {
+      "playlists": 1500,
+      "harmonic": 0.22231444240664155,
+      "ndcg": 0.2504779634410462,
+      "recall": 0.19984414338868245,
+      "plain_recall": 0.19785826101870718,
+      "correct_added": 231,
+      "correct_displaced": 210,
+      "membership_slots": 3062,
+      "changed_playlists": 1201
+    },
+    "0.05": {
+      "playlists": 1500,
+      "harmonic": 0.2212996212834797,
+      "ndcg": 0.24950300018169697,
+      "recall": 0.1988248150159078,
+      "plain_recall": 0.19688760255529086,
+      "correct_added": 421,
+      "correct_displaced": 422,
+      "membership_slots": 5565,
+      "changed_playlists": 1332
+    },
+    "0.1": {
+      "playlists": 1500,
+      "harmonic": 0.21854214495823113,
+      "ndcg": 0.24574257461287857,
+      "recall": 0.1967630916483113,
+      "plain_recall": 0.19492100931446088,
+      "correct_added": 691,
+      "correct_displaced": 832,
+      "membership_slots": 9747,
+      "changed_playlists": 1408
+    }
+  }
+}

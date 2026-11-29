@@ -1,0 +1,352 @@
+{
+  "fit": {
+    "fit_playlists": 4654,
+    "calibration_playlists": 1151,
+    "pairs": 392184,
+    "discordant_pairs": 48662
+  },
+  "selection": {
+    "fractions": [
+      0.0,
+      0.025,
+      0.075,
+      0.2,
+      0.5,
+      1.0
+    ],
+    "selection": {
+      "item": [
+        {
+          "harmonic": 0.22227250472498797,
+          "ndcg": 0.2507449966367018,
+          "recall": 0.199606832435334,
+          "swaps": 0,
+          "gained": 0,
+          "displaced": 0
+        },
+        {
+          "harmonic": 0.22226279216485628,
+          "ndcg": 0.250735583134623,
+          "recall": 0.19959713236161342,
+          "swaps": 18,
+          "gained": 0,
+          "displaced": 1
+        },
+        {
+          "harmonic": 0.22223980930404402,
+          "ndcg": 0.250713696148759,
+          "recall": 0.19957393314055324,
+          "swaps": 53,
+          "gained": 1,
+          "displaced": 4
+        },
+        {
+          "harmonic": 0.2221197645014879,
+          "ndcg": 0.25061304354147856,
+          "recall": 0.1994441032276716,
+          "swaps": 140,
+          "gained": 6,
+          "displaced": 18
+        },
+        {
+          "harmonic": 0.22190463410653635,
+          "ndcg": 0.25042887315717804,
+          "recall": 0.1992138643940105,
+          "swaps": 366,
+          "gained": 13,
+          "displaced": 42
+        },
+        {
+          "harmonic": 0.22157710558539664,
+          "ndcg": 0.25016431398440525,
+          "recall": 0.1988533879186415,
+          "swaps": 726,
+          "gained": 21,
+          "displaced": 73
+        }
+      ],
+      "pair": [
+        {
+          "harmonic": 0.22227250472498797,
+          "ndcg": 0.2507449966367018,
+          "recall": 0.199606832435334,
+          "swaps": 0,
+          "gained": 0,
+          "displaced": 0
+        },
+        {
+          "harmonic": 0.22223689314610626,
+          "ndcg": 0.25071379079744366,
+          "recall": 0.19956916989345957,
+          "swaps": 24,
+          "gained": 1,
+          "displaced": 4
+        },
+        {
+          "harmonic": 0.2222474226264934,
+          "ndcg": 0.25071471788947525,
+          "recall": 0.19958556511674713,
+          "swaps": 61,
+          "gained": 3,
+          "displaced": 6
+        },
+        {
+          "harmonic": 0.2221922224577912,
+          "ndcg": 0.25069587821097694,
+          "recall": 0.19950847893555068,
+          "swaps": 149,
+          "gained": 8,
+          "displaced": 11
+        },
+        {
+          "harmonic": 0.2219510796362484,
+          "ndcg": 0.2505322704993008,
+          "recall": 0.1992233110134779,
+          "swaps": 350,
+          "gained": 12,
+          "displaced": 26
+        },
+        {
+          "harmonic": 0.22136968830686857,
+          "ndcg": 0.25006807670727416,
+          "recall": 0.19858017059119476,
+          "swaps": 726,
+          "gained": 26,
+          "displaced": 79
+        }
+      ]
+    },
+    "chosen": {
+      "item": 0,
+      "pair": 0
+    },
+    "thresholds": {
+      "item": [
+        "inf",
+        -0.012210005894303322,
+        -0.021211514249444008,
+        -0.029132042080163956,
+        -0.040155477821826935,
+        "-inf"
+      ],
+      "pair": [
+        "inf",
+        -0.013882306171581149,
+        -0.037012770771980286,
+        -0.059201765805482864,
+        -0.0879376158118248,
+        "-inf"
+      ]
+    }
+  },
+  "confirmation": {
+    "parent": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0
+    },
+    "item_locked": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ]
+    },
+    "item_active20": {
+      "harmonic": 0.23243354524760537,
+      "ndcg": 0.2612192714702208,
+      "recall": 0.20936232767660298,
+      "swaps": 160,
+      "gained": 7,
+      "displaced": 15,
+      "paired_95_harmonic_delta": [
+        -0.00017540800565662081,
+        6.197868857863666e-06
+      ]
+    },
+    "item_matched": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ]
+    },
+    "pair_locked": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ]
+    },
+    "pair_active20": {
+      "harmonic": 0.23241619166839678,
+      "ndcg": 0.2611964936108757,
+      "recall": 0.2093488005008619,
+      "swaps": 139,
+      "gained": 4,
+      "displaced": 14,
+      "paired_95_harmonic_delta": [
+        -0.00019017157659797292,
+        -4.3317819800625644e-05
+      ]
+    }
+  },
+  "fixed": {
+    "parent": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0
+    },
+    "item_locked": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ]
+    },
+    "item_active20": {
+      "harmonic": 0.22775514951272705,
+      "ndcg": 0.2553008552324289,
+      "recall": 0.2055746559493422,
+      "swaps": 1001,
+      "gained": 53,
+      "displaced": 103,
+      "paired_95_harmonic_delta": [
+        -0.00017831082328671616,
+        -5.778042242388924e-05
+      ]
+    },
+    "item_matched": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ]
+    },
+    "pair_locked": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ]
+    },
+    "pair_active20": {
+      "harmonic": 0.22781385172067997,
+      "ndcg": 0.25532468591680507,
+      "recall": 0.2056548629919452,
+      "swaps": 929,
+      "gained": 28,
+      "displaced": 75,
+      "paired_95_harmonic_delta": [
+        -0.00011094643468950242,
+        5.303754022330938e-06
+      ]
+    }
+  },
+  "reserve": {
+    "parent": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0
+    },
+    "item_locked": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ]
+    },
+    "item_active20": {
+      "harmonic": 0.2248880348505461,
+      "ndcg": 0.2521836020891444,
+      "recall": 0.20292415650074028,
+      "swaps": 501,
+      "gained": 30,
+      "displaced": 46,
+      "paired_95_harmonic_delta": [
+        -0.000259486773704623,
+        -3.590569177315677e-05
+      ]
+    },
+    "item_matched": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ]
+    },
+    "pair_locked": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "swaps": 0,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ]
+    },
+    "pair_active20": {
+      "harmonic": 0.22494372184444497,
+      "ndcg": 0.25218957035465456,
+      "recall": 0.20301098835778425,
+      "swaps": 480,
+      "gained": 18,
+      "displaced": 39,
+      "paired_95_harmonic_delta": [
+        -0.00012910367015355682,
+        -2.7190181420514562e-05
+      ]
+    }
+  }
+}

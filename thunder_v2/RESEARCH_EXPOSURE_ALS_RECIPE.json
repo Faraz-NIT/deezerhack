@@ -1,0 +1,53 @@
+{
+  "training": {
+    "train_playlists": 890000,
+    "nonempty_projected_train_playlists": 881756,
+    "binary_edges": 48096791,
+    "vocabulary": 1048576,
+    "min_track_degree": 6,
+    "max_track_degree": 18847
+  },
+  "all_heldout_aliases_excluded": 110000,
+  "item_count": 1048576,
+  "rank": 48,
+  "epochs": 5,
+  "observed_bonus": 160.0,
+  "regularization": 1.5,
+  "missing_exposure_power": 0.35,
+  "donor_exponent": 0.6,
+  "degrees_from": "distinct raw train-only playlist occurrence among eligible tracks",
+  "initialization_seed": 66183,
+  "objective_note": "Exact alternating normal equations. Stochastic diagnostic uses fixed sampled observed correction and exact missing/regularizer terms.",
+  "trace": [
+    {
+      "epoch": 1,
+      "observed_correction_sample_training_objective_per_edge": 115.11077117919922,
+      "seconds": 1.1776970789942425
+    },
+    {
+      "epoch": 2,
+      "observed_correction_sample_training_objective_per_edge": 91.24046325683594,
+      "seconds": 0.7505192850003368
+    },
+    {
+      "epoch": 3,
+      "observed_correction_sample_training_objective_per_edge": 86.6710433959961,
+      "seconds": 0.7507867510066717
+    },
+    {
+      "epoch": 4,
+      "observed_correction_sample_training_objective_per_edge": 85.61320495605469,
+      "seconds": 0.7505304689984769
+    },
+    {
+      "epoch": 5,
+      "observed_correction_sample_training_objective_per_edge": 85.20281219482422,
+      "seconds": 0.750532497993845
+    }
+  ],
+  "archive_control_items": 2259311,
+  "spectral_control_items": 262144,
+  "proposal_depth": 96,
+  "gpu_peak_bytes": 5024744960,
+  "seconds": 29.31412998199812
+}

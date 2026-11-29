@@ -1,0 +1,9 @@
+{
+  "protocol": "074defa227b4968d1dc4d025f89d8e43b42f2ed7948deb1fc29b137d877faeb8",
+  "visible": "46ca057acaee5cd12e1e1eac1e16a3ae21e73613e87a87c8ba190659cc6b395f",
+  "sealed": "4eb2a9138484c773f12f2569b85ab68172176506b5a00b9fd2586d44d6147935",
+  "rows": 7000,
+  "prior_aliases": 33300,
+  "overlap": 0,
+  "eligible_pre_mask": 17400
+}

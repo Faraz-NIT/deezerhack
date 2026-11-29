@@ -1,0 +1,221 @@
+{
+  "xenc3_blend_weight": 0.8,
+  "fit_window": [
+    50000,
+    52000
+  ],
+  "selection_window": [
+    52000,
+    56000
+  ],
+  "confirmation_window": [
+    56000,
+    60000
+  ],
+  "fit": {
+    "queries": 1657,
+    "pairs": 53788,
+    "objective": 0.5698161331222029
+  },
+  "audio_coverage": {
+    "queries_with_audio": 8921,
+    "candidates_with_audio": 972041
+  },
+  "coefficients": {
+    "mean": 0.1581825058294727,
+    "best": 0.07381071142102445,
+    "best_three": 0.1653975891856211,
+    "last_delta": 0.07157551133093731,
+    "coherence_mean": 0.11041759128106689,
+    "coverage_mean": 0.15422032063240726
+  },
+  "calibration": {
+    "title_only": {
+      "selection_count": 429,
+      "selection_deltas": {
+        "0.0": 0.0,
+        "0.125": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.0,
+        "1.0": 0.0
+      },
+      "proposed_strength": 0.0,
+      "confirmation_count": 410,
+      "confirmation_delta": 0.0,
+      "confirmation_standard_error": 0.0,
+      "confirmed_strength": 0.0
+    },
+    "title_first_1": {
+      "selection_count": 411,
+      "selection_deltas": {
+        "0.0": 0.0,
+        "0.125": 0.0003118703137155454,
+        "0.25": 0.00031754477076692544,
+        "0.5": 0.00013115301229241205,
+        "1.0": -0.0015321567309667938
+      },
+      "proposed_strength": 0.25,
+      "confirmation_count": 427,
+      "confirmation_delta": 0.0004127095844308204,
+      "confirmation_standard_error": 0.0005980551143866155,
+      "confirmed_strength": 0.0
+    },
+    "first_5": {
+      "selection_count": 594,
+      "selection_deltas": {
+        "0.0": 0.0,
+        "0.125": 0.0007506520614923573,
+        "0.25": -2.932279604050958e-05,
+        "0.5": 0.000707487987625488,
+        "1.0": 0.00018943925944497897
+      },
+      "proposed_strength": 0.125,
+      "confirmation_count": 542,
+      "confirmation_delta": -0.0010283190319954338,
+      "confirmation_standard_error": 0.001223100590640273,
+      "confirmed_strength": 0.0
+    },
+    "first_10": {
+      "selection_count": 383,
+      "selection_deltas": {
+        "0.0": 0.0,
+        "0.125": 0.0006049038150542363,
+        "0.25": 0.0005922521277458015,
+        "0.5": 0.0007669664523214659,
+        "1.0": 0.0015552493301558001
+      },
+      "proposed_strength": 1.0,
+      "confirmation_count": 398,
+      "confirmation_delta": 0.0008562189884702975,
+      "confirmation_standard_error": 0.001218729826548412,
+      "confirmed_strength": 0.0
+    },
+    "title_first_10": {
+      "selection_count": 1892,
+      "selection_deltas": {
+        "0.0": 0.0,
+        "0.125": 0.00012959753391952877,
+        "0.25": 0.0004100325503459956,
+        "0.5": 0.0007422316177632393,
+        "1.0": 0.00028844375363171193
+      },
+      "proposed_strength": 0.5,
+      "confirmation_count": 1971,
+      "confirmation_delta": -0.0002786548383792442,
+      "confirmation_standard_error": 0.0005069100825235598,
+      "confirmed_strength": 0.0
+    },
+    "title_random_25": {
+      "selection_count": 291,
+      "selection_deltas": {
+        "0.0": 0.0,
+        "0.125": 0.0002506429401753496,
+        "0.25": 1.8071193263469176e-05,
+        "0.5": -0.0005029904853950939,
+        "1.0": -0.0011974225581983244
+      },
+      "proposed_strength": 0.125,
+      "confirmation_count": 252,
+      "confirmation_delta": 0.001072168190051126,
+      "confirmation_standard_error": 0.0004098861178575491,
+      "confirmed_strength": 0.125
+    }
+  },
+  "policy": {
+    "title_only": 0.0,
+    "title_first_1": 0.0,
+    "first_5": 0.0,
+    "first_10": 0.0,
+    "title_first_10": 0.0,
+    "title_random_25": 0.125
+  },
+  "fixed_validation_baseline": {
+    "title_only": {
+      "playlists": 1045,
+      "ndcg_at_50": 0.1301780179112924,
+      "recall_at_50": 0.09320416997455433,
+      "score": 0.10863116905722726
+    },
+    "title_first_1": {
+      "playlists": 939,
+      "ndcg_at_50": 0.24154903701927066,
+      "recall_at_50": 0.17210562806160049,
+      "score": 0.20099833137696338
+    },
+    "first_5": {
+      "playlists": 1386,
+      "ndcg_at_50": 0.237433415541261,
+      "recall_at_50": 0.22574659168727734,
+      "score": 0.23144256433566754
+    },
+    "first_10": {
+      "playlists": 922,
+      "ndcg_at_50": 0.24836207521652448,
+      "recall_at_50": 0.20096312577506012,
+      "score": 0.22216256221211625
+    },
+    "title_first_10": {
+      "playlists": 4993,
+      "ndcg_at_50": 0.2530655163740048,
+      "recall_at_50": 0.20232811318337138,
+      "score": 0.22487037637914273
+    },
+    "title_random_25": {
+      "playlists": 715,
+      "ndcg_at_50": 0.40823528868874615,
+      "recall_at_50": 0.32462913736425464,
+      "score": 0.36166326239148106
+    },
+    "overall": {
+      "playlists": 10000,
+      "ndcg_at_50": 0.2527112571333736,
+      "recall_at_50": 0.20262507838095126,
+      "score": 0.22491347292302868
+    }
+  },
+  "fixed_validation_gated": {
+    "title_only": {
+      "playlists": 1045,
+      "ndcg_at_50": 0.1301780179112924,
+      "recall_at_50": 0.09320416997455433,
+      "score": 0.10863116905722726
+    },
+    "title_first_1": {
+      "playlists": 939,
+      "ndcg_at_50": 0.24154903701927066,
+      "recall_at_50": 0.17210562806160049,
+      "score": 0.20099833137696338
+    },
+    "first_5": {
+      "playlists": 1386,
+      "ndcg_at_50": 0.237433415541261,
+      "recall_at_50": 0.22574659168727734,
+      "score": 0.23144256433566754
+    },
+    "first_10": {
+      "playlists": 922,
+      "ndcg_at_50": 0.24836207521652448,
+      "recall_at_50": 0.20096312577506012,
+      "score": 0.22216256221211625
+    },
+    "title_first_10": {
+      "playlists": 4993,
+      "ndcg_at_50": 0.2530655163740048,
+      "recall_at_50": 0.20232811318337138,
+      "score": 0.22487037637914273
+    },
+    "title_random_25": {
+      "playlists": 715,
+      "ndcg_at_50": 0.40861666396115637,
+      "recall_at_50": 0.32449277505702334,
+      "score": 0.3617281354355332
+    },
+    "overall": {
+      "playlists": 10000,
+      "ndcg_at_50": 0.25274852294570627,
+      "recall_at_50": 0.2026117538355018,
+      "score": 0.22492002102262867
+    }
+  },
+  "fixed_validation_delta": 6.5480995999900315e-06
+}

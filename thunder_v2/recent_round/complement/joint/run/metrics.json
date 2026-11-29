@@ -1,0 +1,372 @@
+{
+  "selection": {
+    "parent": {
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "plain_recall": 0.19754923913377603,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "item_locked": {
+      "harmonic": 0.22284220062424648,
+      "ndcg": 0.2506272095283,
+      "recall": 0.20060297361256285,
+      "plain_recall": 0.198404449146402,
+      "gained": 307,
+      "displaced": 291,
+      "slots": 3482,
+      "changed": 1342,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "item_active": {
+      "harmonic": 0.2222241887393238,
+      "ndcg": 0.2507604335075504,
+      "recall": 0.19951914304227333,
+      "plain_recall": 0.19746775861180435,
+      "gained": 85,
+      "displaced": 79,
+      "slots": 977,
+      "changed": 841,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "context_locked": {
+      "harmonic": 0.2228652664517583,
+      "ndcg": 0.2507146042478537,
+      "recall": 0.2005843852907192,
+      "plain_recall": 0.19842256877762407,
+      "gained": 317,
+      "displaced": 291,
+      "slots": 3495,
+      "changed": 1336,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "context_active": {
+      "harmonic": 0.2223107338518526,
+      "ndcg": 0.2508092020722237,
+      "recall": 0.1996278072530682,
+      "plain_recall": 0.19758221990858849,
+      "gained": 85,
+      "displaced": 77,
+      "slots": 978,
+      "changed": 844,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "item_matched": {
+      "harmonic": 0.22284220062424648,
+      "ndcg": 0.2506272095283,
+      "recall": 0.20060297361256285,
+      "plain_recall": 0.198404449146402,
+      "gained": 307,
+      "displaced": 291,
+      "slots": 3482,
+      "changed": 1342,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    }
+  },
+  "confirmation": {
+    "parent": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "plain_recall": 0.2050257719734011,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "item_locked": {
+      "harmonic": 0.2309001665893729,
+      "ndcg": 0.25982170862352777,
+      "recall": 0.20777239179811052,
+      "plain_recall": 0.20332821258682374,
+      "gained": 312,
+      "displaced": 381,
+      "slots": 3437,
+      "changed": 1327,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "item_active": {
+      "harmonic": 0.23171672426035905,
+      "ndcg": 0.2607764983582755,
+      "recall": 0.20848417436364797,
+      "plain_recall": 0.20410123117485202,
+      "gained": 89,
+      "displaced": 124,
+      "slots": 982,
+      "changed": 853,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "context_locked": {
+      "harmonic": 0.23088024778263044,
+      "ndcg": 0.25978062812149555,
+      "recall": 0.20776640662890708,
+      "plain_recall": 0.20339203453637272,
+      "gained": 302,
+      "displaced": 381,
+      "slots": 3434,
+      "changed": 1320,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "context_active": {
+      "harmonic": 0.2318358336204089,
+      "ndcg": 0.26084737641109496,
+      "recall": 0.2086317341018748,
+      "plain_recall": 0.20422595739848848,
+      "gained": 88,
+      "displaced": 118,
+      "slots": 961,
+      "changed": 849,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "item_matched": {
+      "harmonic": 0.2309001665893729,
+      "ndcg": 0.25982170862352777,
+      "recall": 0.20777239179811052,
+      "plain_recall": 0.20332821258682374,
+      "gained": 312,
+      "displaced": 381,
+      "slots": 3437,
+      "changed": 1327,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    }
+  },
+  "fixed": {
+    "parent": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "plain_recall": 0.20302197557829413,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "item_locked": {
+      "harmonic": 0.2271174531447167,
+      "ndcg": 0.25454292778016074,
+      "recall": 0.20502702068091824,
+      "plain_recall": 0.20237562886896304,
+      "gained": 2171,
+      "displaced": 2483,
+      "slots": 23007,
+      "changed": 8790,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "item_active": {
+      "harmonic": 0.22779738088807389,
+      "ndcg": 0.25531379491676215,
+      "recall": 0.20563508404383551,
+      "plain_recall": 0.20293467008546337,
+      "gained": 662,
+      "displaced": 711,
+      "slots": 6491,
+      "changed": 5518,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "context_locked": {
+      "harmonic": 0.22707570404940536,
+      "ndcg": 0.25455497338545235,
+      "recall": 0.20495117629336332,
+      "plain_recall": 0.2022932034818488,
+      "gained": 2148,
+      "displaced": 2466,
+      "slots": 22894,
+      "changed": 8755,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "context_active": {
+      "harmonic": 0.2277907370080413,
+      "ndcg": 0.255305675018492,
+      "recall": 0.20562952343521826,
+      "plain_recall": 0.20292438892966697,
+      "gained": 635,
+      "displaced": 692,
+      "slots": 6387,
+      "changed": 5468,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "item_matched": {
+      "harmonic": 0.2271174531447167,
+      "ndcg": 0.25454292778016074,
+      "recall": 0.20502702068091824,
+      "plain_recall": 0.20237562886896304,
+      "gained": 2171,
+      "displaced": 2483,
+      "slots": 23007,
+      "changed": 8790,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    }
+  },
+  "reserve": {
+    "parent": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "plain_recall": 0.19854467145484359,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "item_locked": {
+      "harmonic": 0.22443583825336016,
+      "ndcg": 0.25161941161078677,
+      "recall": 0.20255311675419357,
+      "plain_recall": 0.19805251375589714,
+      "gained": 1133,
+      "displaced": 1218,
+      "slots": 11289,
+      "changed": 4364,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "item_active": {
+      "harmonic": 0.22506097519984983,
+      "ndcg": 0.2522555604294197,
+      "recall": 0.20315925152212752,
+      "plain_recall": 0.19861794838926802,
+      "gained": 342,
+      "displaced": 324,
+      "slots": 3123,
+      "changed": 2700,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "context_locked": {
+      "harmonic": 0.2243508907519634,
+      "ndcg": 0.2515883560312375,
+      "recall": 0.20243488036056695,
+      "plain_recall": 0.1979608502951163,
+      "gained": 1124,
+      "displaced": 1212,
+      "slots": 11232,
+      "changed": 4338,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "context_active": {
+      "harmonic": 0.2249824994796429,
+      "ndcg": 0.25219876319404,
+      "recall": 0.2030682055180347,
+      "plain_recall": 0.19853862859065943,
+      "gained": 329,
+      "displaced": 326,
+      "slots": 3106,
+      "changed": 2687,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "item_matched": {
+      "harmonic": 0.22443583825336016,
+      "ndcg": 0.25161941161078677,
+      "recall": 0.20255311675419357,
+      "plain_recall": 0.19805251375589714,
+      "gained": 1133,
+      "displaced": 1218,
+      "slots": 11289,
+      "changed": 4364,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    }
+  },
+  "replication": {
+    "parent": {
+      "harmonic": 0.22703764706803775,
+      "ndcg": 0.25606773646018394,
+      "recall": 0.20391953604750152,
+      "plain_recall": 0.20075002422944938,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "item_locked": {
+      "harmonic": 0.2262764016600326,
+      "ndcg": 0.2551785492090217,
+      "recall": 0.20325521781238995,
+      "plain_recall": 0.20003810664157495,
+      "gained": 849,
+      "displaced": 959,
+      "slots": 8973,
+      "changed": 3517,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "item_active": {
+      "harmonic": 0.2267062898061379,
+      "ndcg": 0.25588647067344017,
+      "recall": 0.2035000308328652,
+      "plain_recall": 0.20038607783255344,
+      "gained": 253,
+      "displaced": 278,
+      "slots": 2513,
+      "changed": 2168,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "context_locked": {
+      "harmonic": 0.22606640444544074,
+      "ndcg": 0.25516549711045583,
+      "recall": 0.20292484025483712,
+      "plain_recall": 0.19977226369272907,
+      "gained": 839,
+      "displaced": 933,
+      "slots": 8907,
+      "changed": 3510,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "context_active": {
+      "harmonic": 0.226726858927246,
+      "ndcg": 0.25590513548368754,
+      "recall": 0.20352137339860618,
+      "plain_recall": 0.20042202703228004,
+      "gained": 253,
+      "displaced": 272,
+      "slots": 2511,
+      "changed": 2168,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    },
+    "item_matched": {
+      "harmonic": 0.2262764016600326,
+      "ndcg": 0.2551785492090217,
+      "recall": 0.20325521781238995,
+      "plain_recall": 0.20003810664157495,
+      "gained": 849,
+      "displaced": 959,
+      "slots": 8973,
+      "changed": 3517,
+      "outside_r16_120": 0,
+      "correct_outside_r16_120": 0
+    }
+  }
+}

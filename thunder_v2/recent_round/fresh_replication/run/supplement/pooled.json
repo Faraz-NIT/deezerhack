@@ -1,0 +1,55 @@
+{
+  "interpretation": "Retrospective aggregation of the three disjoint reporting cohorts. Cohorts weighted by number of playlists and reweighted within each cohort to the six official scenarios. Intervals stratified by cohort and scenario.",
+  "scores": {
+    "ordinary": {
+      "harmonic": 0.201620187641287,
+      "ndcg": 0.23032166283720912,
+      "recall": 0.17927933864020906
+    },
+    "pair": {
+      "harmonic": 0.20181978007527457,
+      "ndcg": 0.23047589715454453,
+      "recall": 0.1795015371370197
+    },
+    "single": {
+      "harmonic": 0.20183230424152673,
+      "ndcg": 0.23036608012029935,
+      "recall": 0.17958803642569368
+    },
+    "equal_blend": {
+      "harmonic": 0.20315886142304435,
+      "ndcg": 0.2323338355062668,
+      "recall": 0.18049364212852564
+    }
+  },
+  "contrasts": {
+    "equal_blend_vs_ordinary": {
+      "delta": 0.0015386737817573437,
+      "paired95": [
+        0.0011946316085826518,
+        0.00189922706606672
+      ]
+    },
+    "pair_vs_ordinary": {
+      "delta": 0.00019959243398756654,
+      "paired95": [
+        1.6782019670811417e-05,
+        0.00039002019434282664
+      ]
+    },
+    "pair_vs_equal_blend": {
+      "delta": -0.0013390813477697772,
+      "paired95": [
+        -0.001721485050879358,
+        -0.0009721112261289484
+      ]
+    },
+    "pair_vs_single": {
+      "delta": -1.2524166252164681e-05,
+      "paired95": [
+        -0.0002368402950580821,
+        0.000206463232726907
+      ]
+    }
+  }
+}

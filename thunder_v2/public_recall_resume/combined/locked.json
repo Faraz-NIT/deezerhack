@@ -1,0 +1,156 @@
+{
+  "selected": "parent",
+  "weights_sha256": "6b953725969c01818c96599743d91b32a5336a2c62919564c60bd4ee140ed21e",
+  "criterion": "Selection arithmetic-mean Recall@50",
+  "training_groups": 8400,
+  "training_candidates": 5747973,
+  "features": [
+    "native_dot",
+    "native_relative",
+    "native_rank",
+    "neighbor_vote",
+    "neighbor_rank",
+    "title_vote",
+    "title_rank",
+    "popularity",
+    "training_frequency",
+    "seed_artist",
+    "seed_album",
+    "native_artist_count",
+    "native_album_count",
+    "scenario",
+    "seed_count",
+    "title_donors",
+    "max_donor_similarity",
+    "seed_donor_count",
+    "als_available",
+    "als_score",
+    "als_outside_rank",
+    "artist_prob",
+    "artist_source_rank",
+    "artist_in_source",
+    "new_source_count"
+  ],
+  "selection": {
+    "parent": {
+      "official_mix": {
+        "ndcg": 0.22581342216175485,
+        "recall": 0.16991899588748843,
+        "score": 0.19391886133962524
+      },
+      "plain": {
+        "ndcg": 0.22578977304387796,
+        "recall": 0.16989404535483582,
+        "score": 0.19389389284310132
+      },
+      "long_over_50": {
+        "ndcg": 0.25942189046784975,
+        "recall": 0.12123636910810875,
+        "score": 0.1652472645806737
+      },
+      "short_at_most_10": {
+        "ndcg": 0.16248531958547338,
+        "recall": 0.23289609053497948,
+        "score": 0.19142121876319307
+      },
+      "total_hidden_hits": 17006,
+      "long_playlists": 988
+    },
+    "old_sources": {
+      "official_mix": {
+        "ndcg": 0.2265447517833912,
+        "recall": 0.16963143281314352,
+        "score": 0.19400010568757817
+      },
+      "plain": {
+        "ndcg": 0.22652094490692373,
+        "recall": 0.16960633728537886,
+        "score": 0.193974964670247
+      },
+      "long_over_50": {
+        "ndcg": 0.26052919964149507,
+        "recall": 0.12138481096030798,
+        "score": 0.16560946584960878
+      },
+      "short_at_most_10": {
+        "ndcg": 0.16443384773184402,
+        "recall": 0.2268445032333921,
+        "score": 0.19066178546024115
+      },
+      "total_hidden_hits": 17061,
+      "long_playlists": 988
+    },
+    "combined": {
+      "official_mix": {
+        "ndcg": 0.22671682398331508,
+        "recall": 0.16985993201832694,
+        "score": 0.1942126144632513
+      },
+      "plain": {
+        "ndcg": 0.22669289054111738,
+        "recall": 0.16983465902499467,
+        "score": 0.19418731339383044
+      },
+      "long_over_50": {
+        "ndcg": 0.26059682014712376,
+        "recall": 0.12147151642053523,
+        "score": 0.16570381729099362
+      },
+      "short_at_most_10": {
+        "ndcg": 0.16443076436360077,
+        "recall": 0.2268445032333921,
+        "score": 0.1906597127256537
+      },
+      "total_hidden_hits": 17080,
+      "long_playlists": 988
+    },
+    "no_als_outsiders": {
+      "official_mix": {
+        "ndcg": 0.22671682398331508,
+        "recall": 0.16985993201832694,
+        "score": 0.1942126144632513
+      },
+      "plain": {
+        "ndcg": 0.22669289054111738,
+        "recall": 0.16983465902499467,
+        "score": 0.19418731339383044
+      },
+      "long_over_50": {
+        "ndcg": 0.26059682014712376,
+        "recall": 0.12147151642053523,
+        "score": 0.16570381729099362
+      },
+      "short_at_most_10": {
+        "ndcg": 0.16443076436360077,
+        "recall": 0.2268445032333921,
+        "score": 0.1906597127256537
+      },
+      "total_hidden_hits": 17080,
+      "long_playlists": 988
+    },
+    "no_artist_outsiders": {
+      "official_mix": {
+        "ndcg": 0.22655253861187047,
+        "recall": 0.1696433375750483,
+        "score": 0.19401074617993036
+      },
+      "plain": {
+        "ndcg": 0.22652873211955496,
+        "recall": 0.16961824204728362,
+        "score": 0.19398560544923815
+      },
+      "long_over_50": {
+        "ndcg": 0.26052733106005427,
+        "recall": 0.12138481096030798,
+        "score": 0.16560908832813265
+      },
+      "short_at_most_10": {
+        "ndcg": 0.16443384773184402,
+        "recall": 0.2268445032333921,
+        "score": 0.19066178546024115
+      },
+      "total_hidden_hits": 17062,
+      "long_playlists": 988
+    }
+  }
+}

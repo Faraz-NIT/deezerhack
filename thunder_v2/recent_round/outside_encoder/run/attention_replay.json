@@ -1,0 +1,48 @@
+{
+  "normalised_native": {
+    "correlation": 0.9999999999999998,
+    "mean_absolute_error": 0.0,
+    "max_absolute_error": 0.0
+  },
+  "candidate_attention": {
+    "correlation": 0.9999995372698642,
+    "mean_absolute_error": 1.9301327483844943e-05,
+    "max_absolute_error": 0.009216129779815674
+  },
+  "rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "valid_pairs": 6849,
+  "source": "/dev/shm/dz-outsider-r10-proposals/validation.npz"
+}

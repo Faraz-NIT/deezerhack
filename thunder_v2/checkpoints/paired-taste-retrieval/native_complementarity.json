@@ -1,0 +1,82 @@
+{
+  "62000": {
+    "late": {
+      "new_hidden_tracks": 1335,
+      "omitted_native_hidden_tracks": 5436,
+      "hidden_tracks": 36332,
+      "mean_candidate_overlap": 0.4170825082508251
+    },
+    "mean": {
+      "new_hidden_tracks": 1312,
+      "omitted_native_hidden_tracks": 5276,
+      "hidden_tracks": 36332,
+      "mean_candidate_overlap": 0.43273927392739275
+    },
+    "shuffled": {
+      "new_hidden_tracks": 51,
+      "omitted_native_hidden_tracks": 15695,
+      "hidden_tracks": 36332,
+      "mean_candidate_overlap": 0.010094059405940594
+    }
+  },
+  "63500": {
+    "late": {
+      "new_hidden_tracks": 1331,
+      "omitted_native_hidden_tracks": 5932,
+      "hidden_tracks": 34958,
+      "mean_candidate_overlap": 0.4000665584415584
+    },
+    "mean": {
+      "new_hidden_tracks": 1282,
+      "omitted_native_hidden_tracks": 5829,
+      "hidden_tracks": 34958,
+      "mean_candidate_overlap": 0.4152012987012987
+    },
+    "shuffled": {
+      "new_hidden_tracks": 102,
+      "omitted_native_hidden_tracks": 15904,
+      "hidden_tracks": 34958,
+      "mean_candidate_overlap": 0.009121753246753246
+    }
+  },
+  "0": {
+    "late": {
+      "new_hidden_tracks": 1396,
+      "omitted_native_hidden_tracks": 6284,
+      "hidden_tracks": 37312,
+      "mean_candidate_overlap": 0.40498125
+    },
+    "mean": {
+      "new_hidden_tracks": 1326,
+      "omitted_native_hidden_tracks": 6064,
+      "hidden_tracks": 37312,
+      "mean_candidate_overlap": 0.421325
+    },
+    "shuffled": {
+      "new_hidden_tracks": 99,
+      "omitted_native_hidden_tracks": 16554,
+      "hidden_tracks": 37312,
+      "mean_candidate_overlap": 0.0112984375
+    }
+  },
+  "65000": {
+    "late": {
+      "new_hidden_tracks": 1426,
+      "omitted_native_hidden_tracks": 6027,
+      "hidden_tracks": 36053,
+      "mean_candidate_overlap": 0.4049015625
+    },
+    "mean": {
+      "new_hidden_tracks": 1355,
+      "omitted_native_hidden_tracks": 5948,
+      "hidden_tracks": 36053,
+      "mean_candidate_overlap": 0.4238265625
+    },
+    "shuffled": {
+      "new_hidden_tracks": 98,
+      "omitted_native_hidden_tracks": 16456,
+      "hidden_tracks": 36053,
+      "mean_candidate_overlap": 0.01045625
+    }
+  }
+}

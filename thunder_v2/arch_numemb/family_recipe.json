@@ -1,0 +1,37 @@
+{
+  "name": "numemb",
+  "selected": [
+    "scalar_matched",
+    0.25
+  ],
+  "confirmed": false,
+  "parent": 0.2278138917706327,
+  "selection_rows": [
+    62000,
+    63500
+  ],
+  "confirmation_rows": [
+    63500,
+    65000
+  ],
+  "model": "scalar_matched.pt",
+  "weights_sha256": "f3180989ff201a1e7cafdfc42e42fbe27769af3b2a36d14096613b467a6a7183",
+  "files": {
+    "development": {
+      "count": 3000,
+      "sha256": "e189ac2e5560263e134f36df619b4d4b72c2c1a55672511fa9f9083947fbdfce"
+    },
+    "validation": {
+      "count": 10000,
+      "sha256": "3329a938fa6eca8cf32ea6d57da388a24d1149db6b896d371fc355c68b652195"
+    },
+    "reserve": {
+      "count": 5000,
+      "sha256": "fea14876b6656c86c3d3860735e2eb46195766b2599876bc35e107fca28a0c3a"
+    },
+    "test": {
+      "count": 7000,
+      "sha256": "607142e0b05bc0d0c6a6d813b6edc8fd1062c6d99d9b2766f7a73a5139e0b5fc"
+    }
+  }
+}

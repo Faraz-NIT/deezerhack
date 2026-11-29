@@ -1,0 +1,70 @@
+{
+  "reference": 0.2275213750210994,
+  "analysis_rows": [
+    60000,
+    65000
+  ],
+  "head_width": 112,
+  "scenarios": {
+    "title_only": {
+      "queries": 497,
+      "mean_hidden": 70.4748490945674,
+      "mean_top50_hits": 4.569416498993964,
+      "unselected_reachable_hits": 3.0442655935613683,
+      "zero_top50_hit_fraction": 0.3460764587525151,
+      "zero_shortlist_hit_fraction": 0.26156941649899396,
+      "fraction_with_unselected_reachable_hit": 0.647887323943662,
+      "weighted_possible_recall_gain_from_112": 0.004916990786371773
+    },
+    "title_first_1": {
+      "queries": 481,
+      "mean_hidden": 69.04158004158005,
+      "mean_top50_hits": 8.316008316008316,
+      "unselected_reachable_hits": 4.074844074844075,
+      "zero_top50_hit_fraction": 0.11642411642411643,
+      "zero_shortlist_hit_fraction": 0.06444906444906445,
+      "fraction_with_unselected_reachable_hit": 0.7920997920997921,
+      "weighted_possible_recall_gain_from_112": 0.006357723363293185
+    },
+    "first_5": {
+      "queries": 689,
+      "mean_hidden": 46.46734397677794,
+      "mean_top50_hits": 6.48766328011611,
+      "unselected_reachable_hits": 2.79100145137881,
+      "zero_top50_hit_fraction": 0.19593613933236576,
+      "zero_shortlist_hit_fraction": 0.13497822931785197,
+      "fraction_with_unselected_reachable_hit": 0.6197387518142236,
+      "weighted_possible_recall_gain_from_112": 0.0070589271274231185
+    },
+    "first_10": {
+      "queries": 501,
+      "mean_hidden": 61.24550898203593,
+      "mean_top50_hits": 8.121756487025948,
+      "unselected_reachable_hits": 4.323353293413174,
+      "zero_top50_hit_fraction": 0.12375249500998003,
+      "zero_shortlist_hit_fraction": 0.07584830339321358,
+      "fraction_with_unselected_reachable_hit": 0.7664670658682635,
+      "weighted_possible_recall_gain_from_112": 0.00869642460586376
+    },
+    "title_first_10": {
+      "queries": 2479,
+      "mean_hidden": 58.616377571601454,
+      "mean_top50_hits": 8.505849132714804,
+      "unselected_reachable_hits": 4.001613553852359,
+      "zero_top50_hit_fraction": 0.10407422347720856,
+      "zero_shortlist_hit_fraction": 0.06575231948366277,
+      "fraction_with_unselected_reachable_hit": 0.7611940298507462,
+      "weighted_possible_recall_gain_from_112": 0.039901578648410395
+    },
+    "title_random_25": {
+      "queries": 353,
+      "mean_hidden": 59.79603399433428,
+      "mean_top50_hits": 14.062322946175637,
+      "unselected_reachable_hits": 4.779036827195467,
+      "zero_top50_hit_fraction": 0.028328611898016998,
+      "zero_shortlist_hit_fraction": 0.0113314447592068,
+      "fraction_with_unselected_reachable_hit": 0.8016997167138811,
+      "weighted_possible_recall_gain_from_112": 0.008748285181157488
+    }
+  }
+}

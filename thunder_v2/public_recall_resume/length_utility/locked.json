@@ -1,0 +1,295 @@
+{
+  "fit_groups": 5000,
+  "positive_candidate_exposures": 64914,
+  "fit_range": [
+    70000,
+    75000
+  ],
+  "query_offsets": "3-fold cross-fit by playlist, using only relevant candidates. Positive exposure weighting. Inverse denominators divided by predicted query expectation, then ratio capped at 12.",
+  "features": [
+    "scenario",
+    "seed_count",
+    "avg_seed_log_count",
+    "avg_seed_log_pop",
+    "seed_known_artists",
+    "seed_known_albums",
+    "near_weight",
+    "log_dense_1_to_50_span",
+    "relative_50_to_100_span",
+    "head_unique_artists",
+    "head_unique_albums",
+    "mean_seed_donor_length",
+    "mean_head_log_count",
+    "rank",
+    "score_50",
+    "previous_gap",
+    "r16_minus_r13",
+    "final_rank",
+    "near_recip_rank",
+    "log_count",
+    "log_pop",
+    "donor_mean_length",
+    "donor_position",
+    "donor_first_share",
+    "log_artist_count",
+    "log_album_count",
+    "seed_artist_match_share",
+    "seed_album_match_share",
+    "head_artist_match_share",
+    "head_album_match_share",
+    "seed_log_count_difference",
+    "seed_donor_length_difference",
+    "seed_last_artist_match",
+    "seed_last_album_match"
+  ],
+  "denominators": [
+    "hidden track count",
+    "ideal DCG at 50"
+  ],
+  "within_playlist_reference": "Subtract mean of predicted log utility across the first 120 dense R16 candidates. No true length at inference.",
+  "placebo": "Whole target pair permuted among queries with the same visible scenario and R16 score-span quartile.",
+  "model_sha256": {
+    "conditional": [
+      "fff6ee9325d3c3f5cfe72ab9730f4c23ce482a6a69cc03c49f743d005d349387",
+      "8d8047fc4437fb4d71932eecd5256ba97883221bd7548c625a39bbffaf68426e"
+    ],
+    "shuffled": [
+      "79c769c536ec4191a75b59ad89984fe6f399bbf303911509180c45fad71625d2",
+      "f34a0b60066b83af60484c7472ee686b002b2489b85f68f75803c0f4a08a371e"
+    ]
+  },
+  "selection": [
+    75000,
+    76000
+  ],
+  "independent": [
+    76000,
+    80000
+  ],
+  "development_checks": [
+    [
+      62000,
+      63500
+    ],
+    [
+      63500,
+      65000
+    ]
+  ],
+  "criterion": "Highest unweighted mean Recall@50, then challenge harmonic, then smaller correction. Zero includes parent.",
+  "log_ratio_weights": [
+    0.65,
+    0.35
+  ],
+  "candidate_depth": 120,
+  "development_provenance": "Some frozen ancestral features were developed on the broader 70\u201380k interval; splits are disjoint for the new challenger only.",
+  "selection_curve": {
+    "0.0": {
+      "parent": {
+        "challenge_h": 0.21730929526904802,
+        "challenge_ndcg": 0.24445078837938655,
+        "challenge_recall": 0.19559255608925463,
+        "plain_recall": 0.19456700563279616
+      },
+      "candidate": {
+        "challenge_h": 0.21730929526904802,
+        "challenge_ndcg": 0.24445078837938655,
+        "challenge_recall": 0.19559255608925463,
+        "plain_recall": 0.19456700563279616
+      },
+      "all": {
+        "rows": 1000,
+        "changed_memberships": 0,
+        "new_slots": 0,
+        "correct_added": 0,
+        "correct_displaced": 0,
+        "net_hits": 0,
+        "plain_recall_delta": 0.0
+      },
+      "long_over_50": {
+        "rows": 434,
+        "changed_memberships": 0,
+        "new_slots": 0,
+        "correct_added": 0,
+        "correct_displaced": 0,
+        "net_hits": 0,
+        "plain_recall_delta": 0.0
+      },
+      "short_at_most_10": {
+        "rows": 154,
+        "changed_memberships": 0,
+        "new_slots": 0,
+        "correct_added": 0,
+        "correct_displaced": 0,
+        "net_hits": 0,
+        "plain_recall_delta": 0.0
+      }
+    },
+    "0.005": {
+      "parent": {
+        "challenge_h": 0.21730929526904802,
+        "challenge_ndcg": 0.24445078837938655,
+        "challenge_recall": 0.19559255608925463,
+        "plain_recall": 0.19456700563279616
+      },
+      "candidate": {
+        "challenge_h": 0.2172869064674532,
+        "challenge_ndcg": 0.24443169537770895,
+        "challenge_recall": 0.19556850465337208,
+        "plain_recall": 0.19454848711427764
+      },
+      "all": {
+        "rows": 1000,
+        "changed_memberships": 15,
+        "new_slots": 15,
+        "correct_added": 2,
+        "correct_displaced": 2,
+        "net_hits": 0,
+        "plain_recall_delta": -1.8518518518518518e-05
+      },
+      "long_over_50": {
+        "rows": 434,
+        "changed_memberships": 6,
+        "new_slots": 6,
+        "correct_added": 2,
+        "correct_displaced": 1,
+        "net_hits": 1,
+        "plain_recall_delta": 4.266939750810718e-05
+      },
+      "short_at_most_10": {
+        "rows": 154,
+        "changed_memberships": 0,
+        "new_slots": 0,
+        "correct_added": 0,
+        "correct_displaced": 0,
+        "net_hits": 0,
+        "plain_recall_delta": 0.0
+      }
+    },
+    "0.0125": {
+      "parent": {
+        "challenge_h": 0.21730929526904802,
+        "challenge_ndcg": 0.24445078837938655,
+        "challenge_recall": 0.19559255608925463,
+        "plain_recall": 0.19456700563279616
+      },
+      "candidate": {
+        "challenge_h": 0.21727537983916068,
+        "challenge_ndcg": 0.24441944919425437,
+        "challenge_recall": 0.19555766896616367,
+        "plain_recall": 0.1945377908452114
+      },
+      "all": {
+        "rows": 1000,
+        "changed_memberships": 38,
+        "new_slots": 38,
+        "correct_added": 5,
+        "correct_displaced": 5,
+        "net_hits": 0,
+        "plain_recall_delta": -2.921478758476029e-05
+      },
+      "long_over_50": {
+        "rows": 434,
+        "changed_memberships": 16,
+        "new_slots": 16,
+        "correct_added": 4,
+        "correct_displaced": 3,
+        "net_hits": 1,
+        "plain_recall_delta": 3.7490299905258e-05
+      },
+      "short_at_most_10": {
+        "rows": 154,
+        "changed_memberships": 5,
+        "new_slots": 5,
+        "correct_added": 0,
+        "correct_displaced": 0,
+        "net_hits": 0,
+        "plain_recall_delta": 0.0
+      }
+    },
+    "0.025": {
+      "parent": {
+        "challenge_h": 0.21730929526904802,
+        "challenge_ndcg": 0.24445078837938655,
+        "challenge_recall": 0.19559255608925463,
+        "plain_recall": 0.19456700563279616
+      },
+      "candidate": {
+        "challenge_h": 0.21728980035793005,
+        "challenge_ndcg": 0.24435813988868574,
+        "challenge_recall": 0.19562030773790648,
+        "plain_recall": 0.19460817023251104
+      },
+      "all": {
+        "rows": 1000,
+        "changed_memberships": 72,
+        "new_slots": 75,
+        "correct_added": 6,
+        "correct_displaced": 7,
+        "net_hits": -1,
+        "plain_recall_delta": 4.116459971489475e-05
+      },
+      "long_over_50": {
+        "rows": 434,
+        "changed_memberships": 30,
+        "new_slots": 32,
+        "correct_added": 4,
+        "correct_displaced": 5,
+        "net_hits": -1,
+        "plain_recall_delta": -3.0759959772956146e-05
+      },
+      "short_at_most_10": {
+        "rows": 154,
+        "changed_memberships": 11,
+        "new_slots": 12,
+        "correct_added": 1,
+        "correct_displaced": 0,
+        "net_hits": 1,
+        "plain_recall_delta": 0.0006493506493506492
+      }
+    },
+    "0.05": {
+      "parent": {
+        "challenge_h": 0.21730929526904802,
+        "challenge_ndcg": 0.24445078837938655,
+        "challenge_recall": 0.19559255608925463,
+        "plain_recall": 0.19456700563279616
+      },
+      "candidate": {
+        "challenge_h": 0.21728032780122733,
+        "challenge_ndcg": 0.24434490601961406,
+        "challenge_recall": 0.1956134341640975,
+        "plain_recall": 0.19460121349813056
+      },
+      "all": {
+        "rows": 1000,
+        "changed_memberships": 149,
+        "new_slots": 155,
+        "correct_added": 11,
+        "correct_displaced": 12,
+        "net_hits": -1,
+        "plain_recall_delta": 3.420786533438816e-05
+      },
+      "long_over_50": {
+        "rows": 434,
+        "changed_memberships": 60,
+        "new_slots": 64,
+        "correct_added": 8,
+        "correct_displaced": 9,
+        "net_hits": -1,
+        "plain_recall_delta": -4.429563557538812e-05
+      },
+      "short_at_most_10": {
+        "rows": 154,
+        "changed_memberships": 27,
+        "new_slots": 28,
+        "correct_added": 1,
+        "correct_displaced": 0,
+        "net_hits": 1,
+        "plain_recall_delta": 0.0006493506493506492
+      }
+    }
+  },
+  "selected": 0.025,
+  "diagnostic": 0.025
+}

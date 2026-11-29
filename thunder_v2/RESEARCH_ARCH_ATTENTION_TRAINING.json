@@ -1,0 +1,40 @@
+{
+  "source": "v3_x3a_f2of5_s0.pt",
+  "source_sha256": "422e874c58394489cb709192f7b054f7dae7767761e9e2bc7638fd612040d2b1",
+  "fit_range": [
+    50000,
+    60000
+  ],
+  "fit_playlists": 6000,
+  "steps_per_epoch": 250,
+  "arms": {
+    "head_only": {
+      "parameters": 37633,
+      "epochs": [
+        8.026925086975098,
+        8.026765823364258
+      ]
+    },
+    "attention_rank8": {
+      "parameters": 12288,
+      "epochs": [
+        8.02599048614502,
+        8.025738716125488
+      ]
+    },
+    "attention_rank32": {
+      "parameters": 49152,
+      "epochs": [
+        8.02597713470459,
+        8.025365829467773
+      ]
+    },
+    "attention_and_head": {
+      "parameters": 49921,
+      "epochs": [
+        8.026877403259277,
+        8.026622772216797
+      ]
+    }
+  }
+}

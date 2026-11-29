@@ -1,0 +1,103 @@
+{
+  "raw_source": "dz\\proc\\holdout.npz",
+  "prior_excluded": 22800,
+  "fresh_unique_identities": 10500,
+  "complete_song_sets_verified": 6300,
+  "donor_gallery_complement_verified": 890000,
+  "scores": {
+    "blind": {
+      "ordinary": {
+        "harmonic": 0.20139123282960852,
+        "correct_added": 0,
+        "correct_displaced": 0
+      },
+      "refit": {
+        "harmonic": 0.20158673473912536,
+        "correct_added": 266,
+        "correct_displaced": 237
+      },
+      "refit_half": {
+        "harmonic": 0.20167774072866687,
+        "correct_added": 494,
+        "correct_displaced": 463
+      },
+      "single": {
+        "harmonic": 0.20147547822408401,
+        "correct_added": 681,
+        "correct_displaced": 674
+      },
+      "single_half": {
+        "harmonic": 0.20145787457757783,
+        "correct_added": 469,
+        "correct_displaced": 467
+      },
+      "pair": {
+        "harmonic": 0.20151402082759526,
+        "correct_added": 294,
+        "correct_displaced": 254
+      },
+      "pair_half": {
+        "harmonic": 0.20150124667006894,
+        "correct_added": 486,
+        "correct_displaced": 480
+      },
+      "combined": {
+        "harmonic": 0.20285771769909675,
+        "correct_added": 2665,
+        "correct_displaced": 2498
+      },
+      "equal_blend": {
+        "harmonic": 0.20290445571023244,
+        "correct_added": 1441,
+        "correct_displaced": 1275
+      }
+    },
+    "replication": {
+      "ordinary": {
+        "harmonic": 0.20390768846832577,
+        "correct_added": 0,
+        "correct_displaced": 0
+      },
+      "refit": {
+        "harmonic": 0.20417693302189688,
+        "correct_added": 118,
+        "correct_displaced": 101
+      },
+      "refit_half": {
+        "harmonic": 0.20394967659409768,
+        "correct_added": 210,
+        "correct_displaced": 207
+      },
+      "single": {
+        "harmonic": 0.2037523996939755,
+        "correct_added": 296,
+        "correct_displaced": 319
+      },
+      "single_half": {
+        "harmonic": 0.20401113760467282,
+        "correct_added": 214,
+        "correct_displaced": 207
+      },
+      "pair": {
+        "harmonic": 0.20426907767152763,
+        "correct_added": 123,
+        "correct_displaced": 96
+      },
+      "pair_half": {
+        "harmonic": 0.2043007296051469,
+        "correct_added": 205,
+        "correct_displaced": 175
+      },
+      "combined": {
+        "harmonic": 0.20433750330915904,
+        "correct_added": 1143,
+        "correct_displaced": 1154
+      },
+      "equal_blend": {
+        "harmonic": 0.20499574652003696,
+        "correct_added": 669,
+        "correct_displaced": 593
+      }
+    }
+  }
+}

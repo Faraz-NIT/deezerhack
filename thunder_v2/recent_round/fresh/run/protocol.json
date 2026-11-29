@@ -1,0 +1,40 @@
+{
+  "seed": 2026112919,
+  "roles": [
+    [
+      "fit",
+      16000,
+      36000,
+      3500
+    ],
+    [
+      "select",
+      36000,
+      50000,
+      700
+    ],
+    [
+      "blind",
+      90000,
+      110000,
+      4200
+    ],
+    [
+      "replication",
+      80000,
+      90000,
+      2100
+    ]
+  ],
+  "previous_fresh_aliases": 22800,
+  "previous_sha256": "2d32852b32a6d10b49d0295e4c3af306432c830f785de60eeda70d765578a287",
+  "ordinary_sha256": "665590787d47013b03760e522e326b1e00bf502bdd22de93d1b3bd9b3eeddc13",
+  "model_selection": "two-seed expanded and one-seed expanded head each trained on fresh fit. Blend probabilities in fixed grid 0,.25,.5,.75,1; select using harmonic on selection. Compare each against frozen ordinary and each other.",
+  "primary": "two-seed challenger vs frozen ordinary on blind; reproduce direction on separate replication",
+  "secondary": "two-seed vs one-seed matched votes + ranker",
+  "scores": "official-mix H, NDCG@50, Recall@50, correct added/displaced and paired intervals",
+  "candidate_depth": 64,
+  "boost_rounds": 100,
+  "acceptance": "Upper/lower uncertainty reported, primary has to improve both reporting panels",
+  "root_model_training": "nnlib.prep removes archived heldout aliases before estimating counts and sampling train playlists. Native early stopping uses prefixes of first 10000 rows only. Ordinary fit is a subset of the excluded previous fresh aliases."
+}

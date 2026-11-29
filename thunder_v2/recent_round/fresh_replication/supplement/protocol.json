@@ -1,0 +1,12 @@
+{
+  "study": "Supplemental evaluation on the independently assembled third cohort of 7000 previously unused identities",
+  "inputs": ["equal_blend", "ordinary", "pair", "single"],
+  "formula": "For each arm independently take the union of the strong, ordinary and arm top-50 lists. Assign ranks from 1 to 50 and assign 55 to missing entries. Sort highest first by -rank_strong + 0.5*(rank_ordinary-rank_arm). Break ties by ascending strong rank and ascending integer track ID. Take the first 50.",
+  "arms": {"pair_residual":"pair","single_residual":"single"},
+  "primary_comparison": ["pair_residual","equal_blend"],
+  "controls": [["single_residual","equal_blend"],["pair_residual","single_residual"]],
+  "metrics": ["harmonic(mean NDCG@50, mean Recall@50) using the official six-scenario mixture", "NDCG@50", "Recall@50", "correct added and displaced", "swaps"],
+  "uncertainty": {"method":"playlist-level paired bootstrap stratified by the six official scenarios, percentile 95% intervals","draws":4000,"seed":2026112959,"scenario_counts":[702,682,710,722,3500,684]},
+  "decision": "Treat an improvement over the frozen stronger ensemble as supported only if the paired 95% lower bound for the primary harmonic difference exceeds zero. The one-seed control assesses specificity.",
+  "scope": "No fitting, weight selection, missing-rank adjustment, or search on any third-cohort outcomes. This supplemental rule was specified after the initial two fresh reporting cohorts, before opening the third."
+}

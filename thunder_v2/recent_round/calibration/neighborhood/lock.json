@@ -1,0 +1,39 @@
+{
+  "fit_rows": [
+    70000,
+    80000
+  ],
+  "fit_playlists": 10000,
+  "neighbors": 16,
+  "neighbors_by": "weighted predicted-track and visible-seed bags, cosine, 16 uniform neighbors",
+  "prior": "within-scenario R16 rank hit rate via monotone regression, outside prior 60% of rank 50",
+  "paper": "https://doi.org/10.3390/app16199947",
+  "selection": {
+    "residual": [
+      0.22227250472498797,
+      0.22220557364572296,
+      0.22019949356083154,
+      0.20872389753268816,
+      0.1708158422543248
+    ],
+    "ordinary": [
+      0.22227250472498797,
+      0.22223440174813447,
+      0.22019799121713987,
+      0.21109864974320539,
+      0.17887843796697644
+    ],
+    "shuffled": [
+      0.22227250472498797,
+      0.22227664986717335,
+      0.2207283823216463,
+      0.21574904514316623,
+      0.1898229293480126
+    ]
+  },
+  "weights": {
+    "residual": 0.0,
+    "ordinary": 0.0,
+    "shuffled": 0.04
+  }
+}

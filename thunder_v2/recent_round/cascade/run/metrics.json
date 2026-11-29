@@ -1,0 +1,262 @@
+{
+  "fit_playlists": 5000,
+  "fit_examples": 1114214,
+  "features": 159,
+  "mapped_fit_outsiders": 365419,
+  "total_fit_outsiders": 514214,
+  "select": {
+    "parent": {
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "locked": {
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "control": {
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "matched": {
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "active": {
+      "harmonic": 0.2216270939125803,
+      "ndcg": 0.25037413429579847,
+      "recall": 0.1988014411255895,
+      "gained": 178,
+      "displaced": 180,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "candidate_coverage": {
+      "mapped": 110406,
+      "outsiders": 154635
+    }
+  },
+  "confirmation": {
+    "parent": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "locked": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "control": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "matched": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "active": {
+      "harmonic": 0.2317548546421333,
+      "ndcg": 0.26074907469195724,
+      "recall": 0.208563459448338,
+      "gained": 212,
+      "displaced": 236,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "candidate_coverage": {
+      "mapped": 111803,
+      "outsiders": 156380
+    }
+  },
+  "fixed": {
+    "parent": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "locked": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "control": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "matched": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "active": {
+      "harmonic": 0.22733508696576135,
+      "ndcg": 0.2547539406615195,
+      "recall": 0.20524483725325962,
+      "gained": 1350,
+      "displaced": 1458,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "candidate_coverage": {
+      "mapped": 734693,
+      "outsiders": 1029632
+    }
+  },
+  "reserve": {
+    "parent": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "locked": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "control": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "matched": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "active": {
+      "harmonic": 0.22444221997939826,
+      "ndcg": 0.2516767068950418,
+      "recall": 0.2025263957350121,
+      "gained": 693,
+      "displaced": 775,
+      "outsider_entries": 2,
+      "correct_outsiders": 0
+    },
+    "candidate_coverage": {
+      "mapped": 363754,
+      "outsiders": 506834
+    }
+  },
+  "replication": {
+    "parent": {
+      "harmonic": 0.22703764706803775,
+      "ndcg": 0.25606773646018394,
+      "recall": 0.20391953604750152,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "locked": {
+      "harmonic": 0.22703764706803775,
+      "ndcg": 0.25606773646018394,
+      "recall": 0.20391953604750152,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "control": {
+      "harmonic": 0.22703764706803775,
+      "ndcg": 0.25606773646018394,
+      "recall": 0.20391953604750152,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "matched": {
+      "harmonic": 0.22703764706803775,
+      "ndcg": 0.25606773646018394,
+      "recall": 0.20391953604750152,
+      "gained": 0,
+      "displaced": 0,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "active": {
+      "harmonic": 0.22643608773613913,
+      "ndcg": 0.2558057346980866,
+      "recall": 0.20311588415635382,
+      "gained": 563,
+      "displaced": 583,
+      "outsider_entries": 0,
+      "correct_outsiders": 0
+    },
+    "candidate_coverage": {
+      "mapped": 292911,
+      "outsiders": 411695
+    }
+  }
+}

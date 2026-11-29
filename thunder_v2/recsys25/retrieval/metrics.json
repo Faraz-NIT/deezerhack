@@ -1,0 +1,337 @@
+{
+  "locked_margin": null,
+  "grid": {
+    "None": {
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "plain_recall": 0.19754923913377603,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    },
+    "0.0": {
+      "harmonic": 0.2222444246824921,
+      "ndcg": 0.25071209213701057,
+      "recall": 0.19958239365008934,
+      "plain_recall": 0.19752084722031016,
+      "gained": 1,
+      "displaced": 5,
+      "slots": 19,
+      "changed": 19
+    },
+    "0.025": {
+      "harmonic": 0.2222659384789968,
+      "ndcg": 0.250738482135646,
+      "recall": 0.19960036995865807,
+      "plain_recall": 0.1975401067136847,
+      "gained": 1,
+      "displaced": 2,
+      "slots": 9,
+      "changed": 9
+    },
+    "0.05": {
+      "harmonic": 0.2222659384789968,
+      "ndcg": 0.250738482135646,
+      "recall": 0.19960036995865807,
+      "plain_recall": 0.1975401067136847,
+      "gained": 1,
+      "displaced": 2,
+      "slots": 8,
+      "changed": 8
+    },
+    "0.1": {
+      "harmonic": 0.2222659384789968,
+      "ndcg": 0.250738482135646,
+      "recall": 0.19960036995865807,
+      "plain_recall": 0.1975401067136847,
+      "gained": 0,
+      "displaced": 1,
+      "slots": 6,
+      "changed": 6
+    },
+    "0.2": {
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "plain_recall": 0.19754923913377603,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    }
+  },
+  "selection": {
+    "parent": {
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "plain_recall": 0.19754923913377603,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    },
+    "locked": {
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "plain_recall": 0.19754923913377603,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    },
+    "conditional_fixed": {
+      "harmonic": 0.2222659384789968,
+      "ndcg": 0.250738482135646,
+      "recall": 0.19960036995865807,
+      "plain_recall": 0.1975401067136847,
+      "gained": 1,
+      "displaced": 2,
+      "slots": 8,
+      "changed": 8
+    },
+    "static_fixed": {
+      "harmonic": 0.2222659384789968,
+      "ndcg": 0.250738482135646,
+      "recall": 0.19960036995865807,
+      "plain_recall": 0.1975401067136847,
+      "gained": 1,
+      "displaced": 2,
+      "slots": 9,
+      "changed": 9
+    },
+    "static_matched": {
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "plain_recall": 0.19754923913377603,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    },
+    "sources": {
+      "static": {
+        "seed_playlists": 1360,
+        "recall120": 0.0292863320787981,
+        "total_hits": 1607,
+        "hits_outside_r16_top50": 790,
+        "hits_absent_from_other_source": 102
+      },
+      "conditional": {
+        "seed_playlists": 1360,
+        "recall120": 0.028706314147248523,
+        "total_hits": 1580,
+        "hits_outside_r16_top50": 766,
+        "hits_absent_from_other_source": 75
+      }
+    }
+  },
+  "confirmation": {
+    "parent": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "plain_recall": 0.2050257719734011,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    },
+    "locked": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "plain_recall": 0.2050257719734011,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    },
+    "conditional_fixed": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "plain_recall": 0.2050257719734011,
+      "gained": 2,
+      "displaced": 2,
+      "slots": 3,
+      "changed": 3
+    },
+    "static_fixed": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "plain_recall": 0.2050257719734011,
+      "gained": 1,
+      "displaced": 1,
+      "slots": 3,
+      "changed": 3
+    },
+    "static_matched": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "plain_recall": 0.2050257719734011,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    },
+    "sources": {
+      "static": {
+        "seed_playlists": 1357,
+        "recall120": 0.02813454975321535,
+        "total_hits": 1656,
+        "hits_outside_r16_top50": 854,
+        "hits_absent_from_other_source": 109
+      },
+      "conditional": {
+        "seed_playlists": 1357,
+        "recall120": 0.02911534344643533,
+        "total_hits": 1650,
+        "hits_outside_r16_top50": 857,
+        "hits_absent_from_other_source": 103
+      }
+    }
+  },
+  "fixed": {
+    "parent": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "plain_recall": 0.20302197557829413,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    },
+    "locked": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "plain_recall": 0.20302197557829413,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    },
+    "conditional_fixed": {
+      "harmonic": 0.22786001426333538,
+      "ndcg": 0.25538408221266096,
+      "recall": 0.20569156661724475,
+      "plain_recall": 0.20301411734856234,
+      "gained": 5,
+      "displaced": 7,
+      "slots": 27,
+      "changed": 27
+    },
+    "static_fixed": {
+      "harmonic": 0.22785567861114916,
+      "ndcg": 0.25537979760285207,
+      "recall": 0.20568727993176095,
+      "plain_recall": 0.20300964298339044,
+      "gained": 6,
+      "displaced": 11,
+      "slots": 29,
+      "changed": 29
+    },
+    "static_matched": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "plain_recall": 0.20302197557829413,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    },
+    "sources": {
+      "static": {
+        "seed_playlists": 8950,
+        "recall120": 0.02881163783756322,
+        "total_hits": 11308,
+        "hits_outside_r16_top50": 5824,
+        "hits_absent_from_other_source": 698
+      },
+      "conditional": {
+        "seed_playlists": 8950,
+        "recall120": 0.02847168444956173,
+        "total_hits": 11264,
+        "hits_outside_r16_top50": 5810,
+        "hits_absent_from_other_source": 654
+      }
+    }
+  },
+  "reserve": {
+    "parent": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "plain_recall": 0.19854467145484359,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    },
+    "locked": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "plain_recall": 0.19854467145484359,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    },
+    "conditional_fixed": {
+      "harmonic": 0.22501428425841322,
+      "ndcg": 0.2522562567060392,
+      "recall": 0.2030827215767769,
+      "plain_recall": 0.1985380096026771,
+      "gained": 3,
+      "displaced": 4,
+      "slots": 18,
+      "changed": 18
+    },
+    "static_fixed": {
+      "harmonic": 0.22503780056014572,
+      "ndcg": 0.25227113600075884,
+      "recall": 0.20311138958765523,
+      "plain_recall": 0.19856834946656285,
+      "gained": 6,
+      "displaced": 4,
+      "slots": 22,
+      "changed": 22
+    },
+    "static_matched": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "plain_recall": 0.19854467145484359,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    },
+    "sources": {
+      "static": {
+        "seed_playlists": 4443,
+        "recall120": 0.029162924196137058,
+        "total_hits": 5836,
+        "hits_outside_r16_top50": 3059,
+        "hits_absent_from_other_source": 366
+      },
+      "conditional": {
+        "seed_playlists": 4443,
+        "recall120": 0.029094374959026486,
+        "total_hits": 5851,
+        "hits_outside_r16_top50": 3074,
+        "hits_absent_from_other_source": 381
+      }
+    }
+  }
+}

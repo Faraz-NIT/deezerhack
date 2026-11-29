@@ -1,0 +1,35 @@
+{
+  "seed": 810781,
+  "splits": [
+    [
+      "fit",
+      10000,
+      50000,
+      8400
+    ],
+    [
+      "selection",
+      70000,
+      80000,
+      2100
+    ],
+    [
+      "audit",
+      90000,
+      110000,
+      4200
+    ]
+  ],
+  "catalog": 8249131,
+  "expected_counts": [
+    702,
+    682,
+    710,
+    722,
+    3500,
+    684
+  ],
+  "roster_sha256": "1247bb39a895e16351d95e16920e4aa8b6eb91841b9accc461dd009096541985",
+  "uses_all_unique_hidden_tracks_in_denominator": true,
+  "scope": "native retrieval and new rankers only"
+}

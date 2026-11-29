@@ -1,0 +1,11 @@
+{
+  "sha256": "5aa0f2874223a3e4b286fbfdf37d81c0b8fc673a8cc811798ecaa637cc2fc1b9",
+  "predictions": 350000,
+  "playlists": 7000,
+  "unique_tracks": 133929,
+  "track_metadata_rows": 8249131,
+  "track_metadata_shards": 6,
+  "out_of_metadata_tracks": 0,
+  "duplicate_tracks_within_playlist": 0,
+  "visible_seed_predictions": 0
+}

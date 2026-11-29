@@ -1,0 +1,132 @@
+{
+  "source": "https://doi.org/10.1145/3705328.3748049",
+  "fit_rows": [
+    70000,
+    76000
+  ],
+  "coalitions_per_query": 64,
+  "total_exact_coalitions": 384000,
+  "distinct_fit_donors": 33392,
+  "donor_gallery": 889999,
+  "shapley_std": 0.0077255568417083035,
+  "nonzero_valuations": 27070,
+  "fit_target": "40% NDCG@50 + 60% Recall@50 in R16-plus-0.35*sum(donor votes)/6 six-player game",
+  "selection": "highest challenge harmonic on 62\u201363.5k; ties weaker level then residual",
+  "grid": [
+    0.0,
+    0.005,
+    0.015,
+    0.04,
+    0.1
+  ],
+  "locked": {
+    "arm": "full",
+    "w": 0.005,
+    "harmonic": 0.22230619939506346,
+    "ndcg": 0.25081647356108805,
+    "recall": 0.19961588869215832,
+    "gained": 11,
+    "displaced": 8
+  },
+  "challenger": {
+    "arm": "full",
+    "w": 0.005,
+    "harmonic": 0.22230619939506346,
+    "ndcg": 0.25081647356108805,
+    "recall": 0.19961588869215832,
+    "gained": 11,
+    "displaced": 8
+  },
+  "development": [
+    {
+      "arm": "residual",
+      "w": 0.0,
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "gained": 0,
+      "displaced": 0
+    },
+    {
+      "arm": "residual",
+      "w": 0.005,
+      "harmonic": 0.22224703054932277,
+      "ndcg": 0.2506906065831824,
+      "recall": 0.1996002151272146,
+      "gained": 2,
+      "displaced": 3
+    },
+    {
+      "arm": "residual",
+      "w": 0.015,
+      "harmonic": 0.2222456434037057,
+      "ndcg": 0.25069832203648507,
+      "recall": 0.19959308670808087,
+      "gained": 5,
+      "displaced": 7
+    },
+    {
+      "arm": "residual",
+      "w": 0.04,
+      "harmonic": 0.2222467866343269,
+      "ndcg": 0.25064712058699057,
+      "recall": 0.19962739750306244,
+      "gained": 12,
+      "displaced": 16
+    },
+    {
+      "arm": "residual",
+      "w": 0.1,
+      "harmonic": 0.22219712018531185,
+      "ndcg": 0.25062705187468426,
+      "recall": 0.19955999113817718,
+      "gained": 21,
+      "displaced": 30
+    },
+    {
+      "arm": "full",
+      "w": 0.0,
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "gained": 0,
+      "displaced": 0
+    },
+    {
+      "arm": "full",
+      "w": 0.005,
+      "harmonic": 0.22230619939506346,
+      "ndcg": 0.25081647356108805,
+      "recall": 0.19961588869215832,
+      "gained": 11,
+      "displaced": 8
+    },
+    {
+      "arm": "full",
+      "w": 0.015,
+      "harmonic": 0.2221707634281003,
+      "ndcg": 0.25065952154789006,
+      "recall": 0.19949690296896666,
+      "gained": 26,
+      "displaced": 29
+    },
+    {
+      "arm": "full",
+      "w": 0.04,
+      "harmonic": 0.22185779033111344,
+      "ndcg": 0.25035814127756173,
+      "recall": 0.1991831181910915,
+      "gained": 53,
+      "displaced": 53
+    },
+    {
+      "arm": "full",
+      "w": 0.1,
+      "harmonic": 0.22200007042723732,
+      "ndcg": 0.25045101578102974,
+      "recall": 0.19935371883270636,
+      "gained": 134,
+      "displaced": 111
+    }
+  ]
+}

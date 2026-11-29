@@ -1,0 +1,61 @@
+{
+  "parent_manifest": "experiment_parallel/research_next/metadata_spectral_interest_heads/manifest.json",
+  "parent_manifest_sha256": "306c4a682bfcc527cff8c9d0016a5c3291e615c1540735aab1f4a105a2b24bc0",
+  "validation_top50": "/dev/shm/deezer_scenario_equal_0_22780177_top50.npz",
+  "validation_top50_sha256": "820eca76f986834bcbbc14e9eb91daac3432a1e41a8021b415d4bd22cf4ac6bd",
+  "selected": "equal",
+  "library_order": [
+    "weighted",
+    "joined",
+    "harmonic",
+    "native_ndcg",
+    "mlp",
+    "tabm"
+  ],
+  "weights": [
+    0.024999999999999998,
+    0.024999999999999998,
+    0.024999999999999998,
+    0.024999999999999998,
+    0.024999999999999998,
+    0.024999999999999998
+  ],
+  "files": {
+    "experiment_parallel/research_next/bag_interest/results/weighted.ubj": "7aba5aa04237cdf440c2b93b7b21b7a867f32509b3385c495e3c8005f19da808",
+    "experiment_parallel/research_next/joined_interest/batch4/joined.ubj": "68acb539a7c1dcb369e84d4ed3b1a068df198d78b1c5b4f9958fbc3da5db3fd8",
+    "experiment_parallel/research_next/harmonic_tree/results/harmonic.ubj": "50595352d036af54b48788224b7edf87e8d4bb3d96fa4a907ce696d62333c991",
+    "experiment_parallel/research_next/harmonic_tree/results/ndcg_native.ubj": "d15b1367ca0c28f3171a0c429de14827b6b236c031016a560c0e372fa650393f",
+    "experiment_parallel/research_next/multiinterest/ablation/model.ubj": "d9d13b9e6e9e3a8c9966400ac9c57ca69c8e863ee2992d27a46387f59e0c9223",
+    "experiment_parallel/research_next/tabm_interest/results/mlp.pt": "cb9f397ff15b1f51d3f6fc25ca824a50a10bcc51f1b6832c84b34e2dbaea7e02",
+    "experiment_parallel/research_next/tabm_interest/results/tabm.pt": "49981e2b2dfa79bf72f691a751f61abcdf11b469d556e8210dfa69324df21f11",
+    "experiment_parallel/research_next/tabm_interest/results/training.json": "e61da6b4d2ca3de78ede98d2c872081d174da0698477777495158e031ee75f8c"
+  },
+  "scripts": {
+    "experiment_parallel/goal026/retrieval/near_duplicate_retrieval.py": "d481ce9b50f059c4056726db8db2e9bb795f281b44238df06cc174690ca84415",
+    "experiment_parallel/research_next/bag_interest/bag_wider_interest.py": "9786e550385cfc0cfb59c91b75b54b7f9c07b00287b5fab2d45a4c0aa29574c6",
+    "experiment_parallel/research_next/bag_interest/publish_bag_heads.py": "811011401d3e2c60d20a8a0d93583812ccf4e8608b0db23248696ad93cef6e6c",
+    "experiment_parallel/research_next/dart_interest/train_dart_interest.py": "c89257ac6ebf9c6392184b00cabe96dd33b19c54905bfd22f025a4780c2fc649",
+    "experiment_parallel/research_next/joined_interest/join_interest_features.py": "f8929bc692a0f038342bb4d245aa92c01383fab7284718557abc105910e4ec77",
+    "experiment_parallel/research_next/scenario/adaptive_near_blend.py": "0f630a6ee35bc6064966a49d3893fb8042a481188bbbbdef09b83b4383de9498",
+    "experiment_parallel/research_next/scenario/blend_union_models.py": "ef8d71426c97b9d8a5bda4901e2bf672f3928336169c130c8513da0f9445dcfa",
+    "experiment_parallel/research_next/scenario/cache_interest_width_heads.py": "9495c598c6c620abb40ceb57dd4a5c3122087be567bcc4c43593e5e1b5012164",
+    "experiment_parallel/research_next/scenario/export_interest_union.py": "0c52a8d198e565cf63d05e4c03ea52d7ef05cdc8283954342f65bea297bebb54",
+    "experiment_parallel/research_next/scenario/interest_union.py": "8d6501b10f6dfe5ed87e9eff48ec9132de89d6cce6781f6b33cfd892964d2d48",
+    "experiment_parallel/research_next/scenario/replay_v3t3.py": "5676b31462bad58de70924f9ff265c61887f7956e8d76d1ba671342bf9cbfa40",
+    "experiment_parallel/research_next/scenario/scenario_union.py": "ec4926cd89621e0ae76291ce5e9a2c16fb973bfc8553c7437d7af6f2878f3368",
+    "experiment_parallel/research_next/scenario/tail_ceiling.py": "9616cfeaab701f269dbe7849844e1a88b29d01b06547401a2aaea038dcdd1f06",
+    "experiment_parallel/research_next/scenario/thunder_residual.py": "cdf9df65d7f85390e3501d7634ec422b3ef535f90db31b351f408cc0bdadc596",
+    "experiment_parallel/research_next/scenario/train_neural_union.py": "0881574c9990fac1714225416b5c01b9318b38d942882e8f17e6559e795f9bc2",
+    "experiment_parallel/research_next/scenario/train_union_scale.py": "40c0a23b918672fe45953d60ceab6ef4be94823e48538c2cb91caf16a1b6ae07",
+    "experiment_parallel/research_next/scenario_library/select_ranker_library.py": "866083176c518076cfa2c3d636dbd797abda63f350710f4ea587dd82b4b127a1",
+    "experiment_parallel/research_next/scenario_library/train_scenario_library.py": "8052bbbc844ffbe44d229c89f944938da14a0cd222a55c2e44907ac5aa70bc0c",
+    "experiment_parallel/research_next/sequence_controls/directional_sequence_control.py": "3cabb199dfff451d19c1494df0b51e85b76d1cb2682b41e0e4a433ed80ae8c9b",
+    "experiment_parallel/research_next/tabm_interest/train_harmonic_lambdamart.py": "7a4bad4420ad827b39f28d2802e82c84c4ba6fc23edc99c8261c8a5477adf928",
+    "experiment_parallel/research_next/tabm_interest/train_tabm_interest.py": "4a8b0fc9704d6b82e05bc5f7e49a8ef035044c6702efb2f307b7a6a1437f557d"
+  },
+  "python": "3.12.13",
+  "numpy": "2.5.0",
+  "torch": "2.12.1+cu130",
+  "xgboost": "3.4.1",
+  "feature_inputs": "Original v3 masks/candidates/xenc3 and numeric blocks, two tower scores and embeddings, item arrays and metadata-eligible catalog. See named scripts and frozen spectral parent for preexisting dependencies."
+}

@@ -1,0 +1,48 @@
+{
+  "validation_playlists": 10000,
+  "resamples": 2000,
+  "scores": {
+    "parent": 0.22753985597808288,
+    "popularity_same_entity_72_0.25": 0.2274955601239951,
+    "popularity_same_entity_72_0.05": 0.22755505659639128,
+    "artist_album_cf_72_0.05": 0.22752493018289507
+  },
+  "comparisons": {
+    "popularity_same_entity_72_0.25 vs parent": {
+      "delta": -4.429585408777248e-05,
+      "interval_95": [
+        -0.00021612291794538552,
+        0.0001247717434536652
+      ],
+      "changed_items_or_ranks": 9917,
+      "changed_track_set": 4030
+    },
+    "popularity_same_entity_72_0.05 vs parent": {
+      "delta": 1.5200618308397473e-05,
+      "interval_95": [
+        -4.5009693625782525e-05,
+        6.860146118657022e-05
+      ],
+      "changed_items_or_ranks": 8493,
+      "changed_track_set": 895
+    },
+    "artist_album_cf_72_0.05 vs parent": {
+      "delta": -1.4925795187803459e-05,
+      "interval_95": [
+        -9.402035007598369e-05,
+        5.891882696731144e-05
+      ],
+      "changed_items_or_ranks": 8692,
+      "changed_track_set": 1098
+    },
+    "artist_album_cf_72_0.05 vs popularity_same_entity_72_0.05": {
+      "delta": -3.0126413496200932e-05,
+      "interval_95": [
+        -0.00010880351230219132,
+        4.209408589423839e-05
+      ],
+      "changed_items_or_ranks": 8514,
+      "changed_track_set": 904
+    }
+  }
+}

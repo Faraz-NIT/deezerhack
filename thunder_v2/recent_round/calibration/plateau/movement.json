@@ -1,0 +1,143 @@
+{
+  "fixed": {
+    "xenc3stack vs cross_attention_wider": {
+      "local_common_tracks_per_playlist": 45.846,
+      "official_common_tracks_per_playlist": 45.968714285714285,
+      "local_same_rank1_fraction": 0.8252,
+      "official_same_rank1_fraction": 0.821,
+      "gained": 4709,
+      "displaced": 3673,
+      "local_changes": 41540
+    },
+    "xenc3stack vs equal": {
+      "local_common_tracks_per_playlist": 46.2914,
+      "official_common_tracks_per_playlist": 46.45814285714286,
+      "local_same_rank1_fraction": 0.7655,
+      "official_same_rank1_fraction": 0.7651428571428571,
+      "gained": 4235,
+      "displaced": 3104,
+      "local_changes": 37086
+    },
+    "xenc3stack vs joint_tower": {
+      "local_common_tracks_per_playlist": 46.2704,
+      "official_common_tracks_per_playlist": 46.43557142857143,
+      "local_same_rank1_fraction": 0.7632,
+      "official_same_rank1_fraction": 0.7632857142857142,
+      "gained": 4257,
+      "displaced": 3126,
+      "local_changes": 37296
+    },
+    "cross_attention_wider vs equal": {
+      "local_common_tracks_per_playlist": 47.2815,
+      "official_common_tracks_per_playlist": 47.319714285714284,
+      "local_same_rank1_fraction": 0.8249,
+      "official_same_rank1_fraction": 0.8248571428571428,
+      "gained": 2145,
+      "displaced": 2050,
+      "local_changes": 27185
+    },
+    "cross_attention_wider vs joint_tower": {
+      "local_common_tracks_per_playlist": 47.2508,
+      "official_common_tracks_per_playlist": 47.284571428571425,
+      "local_same_rank1_fraction": 0.8228,
+      "official_same_rank1_fraction": 0.8242857142857143,
+      "gained": 2182,
+      "displaced": 2087,
+      "local_changes": 27492
+    },
+    "equal vs joint_tower": {
+      "local_common_tracks_per_playlist": 49.6263,
+      "official_common_tracks_per_playlist": 49.643,
+      "local_same_rank1_fraction": 0.9875,
+      "official_same_rank1_fraction": 0.9882857142857143,
+      "gained": 311,
+      "displaced": 311,
+      "local_changes": 3737
+    }
+  },
+  "development": {
+    "xenc3stack vs equal": {
+      "local_common_tracks_per_playlist": 46.3282,
+      "official_common_tracks_per_playlist": 46.45814285714286,
+      "local_same_rank1_fraction": 0.7682,
+      "official_same_rank1_fraction": 0.7651428571428571,
+      "gained": 2154,
+      "displaced": 1478,
+      "local_changes": 18359
+    },
+    "xenc3stack vs joint_tower": {
+      "local_common_tracks_per_playlist": 46.3038,
+      "official_common_tracks_per_playlist": 46.43557142857143,
+      "local_same_rank1_fraction": 0.7644,
+      "official_same_rank1_fraction": 0.7632857142857142,
+      "gained": 2165,
+      "displaced": 1489,
+      "local_changes": 18481
+    },
+    "equal vs joint_tower": {
+      "local_common_tracks_per_playlist": 49.6238,
+      "official_common_tracks_per_playlist": 49.643,
+      "local_same_rank1_fraction": 0.9848,
+      "official_same_rank1_fraction": 0.9882857142857143,
+      "gained": 157,
+      "displaced": 157,
+      "local_changes": 1881
+    }
+  },
+  "reserve": {
+    "xenc3stack vs cross_attention_wider": {
+      "local_common_tracks_per_playlist": 45.765,
+      "official_common_tracks_per_playlist": 45.968714285714285,
+      "local_same_rank1_fraction": 0.819,
+      "official_same_rank1_fraction": 0.821,
+      "gained": 2361,
+      "displaced": 1952,
+      "local_changes": 21175
+    },
+    "xenc3stack vs equal": {
+      "local_common_tracks_per_playlist": 46.2884,
+      "official_common_tracks_per_playlist": 46.45814285714286,
+      "local_same_rank1_fraction": 0.771,
+      "official_same_rank1_fraction": 0.7651428571428571,
+      "gained": 2048,
+      "displaced": 1555,
+      "local_changes": 18558
+    },
+    "xenc3stack vs joint_tower": {
+      "local_common_tracks_per_playlist": 46.2536,
+      "official_common_tracks_per_playlist": 46.43557142857143,
+      "local_same_rank1_fraction": 0.7686,
+      "official_same_rank1_fraction": 0.7632857142857142,
+      "gained": 2074,
+      "displaced": 1568,
+      "local_changes": 18732
+    },
+    "cross_attention_wider vs equal": {
+      "local_common_tracks_per_playlist": 47.1844,
+      "official_common_tracks_per_playlist": 47.319714285714284,
+      "local_same_rank1_fraction": 0.8284,
+      "official_same_rank1_fraction": 0.8248571428571428,
+      "gained": 1122,
+      "displaced": 1038,
+      "local_changes": 14078
+    },
+    "cross_attention_wider vs joint_tower": {
+      "local_common_tracks_per_playlist": 47.1496,
+      "official_common_tracks_per_playlist": 47.284571428571425,
+      "local_same_rank1_fraction": 0.8258,
+      "official_same_rank1_fraction": 0.8242857142857143,
+      "gained": 1139,
+      "displaced": 1042,
+      "local_changes": 14252
+    },
+    "equal vs joint_tower": {
+      "local_common_tracks_per_playlist": 49.6356,
+      "official_common_tracks_per_playlist": 49.643,
+      "local_same_rank1_fraction": 0.987,
+      "official_same_rank1_fraction": 0.9882857142857143,
+      "gained": 165,
+      "displaced": 152,
+      "local_changes": 1822
+    }
+  }
+}

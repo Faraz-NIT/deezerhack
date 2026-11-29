@@ -1,0 +1,38 @@
+{
+  "paper": "https://arxiv.org/abs/1802.05814",
+  "arm": "vae",
+  "seed": 20268,
+  "decoder_width": 120000,
+  "hash_buckets": 16384,
+  "fit_rows_excluded": 110000,
+  "fit_rows_eligible": 880828,
+  "history": [
+    {
+      "draws": 200000,
+      "fitted": 181925,
+      "objective": 11.212813377380371,
+      "mean_hidden_nll": 11.18221664428711,
+      "kl_per_hidden": 0.4377383887767792,
+      "beta": 0.2,
+      "seconds": 11.48861061900243
+    },
+    {
+      "draws": 200000,
+      "fitted": 181822,
+      "objective": 10.882905006408691,
+      "mean_hidden_nll": 10.817907333374023,
+      "kl_per_hidden": 0.3249877989292145,
+      "beta": 0.2,
+      "seconds": 22.742977163001342
+    },
+    {
+      "draws": 200000,
+      "fitted": 181991,
+      "objective": 10.63503360748291,
+      "mean_hidden_nll": 10.543717384338379,
+      "kl_per_hidden": 0.45659559965133667,
+      "beta": 0.2,
+      "seconds": 33.955613876001735
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "panels": {
+    "fixed": {
+      "sha256": "f024b304e38827be95679d7daaa66041833eefc8b1d7cafb717535fd0824814a",
+      "scores": {
+        "parent": 0.2278138917706327,
+        "parent_features": 0.22747812819177549,
+        "tower_features": 0.22752220084609265,
+        "shuffled_towers": 0.22747456800605126
+      }
+    },
+    "reserve": {
+      "sha256": "0dddf73ce23d00ac46ab07501e53ac293a02bb66226754f03ad93a6c95bf047c",
+      "scores": {
+        "parent": 0.2250168525767142,
+        "parent_features": 0.22497359991279214,
+        "tower_features": 0.22503441016856662,
+        "shuffled_towers": 0.22499010417289142
+      }
+    }
+  },
+  "weights": {
+    "parent_features": "ac5a67d2549fdb121f77e8937ce7dc2f554f73d8650a42fca99715e34918b501",
+    "tower_features": "f14f8af125b15744dddc4757cb2ec8ad06739149231e718814125474ca7bc659",
+    "shuffled_towers": "2c9b75d310f00398204a758b638af447c4d0c7caf56b144d891411ae340a235d"
+  },
+  "source": "Recomputed each submitted-array score directly against dz/proc/holdout.npz hidden and visible sets with official scenario mix."
+}

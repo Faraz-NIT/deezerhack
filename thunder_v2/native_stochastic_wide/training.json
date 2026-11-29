@@ -1,0 +1,80 @@
+{
+  "rows": [
+    20000,
+    31000
+  ],
+  "fit_groups": 11000,
+  "candidates": 6954649,
+  "positives": 242577,
+  "shared": {
+    "tree_method": "hist",
+    "device": "cuda",
+    "objective": "rank:ndcg",
+    "max_bin": 64,
+    "lambdarank_pair_method": "topk",
+    "lambdarank_num_pair_per_sample": 30,
+    "nthread": 2
+  },
+  "cuts": [
+    72,
+    144
+  ],
+  "models": {
+    "baseline_3117": {
+      "sha256": "a607df54fedf131bea14e14f0a28910c14dba12e438076ab7931c9432d10671c",
+      "columns": 52,
+      "fit_seconds": 36.56901485999697
+    },
+    "plain_3117": {
+      "sha256": "615e840424756ceaa422a4fceb92eac8b33938b967e6d915eb59e6eee59eb765",
+      "columns": 52,
+      "fit_seconds": 43.86479387500003
+    },
+    "plain_7793": {
+      "sha256": "8476e860d9dc958a365b3473cfbdea6bc07faa5f5a1f43e0eb6b1f4b7caa766d",
+      "columns": 52,
+      "fit_seconds": 51.26798223699734
+    },
+    "shuffled_3117": {
+      "sha256": "c3a307dd3ec1bed9981be2b8f3794cc2cbcb9b9d2d9fea3739eed849fe6b9dbd",
+      "columns": 65,
+      "fit_seconds": 47.36075643699587
+    },
+    "shuffled_7793": {
+      "sha256": "e24e0d4298ecab65e4f26047461bc471570e3b832646e444912610e23e4c5744",
+      "columns": 65,
+      "fit_seconds": 57.3762859999988
+    },
+    "graph_3117": {
+      "sha256": "2cba3faf019990b6199f80ce736af92c50314c1ed9529ab10db9e28b78919527",
+      "columns": 65,
+      "fit_seconds": 43.26963975399849
+    },
+    "graph_7793": {
+      "sha256": "c247da0b8c345eea27be7bfe3cda6a4e7c492542c4ac5fd5c529c80527c17f1a",
+      "columns": 65,
+      "fit_seconds": 50.95035800199548
+    }
+  },
+  "ordinary": {
+    "eta": 0.065,
+    "max_depth": 6,
+    "min_child_weight": 40,
+    "reg_lambda": 7.0,
+    "subsample": 0.88,
+    "colsample_bytree": 1.0
+  },
+  "regularized": {
+    "eta": 0.055,
+    "max_depth": 5,
+    "min_child_weight": 72,
+    "reg_lambda": 22.0,
+    "subsample": 0.7,
+    "colsample_bytree": 0.74
+  },
+  "seeds": [
+    3117,
+    7793
+  ],
+  "reference": "https://doi.org/10.1016/S0167-9473(01)00065-2"
+}

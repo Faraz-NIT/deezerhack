@@ -1,0 +1,98 @@
+{
+  "fit": {
+    "rows": 5000,
+    "proposals": {
+      "pair": 226162,
+      "marginal": 226433,
+      "learned": 116270,
+      "uniform": 116270
+    }
+  },
+  "select": {
+    "rows": 1500,
+    "proposals": {
+      "pair": 68270,
+      "marginal": 68109,
+      "learned": 34773,
+      "uniform": 34773
+    }
+  },
+  "confirmation": {
+    "rows": 1500,
+    "proposals": {
+      "pair": 69199,
+      "marginal": 69296,
+      "learned": 35443,
+      "uniform": 35443
+    },
+    "correct": {
+      "pair": 1996,
+      "marginal": 1609,
+      "learned": 958,
+      "uniform": 550
+    },
+    "complementarity": {
+      "any_source": 3243,
+      "pair_only_vs_learned": 1499,
+      "learned_only_vs_pair": 461,
+      "pair_learned_both": 497,
+      "enhanced_only_vs_controls": 1281,
+      "controls_only_vs_enhanced": 786
+    }
+  },
+  "fixed": {
+    "rows": 10000,
+    "proposals": {
+      "pair": 455549,
+      "marginal": 456518,
+      "learned": 233547,
+      "uniform": 233547
+    },
+    "correct": {
+      "pair": 12397,
+      "marginal": 10432,
+      "learned": 6312,
+      "uniform": 3836
+    },
+    "complementarity": {
+      "any_source": 21198,
+      "pair_only_vs_learned": 9332,
+      "learned_only_vs_pair": 3247,
+      "pair_learned_both": 3065,
+      "enhanced_only_vs_controls": 8081,
+      "controls_only_vs_enhanced": 5554
+    }
+  },
+  "reserve": {
+    "rows": 5000,
+    "proposals": {
+      "pair": 224713,
+      "marginal": 224866,
+      "learned": 114985,
+      "uniform": 114985
+    },
+    "correct": {
+      "pair": 6051,
+      "marginal": 5046,
+      "learned": 2950,
+      "uniform": 1814
+    },
+    "complementarity": {
+      "any_source": 10211,
+      "pair_only_vs_learned": 4627,
+      "learned_only_vs_pair": 1526,
+      "pair_learned_both": 1424,
+      "enhanced_only_vs_controls": 3854,
+      "controls_only_vs_enhanced": 2634
+    }
+  },
+  "replication": {
+    "rows": 4000,
+    "proposals": {
+      "pair": 182280,
+      "marginal": 182738,
+      "learned": 93153,
+      "uniform": 93153
+    }
+  }
+}

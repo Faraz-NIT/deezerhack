@@ -1,0 +1,20 @@
+{
+  "confirmation": {
+    "mean_pool_depth": 50.53666666666667,
+    "additional_hidden": 64,
+    "oracle_recall": 0.210122529886595,
+    "r16_recall": 0.20945260182413494
+  },
+  "fixed": {
+    "mean_pool_depth": 50.5239,
+    "additional_hidden": 426,
+    "oracle_recall": 0.20662616401494324,
+    "r16_recall": 0.20570135245249843
+  },
+  "reserve": {
+    "mean_pool_depth": 50.5104,
+    "additional_hidden": 230,
+    "oracle_recall": 0.20396014816081567,
+    "r16_recall": 0.20308721848545097
+  }
+}

@@ -1,0 +1,4 @@
+e_base|--audio 0 --blocks X,cooc,nn,ver --epochs 3
+e_noent|--audio 0 --blocks X,cooc,nn,ver --epochs 3 --entdim 0
+e_drop|--audio 0 --blocks X,cooc,nn,ver --epochs 3 --drop 0.25
+e_lr|--audio 0 --blocks X,cooc,nn,ver --epochs 3 --lr 4e-4

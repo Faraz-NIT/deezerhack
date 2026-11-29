@@ -1,0 +1,194 @@
+{
+  "confirmation": {
+    "parent": {
+      "harmonic": 0.2325191319606176,
+      "scenario_ndcg": 0.25610927390805416,
+      "scenario_recall": 0.20544275244099025,
+      "gained": 0,
+      "displaced": 0
+    },
+    "locked": {
+      "harmonic": 0.2325191319606176,
+      "scenario_ndcg": 0.25610927390805416,
+      "scenario_recall": 0.20544275244099025,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ],
+      "paired_95_delta_vs_frozen_at_same_strength": [
+        0.0,
+        0.0
+      ]
+    },
+    "frozen_locked": {
+      "harmonic": 0.2325237969852332,
+      "scenario_ndcg": 0.2560139999548475,
+      "scenario_recall": 0.20551913734133923,
+      "gained": 4,
+      "displaced": 9,
+      "paired_95_harmonic_delta": [
+        -0.00023903325080564252,
+        0.00034058778752115424
+      ]
+    },
+    "frozen_matched": {
+      "harmonic": 0.2325191319606176,
+      "scenario_ndcg": 0.25610927390805416,
+      "scenario_recall": 0.20544275244099025,
+      "gained": 0,
+      "displaced": 0
+    },
+    "topic_025": {
+      "harmonic": 0.23251256650988306,
+      "scenario_ndcg": 0.2559390106512102,
+      "scenario_recall": 0.20553089958367424,
+      "gained": 3,
+      "displaced": 11,
+      "paired_95_harmonic_delta": [
+        -0.00019018371757934804,
+        0.00033321414808639517
+      ],
+      "paired_95_delta_vs_frozen_at_same_strength": [
+        -0.00017527771331013535,
+        0.0001527494923007688
+      ]
+    },
+    "frozen_025": {
+      "harmonic": 0.2325237969852332,
+      "scenario_ndcg": 0.2560139999548475,
+      "scenario_recall": 0.20551913734133923,
+      "gained": 4,
+      "displaced": 9
+    }
+  },
+  "fixed": {
+    "parent": {
+      "harmonic": 0.227868153103115,
+      "scenario_ndcg": 0.2570179677478797,
+      "scenario_recall": 0.20672469409084074,
+      "gained": 0,
+      "displaced": 0
+    },
+    "locked": {
+      "harmonic": 0.227868153103115,
+      "scenario_ndcg": 0.2570179677478797,
+      "scenario_recall": 0.20672469409084074,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ],
+      "paired_95_delta_vs_frozen_at_same_strength": [
+        0.0,
+        0.0
+      ]
+    },
+    "frozen_locked": {
+      "harmonic": 0.22780914297228508,
+      "scenario_ndcg": 0.25691621070438025,
+      "scenario_recall": 0.20659835912259536,
+      "gained": 59,
+      "displaced": 72,
+      "paired_95_harmonic_delta": [
+        -0.00010772498279838712,
+        -1.5893151182176714e-05
+      ]
+    },
+    "frozen_matched": {
+      "harmonic": 0.227868153103115,
+      "scenario_ndcg": 0.2570179677478797,
+      "scenario_recall": 0.20672469409084074,
+      "gained": 0,
+      "displaced": 0
+    },
+    "topic_025": {
+      "harmonic": 0.2278060606855939,
+      "scenario_ndcg": 0.25690016497428214,
+      "scenario_recall": 0.2065987204032643,
+      "gained": 63,
+      "displaced": 77,
+      "paired_95_harmonic_delta": [
+        -0.00011875568762569205,
+        -1.1076852671255275e-05
+      ],
+      "paired_95_delta_vs_frozen_at_same_strength": [
+        -3.500878680952612e-05,
+        2.6665882262784378e-05
+      ]
+    },
+    "frozen_025": {
+      "harmonic": 0.22780914297228508,
+      "scenario_ndcg": 0.25691621070438025,
+      "scenario_recall": 0.20659835912259536,
+      "gained": 59,
+      "displaced": 72
+    }
+  },
+  "reserve": {
+    "parent": {
+      "harmonic": 0.2250183720630882,
+      "scenario_ndcg": 0.2470243758012043,
+      "scenario_recall": 0.19945694761744137,
+      "gained": 0,
+      "displaced": 0
+    },
+    "locked": {
+      "harmonic": 0.2250183720630882,
+      "scenario_ndcg": 0.2470243758012043,
+      "scenario_recall": 0.19945694761744137,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ],
+      "paired_95_delta_vs_frozen_at_same_strength": [
+        0.0,
+        0.0
+      ]
+    },
+    "frozen_locked": {
+      "harmonic": 0.22495600254265724,
+      "scenario_ndcg": 0.2469298475990241,
+      "scenario_recall": 0.19931500228334698,
+      "gained": 18,
+      "displaced": 30,
+      "paired_95_harmonic_delta": [
+        -0.00012932026870063755,
+        3.424960914162417e-07
+      ]
+    },
+    "frozen_matched": {
+      "harmonic": 0.2250183720630882,
+      "scenario_ndcg": 0.2470243758012043,
+      "scenario_recall": 0.19945694761744137,
+      "gained": 0,
+      "displaced": 0
+    },
+    "topic_025": {
+      "harmonic": 0.2249972819936209,
+      "scenario_ndcg": 0.24701077286437903,
+      "scenario_recall": 0.19939704939518088,
+      "gained": 28,
+      "displaced": 32,
+      "paired_95_harmonic_delta": [
+        -9.069606510870299e-05,
+        5.59973952880273e-05
+      ],
+      "paired_95_delta_vs_frozen_at_same_strength": [
+        2.6404254964661217e-06,
+        8.588383313882226e-05
+      ]
+    },
+    "frozen_025": {
+      "harmonic": 0.22495600254265724,
+      "scenario_ndcg": 0.2469298475990241,
+      "scenario_recall": 0.19931500228334698,
+      "gained": 18,
+      "displaced": 30
+    }
+  }
+}

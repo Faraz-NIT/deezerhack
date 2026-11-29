@@ -1,0 +1,18 @@
+{
+  "native": {
+    "unique_items": 341899,
+    "share_of_offers_that_ever_occur_in_110k_benchmark_playlists": 0.9160335195530727
+  },
+  "ordinary": {
+    "unique_items": 313361,
+    "share_of_offers_that_ever_occur_in_110k_benchmark_playlists": 0.9237160148975792
+  },
+  "ordinary_solo": {
+    "unique_items": 121660,
+    "share_of_offers_that_ever_occur_in_110k_benchmark_playlists": 0.9628016759776536
+  },
+  "decorrelated_solo": {
+    "unique_items": 121260,
+    "share_of_offers_that_ever_occur_in_110k_benchmark_playlists": 0.9627905027932961
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "selection": {
+    "score": {
+      "parent": {
+        "harmonic": 0.22227250472498797,
+        "ndcg": 0.2507449966367018,
+        "recall": 0.199606832435334,
+        "plain_recall": 0.19754923913377603,
+        "gained": 0,
+        "displaced": 0,
+        "slots": 0,
+        "changed": 0
+      },
+      "ordinary_locked": {
+        "harmonic": 0.22227250472498797,
+        "ndcg": 0.2507449966367018,
+        "recall": 0.199606832435334,
+        "plain_recall": 0.19754923913377603,
+        "gained": 0,
+        "displaced": 0,
+        "slots": 0,
+        "changed": 0
+      },
+      "ordinary_active": {
+        "harmonic": 0.22011812819960977,
+        "ndcg": 0.24789671259853455,
+        "recall": 0.19793779478372683,
+        "plain_recall": 0.19590645383837238,
+        "gained": 381,
+        "displaced": 515,
+        "slots": 5267,
+        "changed": 1313
+      },
+      "decorrelated_locked": {
+        "harmonic": 0.22227250472498797,
+        "ndcg": 0.2507449966367018,
+        "recall": 0.199606832435334,
+        "plain_recall": 0.19754923913377603,
+        "gained": 0,
+        "displaced": 0,
+        "slots": 0,
+        "changed": 0
+      },
+      "decorrelated_active": {
+        "harmonic": 0.22012705746762995,
+        "ndcg": 0.24786618332468288,
+        "recall": 0.1979717072323016,
+        "plain_recall": 0.19592143591149436,
+        "gained": 386,
+        "displaced": 515,
+        "slots": 5273,
+        "changed": 1313
+      },
+      "ordinary_matched": {
+        "harmonic": 0.22227250472498797,
+        "ndcg": 0.2507449966367018,
+        "recall": 0.199606832435334,
+        "plain_recall": 0.19754923913377603,
+        "gained": 0,
+        "displaced": 0,
+        "slots": 0,
+        "changed": 0
+      }
+    },
+    "candidates": {
+      "native": {
+        "recall120": 0.25365293004522044,
+        "correct": 15324,
+        "correct_outside_native": 0,
+        "correct_outside_r16": 1715
+      },
+      "ordinary": {
+        "recall120": 0.2419887846635677,
+        "correct": 14614,
+        "correct_outside_native": 986,
+        "correct_outside_r16": 1877
+      },
+      "decorrelated": {
+        "recall120": 0.24155763337585923,
+        "correct": 14608,
+        "correct_outside_native": 982,
+        "correct_outside_r16": 1876
+      },
+      "ordinary_solo": {
+        "recall120": 0.0,
+        "correct": 0,
+        "correct_outside_native": 0,
+        "correct_outside_r16": 0
+      },
+      "decorrelated_solo": {
+        "recall120": 0.0,
+        "correct": 0,
+        "correct_outside_native": 0,
+        "correct_outside_r16": 0
+      }
+    }
+  },
+  "confirmation": {
+    "score": {
+      "parent": {
+        "harmonic": 0.2325191319606176,
+        "ndcg": 0.2612949386296183,
+        "recall": 0.20945260182413494,
+        "plain_recall": 0.2050257719734011,
+        "gained": 0,
+        "displaced": 0,
+        "slots": 0,
+        "changed": 0
+      },
+      "ordinary_locked": {
+        "harmonic": 0.2325191319606176,
+        "ndcg": 0.2612949386296183,
+        "recall": 0.20945260182413494,
+        "plain_recall": 0.2050257719734011,
+        "gained": 0,
+        "displaced": 0,
+        "slots": 0,
+        "changed": 0
+      },
+      "ordinary_active": {
+        "harmonic": 0.22951271112321003,
+        "ndcg": 0.25765438001698426,
+        "recall": 0.20691313094021507,
+        "plain_recall": 0.20237798186106995,
+        "gained": 372,
+        "displaced": 531,
+        "slots": 5248,
+        "changed": 1305
+      },
+      "decorrelated_locked": {
+        "harmonic": 0.2325191319606176,
+        "ndcg": 0.2612949386296183,
+        "recall": 0.20945260182413494,
+        "plain_recall": 0.2050257719734011,
+        "gained": 0,
+        "displaced": 0,
+        "slots": 0,
+        "changed": 0
+      },
+      "decorrelated_active": {
+        "harmonic": 0.22935791982251053,
+        "ndcg": 0.25759684292506974,
+        "recall": 0.20669868178928003,
+        "plain_recall": 0.20214155591739738,
+        "gained": 368,
+        "displaced": 533,
+        "slots": 5244,
+        "changed": 1304
+      },
+      "ordinary_matched": {
+        "harmonic": 0.2325191319606176,
+        "ndcg": 0.2612949386296183,
+        "recall": 0.20945260182413494,
+        "plain_recall": 0.2050257719734011,
+        "gained": 0,
+        "displaced": 0,
+        "slots": 0,
+        "changed": 0
+      }
+    },
+    "candidates": {
+      "native": {
+        "recall120": 0.263288721038396,
+        "correct": 16452,
+        "correct_outside_native": 0,
+        "correct_outside_r16": 1883
+      },
+      "ordinary": {
+        "recall120": 0.2524518137382197,
+        "correct": 15602,
+        "correct_outside_native": 1030,
+        "correct_outside_r16": 1962
+      },
+      "decorrelated": {
+        "recall120": 0.2524924494198197,
+        "correct": 15600,
+        "correct_outside_native": 1022,
+        "correct_outside_r16": 1955
+      },
+      "ordinary_solo": {
+        "recall120": 0.0,
+        "correct": 0,
+        "correct_outside_native": 0,
+        "correct_outside_r16": 0
+      },
+      "decorrelated_solo": {
+        "recall120": 0.0,
+        "correct": 0,
+        "correct_outside_native": 0,
+        "correct_outside_r16": 0
+      }
+    }
+  },
+  "fixed": {
+    "score": {
+      "parent": {
+        "harmonic": 0.227868153103115,
+        "ndcg": 0.25538944473387776,
+        "recall": 0.2057013524524984,
+        "plain_recall": 0.20302197557829413,
+        "gained": 0,
+        "displaced": 0,
+        "slots": 0,
+        "changed": 0
+      },
+      "ordinary_locked": {
+        "harmonic": 0.227868153103115,
+        "ndcg": 0.25538944473387776,
+        "recall": 0.2057013524524984,
+        "plain_recall": 0.20302197557829413,
+        "gained": 0,
+        "displaced": 0,
+        "slots": 0,
+        "changed": 0
+      },
+      "ordinary_active": {
+        "harmonic": 0.2253908834257324,
+        "ndcg": 0.25243577384017113,
+        "recall": 0.20358017333986672,
+        "plain_recall": 0.20091829673027128,
+        "gained": 2400,
+        "displaced": 3304,
+        "slots": 33499,
+        "changed": 8577
+      },
+      "decorrelated_locked": {
+        "harmonic": 0.227868153103115,
+        "ndcg": 0.25538944473387776,
+        "recall": 0.2057013524524984,
+        "plain_recall": 0.20302197557829413,
+        "gained": 0,
+        "displaced": 0,
+        "slots": 0,
+        "changed": 0
+      },
+      "decorrelated_active": {
+        "harmonic": 0.2253937259544819,
+        "ndcg": 0.25244364655224705,
+        "recall": 0.20357969118984348,
+        "plain_recall": 0.20092416241207756,
+        "gained": 2400,
+        "displaced": 3312,
+        "slots": 33510,
+        "changed": 8580
+      },
+      "ordinary_matched": {
+        "harmonic": 0.227868153103115,
+        "ndcg": 0.25538944473387776,
+        "recall": 0.2057013524524984,
+        "plain_recall": 0.20302197557829413,
+        "gained": 0,
+        "displaced": 0,
+        "slots": 0,
+        "changed": 0
+      }
+    },
+    "candidates": {
+      "native": {
+        "recall120": 0.26235342864386474,
+        "correct": 103556,
+        "correct_outside_native": 0,
+        "correct_outside_r16": 12176
+      },
+      "ordinary": {
+        "recall120": 0.25018609839758377,
+        "correct": 98670,
+        "correct_outside_native": 6445,
+        "correct_outside_r16": 12965
+      },
+      "decorrelated": {
+        "recall120": 0.25000112991215556,
+        "correct": 98609,
+        "correct_outside_native": 6413,
+        "correct_outside_r16": 12931
+      },
+      "ordinary_solo": {
+        "recall120": 2.1081479919890375e-06,
+        "correct": 1,
+        "correct_outside_native": 1,
+        "correct_outside_r16": 1
+      },
+      "decorrelated_solo": {
+        "recall120": 2.1081479919890375e-06,
+        "correct": 1,
+        "correct_outside_native": 1,
+        "correct_outside_r16": 1
+      }
+    }
+  },
+  "reserve": {
+    "score": {
+      "parent": {
+        "harmonic": 0.2250183720630882,
+        "ndcg": 0.25225959348185084,
+        "recall": 0.20308721848545097,
+        "plain_recall": 0.19854467145484359,
+        "gained": 0,
+        "displaced": 0,
+        "slots": 0,
+        "changed": 0
+      },
+      "ordinary_locked": {
+        "harmonic": 0.2250183720630882,
+        "ndcg": 0.25225959348185084,
+        "recall": 0.20308721848545097,
+        "plain_recall": 0.19854467145484359,
+        "gained": 0,
+        "displaced": 0,
+        "slots": 0,
+        "changed": 0
+      },
+      "ordinary_active": {
+        "harmonic": 0.22343962361302125,
+        "ndcg": 0.2501686853290175,
+        "recall": 0.20187089814274675,
+        "plain_recall": 0.19726910439466946,
+        "gained": 1253,
+        "displaced": 1590,
+        "slots": 16256,
+        "changed": 4273
+      },
+      "decorrelated_locked": {
+        "harmonic": 0.2250183720630882,
+        "ndcg": 0.25225959348185084,
+        "recall": 0.20308721848545097,
+        "plain_recall": 0.19854467145484359,
+        "gained": 0,
+        "displaced": 0,
+        "slots": 0,
+        "changed": 0
+      },
+      "decorrelated_active": {
+        "harmonic": 0.2234285206026531,
+        "ndcg": 0.25021458421914144,
+        "recall": 0.20182290121741664,
+        "plain_recall": 0.1972216049235078,
+        "gained": 1249,
+        "displaced": 1598,
+        "slots": 16283,
+        "changed": 4265
+      },
+      "ordinary_matched": {
+        "harmonic": 0.2250183720630882,
+        "ndcg": 0.25225959348185084,
+        "recall": 0.20308721848545097,
+        "plain_recall": 0.19854467145484359,
+        "gained": 0,
+        "displaced": 0,
+        "slots": 0,
+        "changed": 0
+      }
+    },
+    "candidates": {
+      "native": {
+        "recall120": 0.26146923759655877,
+        "correct": 52114,
+        "correct_outside_native": 0,
+        "correct_outside_r16": 6127
+      },
+      "ordinary": {
+        "recall120": 0.24934807745570384,
+        "correct": 49670,
+        "correct_outside_native": 3201,
+        "correct_outside_r16": 6495
+      },
+      "decorrelated": {
+        "recall120": 0.24927278492697935,
+        "correct": 49686,
+        "correct_outside_native": 3198,
+        "correct_outside_r16": 6487
+      },
+      "ordinary_solo": {
+        "recall120": 4.019163370952702e-06,
+        "correct": 1,
+        "correct_outside_native": 0,
+        "correct_outside_r16": 0
+      },
+      "decorrelated_solo": {
+        "recall120": 4.019163370952702e-06,
+        "correct": 1,
+        "correct_outside_native": 0,
+        "correct_outside_r16": 0
+      }
+    }
+  }
+}

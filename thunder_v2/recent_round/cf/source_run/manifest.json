@@ -1,0 +1,74 @@
+{
+  "source": "Frozen two-seed and single-seed donor pools plus trigger-credit and uniform routing",
+  "router_sha256": "1127d0e62fb59ece2b8da6f379ff3ca92fd58cbb42dc31c848d13e10d02342be",
+  "keys": "rows contains original holdout index; each source row contains ranked integer song IDs with -1 padding",
+  "code_sha256": {
+    "outside.cpp": "833c757acdc4754932603384a3ba65de621df6878fc143ab2ec8a15b58a0c720",
+    "triplets.cpp": "07113446638f2baf3eababc26e4b1d718be0a16b3b9226ac81300864d0d5e78d",
+    "trigger.py": "02e19b01db693fc3e2e889e62ad0d558e10b7d102039821280331e771c92503a",
+    "trigger_neighbors.cpp": "8dde76806c420176dcd8a2d91b8a143eb50e0733cae65b83cc0624b320cc9b47",
+    "expand.py": "6d0f91f727ed6aff4d87c85bcaf06eb5603ac38cb96b548bc4849af58ee3eb14"
+  },
+  "panels": {
+    "fit": {
+      "rows": 5000,
+      "proposals": {
+        "pair": 226162,
+        "marginal": 226433,
+        "learned": 116270,
+        "uniform": 116270
+      },
+      "sha256": "81bdb6454a0538e5081ae88da1e4809a0eac5eb239ce67f072f849806c677972"
+    },
+    "select": {
+      "rows": 1500,
+      "proposals": {
+        "pair": 68270,
+        "marginal": 68109,
+        "learned": 34773,
+        "uniform": 34773
+      },
+      "sha256": "1d8ac9113348241c68dd700be090b0edade046767e0cc7ac333fd2f5ae690c72"
+    },
+    "confirmation": {
+      "rows": 1500,
+      "proposals": {
+        "pair": 69199,
+        "marginal": 69296,
+        "learned": 35443,
+        "uniform": 35443
+      },
+      "sha256": "5127db985c3be227453a506df5f6f64ce098b6268085ba76e2c7139f616a254a"
+    },
+    "fixed": {
+      "rows": 10000,
+      "proposals": {
+        "pair": 455549,
+        "marginal": 456518,
+        "learned": 233547,
+        "uniform": 233547
+      },
+      "sha256": "394254c89f42ef264decf3283e7d6b01e797b4074b11b959bc857e47cea0ab16"
+    },
+    "reserve": {
+      "rows": 5000,
+      "proposals": {
+        "pair": 224713,
+        "marginal": 224866,
+        "learned": 114985,
+        "uniform": 114985
+      },
+      "sha256": "aed37a54f498d21bd897dbbab1c135ec1996e8f9bce73d0462ef99c961206fdb"
+    },
+    "replication": {
+      "rows": 4000,
+      "proposals": {
+        "pair": 182280,
+        "marginal": 182738,
+        "learned": 93153,
+        "uniform": 93153
+      },
+      "sha256": "5412cf6327c2172512c879f781dfa904825e9b69701e8d635d8f375a9e4c409b"
+    }
+  }
+}

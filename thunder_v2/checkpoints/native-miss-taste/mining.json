@@ -1,0 +1,21 @@
+{
+  "donors": 8192,
+  "views": 2,
+  "depth": 500,
+  "size": 8249131,
+  "masks": [
+    {
+      "view": 0,
+      "positive": 90442,
+      "native_misses": 35408,
+      "with_hits_and_misses": 6301
+    },
+    {
+      "view": 1,
+      "positive": 90324,
+      "native_misses": 35318,
+      "with_hits_and_misses": 6308
+    }
+  ],
+  "sha256": "e59facfcc532a9cc5ffc8d5b6bb1f4d0b2c008ed258d1a73b1ab25983bca7ea5"
+}

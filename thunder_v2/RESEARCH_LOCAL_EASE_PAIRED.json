@@ -1,0 +1,44 @@
+{
+  "playlists": 10000,
+  "stratified_resamples": 2000,
+  "scores": {
+    "parent": 0.2276297393899391,
+    "global_ease_36_0.06": 0.22761944444039067,
+    "local_ease_36_0.12": 0.22761681211340018,
+    "global_ease_36_0.12": 0.2276253087759215
+  },
+  "comparisons": {
+    "global_ease_36_0.06 vs parent": {
+      "delta": -1.0294949548433907e-05,
+      "interval_95": [
+        -6.003677711422864e-05,
+        3.92779094114267e-05
+      ],
+      "changed_track_set": 211
+    },
+    "local_ease_36_0.12 vs parent": {
+      "delta": -1.2927276538926558e-05,
+      "interval_95": [
+        -4.838942368109583e-05,
+        2.294857078339037e-05
+      ],
+      "changed_track_set": 148
+    },
+    "global_ease_36_0.12 vs parent": {
+      "delta": -4.430614017614243e-06,
+      "interval_95": [
+        -5.949543247997513e-05,
+        5.3972720221039096e-05
+      ],
+      "changed_track_set": 423
+    },
+    "local_ease_36_0.12 vs global_ease_36_0.12": {
+      "delta": -8.496662521312315e-06,
+      "interval_95": [
+        -5.982458839466284e-05,
+        4.18482559876712e-05
+      ],
+      "changed_track_set": 362
+    }
+  }
+}

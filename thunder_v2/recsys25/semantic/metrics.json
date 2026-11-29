@@ -1,0 +1,395 @@
+{
+  "chosen": 0.025,
+  "selection": {
+    "parent": {
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "plain_recall": 0.19754923913377603,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    },
+    "locked": {
+      "harmonic": 0.22231108665305094,
+      "ndcg": 0.25081252042890584,
+      "recall": 0.19962627403092428,
+      "plain_recall": 0.19760970002713277,
+      "gained": 88,
+      "displaced": 76,
+      "slots": 954,
+      "changed": 731
+    },
+    "random_matched": {
+      "harmonic": 0.22227392901238444,
+      "ndcg": 0.2509135129712751,
+      "recall": 0.1995024665541706,
+      "plain_recall": 0.1974763054296316,
+      "gained": 73,
+      "displaced": 66,
+      "slots": 767,
+      "changed": 642
+    },
+    "semantic_025": {
+      "harmonic": 0.22231108665305094,
+      "ndcg": 0.25081252042890584,
+      "recall": 0.19962627403092428,
+      "plain_recall": 0.19760970002713277,
+      "gained": 88,
+      "displaced": 76,
+      "slots": 954,
+      "changed": 731
+    },
+    "random_025": {
+      "harmonic": 0.22227392901238444,
+      "ndcg": 0.2509135129712751,
+      "recall": 0.1995024665541706,
+      "plain_recall": 0.1974763054296316,
+      "gained": 73,
+      "displaced": 66,
+      "slots": 767,
+      "changed": 642
+    },
+    "scorer_on_r16_head": {
+      "metadata": {
+        "harmonic": 0.15930951136412652,
+        "ndcg": 0.1712377050468526,
+        "recall": 0.14893490167841608,
+        "plain_recall": 0.14695620245054172,
+        "gained": 2422,
+        "displaced": 5386,
+        "slots": 35367,
+        "changed": 1359
+      },
+      "shuffled": {
+        "harmonic": 0.15529983700018654,
+        "ndcg": 0.16433593759566673,
+        "recall": 0.14720565431515525,
+        "plain_recall": 0.14552456804564057,
+        "gained": 2470,
+        "displaced": 5495,
+        "slots": 36021,
+        "changed": 1359
+      },
+      "semantic": {
+        "harmonic": 0.15377921308733283,
+        "ndcg": 0.16460974779605178,
+        "recall": 0.1442858910233048,
+        "plain_recall": 0.14278693428003333,
+        "gained": 2532,
+        "displaced": 5505,
+        "slots": 35815,
+        "changed": 1359
+      }
+    },
+    "cold": {
+      "metadata": {
+        "zero_fit_track_hits": 2217,
+        "zero_fit_hidden_count": 25470
+      },
+      "shuffled": {
+        "zero_fit_track_hits": 2169,
+        "zero_fit_hidden_count": 25470
+      },
+      "semantic": {
+        "zero_fit_track_hits": 2058,
+        "zero_fit_hidden_count": 25470
+      }
+    }
+  },
+  "confirmation": {
+    "parent": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "plain_recall": 0.2050257719734011,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    },
+    "locked": {
+      "harmonic": 0.2325552378356597,
+      "ndcg": 0.261212251391815,
+      "recall": 0.20956439537981114,
+      "plain_recall": 0.20516901251303205,
+      "gained": 94,
+      "displaced": 90,
+      "slots": 958,
+      "changed": 755
+    },
+    "random_matched": {
+      "harmonic": 0.23239505227063648,
+      "ndcg": 0.26093977746865044,
+      "recall": 0.20947965319629663,
+      "plain_recall": 0.20509086736924506,
+      "gained": 65,
+      "displaced": 70,
+      "slots": 726,
+      "changed": 625
+    },
+    "semantic_025": {
+      "harmonic": 0.2325552378356597,
+      "ndcg": 0.261212251391815,
+      "recall": 0.20956439537981114,
+      "plain_recall": 0.20516901251303205,
+      "gained": 94,
+      "displaced": 90,
+      "slots": 958,
+      "changed": 755
+    },
+    "random_025": {
+      "harmonic": 0.23239505227063648,
+      "ndcg": 0.26093977746865044,
+      "recall": 0.20947965319629663,
+      "plain_recall": 0.20509086736924506,
+      "gained": 65,
+      "displaced": 70,
+      "slots": 726,
+      "changed": 625
+    },
+    "scorer_on_r16_head": {
+      "metadata": {
+        "harmonic": 0.1620665605164378,
+        "ndcg": 0.17704497510768388,
+        "recall": 0.14942487067543198,
+        "plain_recall": 0.14674466598554536,
+        "gained": 2537,
+        "displaced": 5805,
+        "slots": 35390,
+        "changed": 1355
+      },
+      "shuffled": {
+        "harmonic": 0.1587590182428972,
+        "ndcg": 0.17208922203057891,
+        "recall": 0.14734548885151413,
+        "plain_recall": 0.14466176598020597,
+        "gained": 2625,
+        "displaced": 5904,
+        "slots": 36065,
+        "changed": 1357
+      },
+      "semantic": {
+        "harmonic": 0.1585140479732569,
+        "ndcg": 0.17033725772116307,
+        "recall": 0.14822562006561715,
+        "plain_recall": 0.14603352215046425,
+        "gained": 2602,
+        "displaced": 5883,
+        "slots": 35697,
+        "changed": 1357
+      }
+    },
+    "cold": {
+      "metadata": {
+        "zero_fit_track_hits": 2293,
+        "zero_fit_hidden_count": 24499
+      },
+      "shuffled": {
+        "zero_fit_track_hits": 2265,
+        "zero_fit_hidden_count": 24499
+      },
+      "semantic": {
+        "zero_fit_track_hits": 2165,
+        "zero_fit_hidden_count": 24499
+      }
+    }
+  },
+  "fixed": {
+    "parent": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "plain_recall": 0.20302197557829413,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    },
+    "locked": {
+      "harmonic": 0.22772240752796358,
+      "ndcg": 0.2552592535368577,
+      "recall": 0.20554827967066738,
+      "plain_recall": 0.20288811966823816,
+      "gained": 508,
+      "displaced": 549,
+      "slots": 5988,
+      "changed": 4834
+    },
+    "random_matched": {
+      "harmonic": 0.22772416223951814,
+      "ndcg": 0.25523863156183774,
+      "recall": 0.20556451321605015,
+      "plain_recall": 0.20291716533006157,
+      "gained": 381,
+      "displaced": 412,
+      "slots": 4566,
+      "changed": 3909
+    },
+    "semantic_025": {
+      "harmonic": 0.22772240752796358,
+      "ndcg": 0.2552592535368577,
+      "recall": 0.20554827967066738,
+      "plain_recall": 0.20288811966823816,
+      "gained": 508,
+      "displaced": 549,
+      "slots": 5988,
+      "changed": 4834
+    },
+    "random_025": {
+      "harmonic": 0.22772416223951814,
+      "ndcg": 0.25523863156183774,
+      "recall": 0.20556451321605015,
+      "plain_recall": 0.20291716533006157,
+      "gained": 381,
+      "displaced": 412,
+      "slots": 4566,
+      "changed": 3909
+    },
+    "scorer_on_r16_head": {
+      "metadata": {
+        "harmonic": 0.16055972072467897,
+        "ndcg": 0.1738892271563959,
+        "recall": 0.14912826945344693,
+        "plain_recall": 0.1472830231447877,
+        "gained": 16847,
+        "displaced": 36347,
+        "slots": 232997,
+        "changed": 8947
+      },
+      "shuffled": {
+        "harmonic": 0.15618037034765572,
+        "ndcg": 0.16712482973865653,
+        "recall": 0.14658124334885708,
+        "plain_recall": 0.14498603910747493,
+        "gained": 17386,
+        "displaced": 37437,
+        "slots": 237746,
+        "changed": 8950
+      },
+      "semantic": {
+        "harmonic": 0.15601402268882875,
+        "ndcg": 0.16754568532105146,
+        "recall": 0.1459675199004753,
+        "plain_recall": 0.1441683431073696,
+        "gained": 17110,
+        "displaced": 37121,
+        "slots": 235711,
+        "changed": 8950
+      }
+    },
+    "cold": {
+      "metadata": {
+        "zero_fit_track_hits": 14520,
+        "zero_fit_hidden_count": 162781
+      },
+      "shuffled": {
+        "zero_fit_track_hits": 14249,
+        "zero_fit_hidden_count": 162781
+      },
+      "semantic": {
+        "zero_fit_track_hits": 13853,
+        "zero_fit_hidden_count": 162781
+      }
+    }
+  },
+  "reserve": {
+    "parent": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "plain_recall": 0.19854467145484359,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    },
+    "locked": {
+      "harmonic": 0.22530174940719302,
+      "ndcg": 0.2525616140939623,
+      "recall": 0.20335312977551304,
+      "plain_recall": 0.19877943412318733,
+      "gained": 271,
+      "displaced": 251,
+      "slots": 2996,
+      "changed": 2415
+    },
+    "random_matched": {
+      "harmonic": 0.22506974334524166,
+      "ndcg": 0.252236977625116,
+      "recall": 0.20318559777319653,
+      "plain_recall": 0.19862162302125003,
+      "gained": 216,
+      "displaced": 197,
+      "slots": 2333,
+      "changed": 1970
+    },
+    "semantic_025": {
+      "harmonic": 0.22530174940719302,
+      "ndcg": 0.2525616140939623,
+      "recall": 0.20335312977551304,
+      "plain_recall": 0.19877943412318733,
+      "gained": 271,
+      "displaced": 251,
+      "slots": 2996,
+      "changed": 2415
+    },
+    "random_025": {
+      "harmonic": 0.22506974334524166,
+      "ndcg": 0.252236977625116,
+      "recall": 0.20318559777319653,
+      "plain_recall": 0.19862162302125003,
+      "gained": 216,
+      "displaced": 197,
+      "slots": 2333,
+      "changed": 1970
+    },
+    "scorer_on_r16_head": {
+      "metadata": {
+        "harmonic": 0.1627685813505066,
+        "ndcg": 0.17636303167220968,
+        "recall": 0.15111992518873213,
+        "plain_recall": 0.1483717472936515,
+        "gained": 8665,
+        "displaced": 17932,
+        "slots": 115694,
+        "changed": 4440
+      },
+      "shuffled": {
+        "harmonic": 0.15718157365157523,
+        "ndcg": 0.1689635454729228,
+        "recall": 0.14693562731043947,
+        "plain_recall": 0.14425074552530115,
+        "gained": 8850,
+        "displaced": 18546,
+        "slots": 117557,
+        "changed": 4443
+      },
+      "semantic": {
+        "harmonic": 0.15745250786100534,
+        "ndcg": 0.16976663212563162,
+        "recall": 0.1468039924109608,
+        "plain_recall": 0.14412172299407575,
+        "gained": 8752,
+        "displaced": 18360,
+        "slots": 116822,
+        "changed": 4443
+      }
+    },
+    "cold": {
+      "metadata": {
+        "zero_fit_track_hits": 7317,
+        "zero_fit_hidden_count": 81283
+      },
+      "shuffled": {
+        "zero_fit_track_hits": 7116,
+        "zero_fit_hidden_count": 81283
+      },
+      "semantic": {
+        "zero_fit_track_hits": 6848,
+        "zero_fit_hidden_count": 81283
+      }
+    }
+  }
+}

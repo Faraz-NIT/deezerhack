@@ -1,0 +1,22 @@
+{
+ "first1": {
+  "lam": 0.0,
+  "ease_lambda": 4000.0,
+  "V": 40000
+ },
+ "first5": {
+  "lam": 0.0,
+  "ease_lambda": 4000.0,
+  "V": 40000
+ },
+ "first10": {
+  "lam": 0.0,
+  "ease_lambda": 4000.0,
+  "V": 40000
+ },
+ "rand25": {
+  "lam": 0.0,
+  "ease_lambda": 4000.0,
+  "V": 40000
+ }
+}

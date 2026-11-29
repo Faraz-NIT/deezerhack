@@ -1,0 +1,95 @@
+{
+  "projection_probe": {
+    "fit_tracks": 180000,
+    "probe_tracks": 10000,
+    "mean_cosine": 0.5536956787109375,
+    "mean_only_cosine": 0.2830357551574707
+  },
+  "development": {
+    "truth": [
+      67549,
+      64738,
+      66505,
+      61659,
+      288996,
+      42280
+    ],
+    "eligible": [
+      3024,
+      3142,
+      3049,
+      3320,
+      14622,
+      1766
+    ],
+    "same_artist_hits": [
+      0,
+      18,
+      4,
+      16,
+      130,
+      38
+    ],
+    "novel_out_of_artist_hits": [
+      0,
+      19,
+      20,
+      29,
+      97,
+      7
+    ],
+    "novel_all_hits": [
+      0,
+      24,
+      21,
+      34,
+      162,
+      22
+    ]
+  },
+  "validation": {
+    "truth": [
+      69808,
+      62053,
+      66699,
+      53517,
+      292574,
+      42852
+    ],
+    "eligible": [
+      3715,
+      3286,
+      3672,
+      2842,
+      15125,
+      1960
+    ],
+    "same_artist_hits": [
+      0,
+      11,
+      26,
+      23,
+      82,
+      32
+    ],
+    "novel_out_of_artist_hits": [
+      0,
+      29,
+      41,
+      26,
+      137,
+      9
+    ],
+    "novel_all_hits": [
+      0,
+      33,
+      51,
+      33,
+      171,
+      20
+    ]
+  },
+  "method": "global_out_of_artist",
+  "source_items": 2017180,
+  "elapsed_seconds": 15.987539271998685
+}

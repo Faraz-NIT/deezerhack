@@ -1,0 +1,12 @@
+{
+  "sha256": "55602238284521572084318a345d545b78882a56b571dcb6f1811f9bdf551e36",
+  "source": "Indexed Deezer metadata catalog, test playlist IDs and test seeds on ThunderCompute. Compared every CSV row to the model output. Metadata prefix is independently sized from track_text.parquet and constructed by dz/code/prep.py.",
+  "playlists": 7000,
+  "predictions": 350000,
+  "unique_tracks": 134493,
+  "metadata_rows": 8249131,
+  "index_rows": 8315750,
+  "out_of_metadata_tracks": 0,
+  "duplicate_tracks_within_playlist": 0,
+  "visible_seed_predictions": 0
+}

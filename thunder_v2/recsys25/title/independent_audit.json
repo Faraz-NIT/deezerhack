@@ -1,0 +1,137 @@
+{
+  "confirmation": {
+    "parent": {
+      "harmonic": 0.2325191319606176,
+      "title_ndcg": 0.1394353314032876,
+      "title_recall": 0.0998499817318825,
+      "gained": 0,
+      "displaced": 0
+    },
+    "locked": {
+      "harmonic": 0.2325191319606176,
+      "title_ndcg": 0.1394353314032876,
+      "title_recall": 0.0998499817318825,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ]
+    },
+    "delta_075": {
+      "harmonic": 0.23252000988435154,
+      "title_ndcg": 0.13960365590111642,
+      "title_recall": 0.09975604232038737,
+      "gained": 16,
+      "displaced": 15,
+      "paired_95_harmonic_delta": [
+        -0.000147922078665038,
+        0.0001360076932236477
+      ]
+    },
+    "frozen_075": {
+      "harmonic": 0.23231556843187431,
+      "title_ndcg": 0.13757843941746697,
+      "title_recall": 0.097749052223948,
+      "gained": 38,
+      "displaced": 50
+    },
+    "adapted_075": {
+      "harmonic": 0.23234486179400346,
+      "title_ndcg": 0.13756769913161793,
+      "title_recall": 0.09822991590570916,
+      "gained": 38,
+      "displaced": 44
+    }
+  },
+  "fixed": {
+    "parent": {
+      "harmonic": 0.227868153103115,
+      "title_ndcg": 0.12985640113397384,
+      "title_recall": 0.0926816651592761,
+      "gained": 0,
+      "displaced": 0
+    },
+    "locked": {
+      "harmonic": 0.227868153103115,
+      "title_ndcg": 0.12985640113397384,
+      "title_recall": 0.0926816651592761,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ]
+    },
+    "delta_075": {
+      "harmonic": 0.2278428048530801,
+      "title_ndcg": 0.12971630591344113,
+      "title_recall": 0.09236060813332277,
+      "gained": 113,
+      "displaced": 127,
+      "paired_95_harmonic_delta": [
+        -9.64277155348539e-05,
+        4.3978839780246066e-05
+      ]
+    },
+    "frozen_075": {
+      "harmonic": 0.2278153840652901,
+      "title_ndcg": 0.12934204694206944,
+      "title_recall": 0.09215776326180317,
+      "gained": 249,
+      "displaced": 258
+    },
+    "adapted_075": {
+      "harmonic": 0.22785238328496446,
+      "title_ndcg": 0.12975773228193996,
+      "title_recall": 0.09248939216764782,
+      "gained": 255,
+      "displaced": 252
+    }
+  },
+  "reserve": {
+    "parent": {
+      "harmonic": 0.2250183720630882,
+      "title_ndcg": 0.13506569350103476,
+      "title_recall": 0.09364125156824374,
+      "gained": 0,
+      "displaced": 0
+    },
+    "locked": {
+      "harmonic": 0.2250183720630882,
+      "title_ndcg": 0.13506569350103476,
+      "title_recall": 0.09364125156824374,
+      "gained": 0,
+      "displaced": 0,
+      "paired_95_harmonic_delta": [
+        0.0,
+        0.0
+      ]
+    },
+    "delta_075": {
+      "harmonic": 0.22500896856543762,
+      "title_ndcg": 0.13514521085980827,
+      "title_recall": 0.09343696895399359,
+      "gained": 84,
+      "displaced": 84,
+      "paired_95_harmonic_delta": [
+        -9.036660952373293e-05,
+        7.752182680194342e-05
+      ]
+    },
+    "frozen_075": {
+      "harmonic": 0.22490724323284375,
+      "title_ndcg": 0.13466274519581128,
+      "title_recall": 0.09209745703703552,
+      "gained": 156,
+      "displaced": 153
+    },
+    "adapted_075": {
+      "harmonic": 0.2250600647081054,
+      "title_ndcg": 0.135973960128956,
+      "title_recall": 0.09372995491092787,
+      "gained": 164,
+      "displaced": 137
+    }
+  }
+}

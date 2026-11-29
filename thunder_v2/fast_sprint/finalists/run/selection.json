@@ -1,0 +1,160 @@
+{
+  "model_order": [
+    "R16",
+    "joint",
+    "native",
+    "equal",
+    "support"
+  ],
+  "weights": {
+    "support": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "anchor": [
+      2,
+      1,
+      1,
+      1,
+      3
+    ],
+    "family": [
+      1,
+      3,
+      1,
+      3,
+      1
+    ],
+    "joint_heavy": [
+      1,
+      4,
+      1,
+      1,
+      1
+    ]
+  },
+  "recipes": [
+    [
+      "support",
+      "support"
+    ],
+    [
+      "support",
+      "anchor"
+    ],
+    [
+      "support",
+      "family"
+    ],
+    [
+      "support",
+      "joint_heavy"
+    ],
+    [
+      "anchor",
+      "support"
+    ],
+    [
+      "anchor",
+      "anchor"
+    ],
+    [
+      "anchor",
+      "family"
+    ],
+    [
+      "anchor",
+      "joint_heavy"
+    ],
+    [
+      "family",
+      "support"
+    ],
+    [
+      "family",
+      "anchor"
+    ],
+    [
+      "family",
+      "family"
+    ],
+    [
+      "family",
+      "joint_heavy"
+    ],
+    [
+      "joint_heavy",
+      "support"
+    ],
+    [
+      "joint_heavy",
+      "anchor"
+    ],
+    [
+      "joint_heavy",
+      "family"
+    ],
+    [
+      "joint_heavy",
+      "joint_heavy"
+    ]
+  ],
+  "reference": 0,
+  "family_balanced": 10,
+  "global_choice": 7,
+  "scenario_choice": [
+    7,
+    7,
+    7,
+    7,
+    6,
+    7
+  ],
+  "development_rows": [
+    62000,
+    63500
+  ],
+  "fold_gains_vs_crossfit_support": [
+    [
+      0.0,
+      -5.750083184874466e-07,
+      2.8254802593441486e-05,
+      3.2471426340163756e-05,
+      3.794755093489144e-08,
+      -6.129561267720351e-07,
+      2.81686972867512e-05,
+      3.238532505150937e-05,
+      -1.8920622453677538e-05,
+      -1.945226240337994e-05,
+      9.287199170093796e-06,
+      1.3470854467317883e-05,
+      0.00010030964311089074,
+      9.974295691309032e-05,
+      0.0001285264118045526,
+      0.00013268590992424056
+    ],
+    [
+      0.0,
+      1.1051457420030442e-06,
+      -1.8920168642660995e-05,
+      -1.9782060931061718e-05,
+      5.535857604954675e-05,
+      5.598338920215218e-05,
+      3.581105526376249e-05,
+      3.491856738091492e-05,
+      -2.4873002161529545e-05,
+      -2.415468276914523e-05,
+      -4.440061617885793e-05,
+      -4.525813425329539e-05,
+      -0.00018424753581325337,
+      -0.0001836053796645809,
+      -0.00020375666860378283,
+      -0.000204623841807694
+    ]
+  ],
+  "membership_score": "reciprocal ranks, constant 30, missing rank 55",
+  "selection": "Maximize smaller of even and odd playlist gains. Scenario choice shrinks each estimated gain 75% to pooled gain. Support predictions use opposite-fold fitting."
+}

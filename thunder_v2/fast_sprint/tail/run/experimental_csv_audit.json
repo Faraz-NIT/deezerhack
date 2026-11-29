@@ -1,0 +1,11 @@
+{
+  "predictions": 350000,
+  "playlists": 7000,
+  "unique_tracks": 133846,
+  "catalog_metadata_rows": 8249131,
+  "duplicate_tracks": 0,
+  "visible_seed_tracks": 0,
+  "sha256": "f44e4c5ef8ad00e32ce948fa4009357ebc1c955b5763bdc1bcf611e2cf41b610",
+  "rank_sha256": "74b7cd93b1acfe60f3b025750f753deb956c28a17a3e2404f88f03e84e5bef24",
+  "track_column_sha256": "bc188f591657fa517d50c0223892423402b77ed83a76287a13395990b12b782c"
+}

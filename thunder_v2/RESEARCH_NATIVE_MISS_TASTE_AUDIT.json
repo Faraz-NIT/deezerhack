@@ -1,0 +1,98 @@
+{
+  "source": "Raw new-mask targets, visible tracks and 500 integer candidate IDs per model per donor. Fixed and reserve independently recomputed from dz/proc/holdout.npz.",
+  "fresh_25_slot": {
+    "native": {
+      "recall500": 0.4430188877692463,
+      "new_hits": 0,
+      "displaced_hits": 0,
+      "focused_minus_arm_95": [
+        -0.002955040291864062,
+        0.0010219205973170267
+      ]
+    },
+    "focused": {
+      "recall500": 0.44180167038467777,
+      "new_hits": 342,
+      "displaced_hits": 537
+    },
+    "ordinary": {
+      "recall500": 0.44246363331021676,
+      "new_hits": 460,
+      "displaced_hits": 537,
+      "focused_minus_arm_95": [
+        -0.0014161394227511623,
+        0.00014730715134958055
+      ]
+    },
+    "shuffled_misses": {
+      "recall500": 0.44251281350400673,
+      "new_hits": 460,
+      "displaced_hits": 537,
+      "focused_minus_arm_95": [
+        -0.0014546140083578731,
+        0.00013116796255120157
+      ]
+    },
+    "warm": {
+      "recall500": 0.4420080823603187,
+      "new_hits": 421,
+      "displaced_hits": 537,
+      "focused_minus_arm_95": [
+        -0.0009017290991729251,
+        0.0005706878332112471
+      ]
+    }
+  },
+  "forced_top50": {
+    "fixed": {
+      "focused": {
+        "score": 0.22638042843926215,
+        "gains": 170,
+        "displaced": 939
+      },
+      "ordinary": {
+        "score": 0.22638736146888044,
+        "gains": 182,
+        "displaced": 939
+      },
+      "shuffled_misses": {
+        "score": 0.22639000361065073,
+        "gains": 185,
+        "displaced": 939
+      },
+      "warm": {
+        "score": 0.2264361995574069,
+        "gains": 193,
+        "displaced": 939
+      }
+    },
+    "reserve": {
+      "focused": {
+        "score": 0.2236253435658418,
+        "gains": 73,
+        "displaced": 435
+      },
+      "ordinary": {
+        "score": 0.22369258259206543,
+        "gains": 81,
+        "displaced": 435
+      },
+      "shuffled_misses": {
+        "score": 0.22370520226356358,
+        "gains": 77,
+        "displaced": 435
+      },
+      "warm": {
+        "score": 0.22370566239248763,
+        "gains": 80,
+        "displaced": 435
+      }
+    }
+  },
+  "hashes": {
+    "fresh.npz": "23067e5259c6368c36d241f6ff6fc4d7bb2cda8a7664b79d610c61b8e6b7061f",
+    "fresh_candidates.npz": "edd36f32f5476d758d8399e4a7cc55d8205b1c24de9b543ec9141d73e1bbd9be",
+    "fixed_forced_ranks.npz": "671104b14e6b182951e650e4979ad7ebd98aa95cc81cb3d8cb969e54fcf47682",
+    "reserve_forced_ranks.npz": "7412987faef5192aa2e0a437255b7346923874f4d00ec7bc9e6e73cca736926b"
+  }
+}

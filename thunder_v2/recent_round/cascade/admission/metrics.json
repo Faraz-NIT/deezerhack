@@ -1,0 +1,212 @@
+{
+  "select": {
+    "parent": {
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "locked": {
+      "harmonic": 0.22230424395734028,
+      "ndcg": 0.2506851287218045,
+      "recall": 0.199696004954725,
+      "gained": 19,
+      "displaced": 29,
+      "slots": 392
+    },
+    "control": {
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "matched": {
+      "harmonic": 0.221121466847113,
+      "ndcg": 0.24999585858544415,
+      "recall": 0.19822641852953485,
+      "gained": 21,
+      "displaced": 75,
+      "slots": 1574
+    },
+    "active": {
+      "harmonic": 0.22230424395734028,
+      "ndcg": 0.2506851287218045,
+      "recall": 0.199696004954725,
+      "gained": 19,
+      "displaced": 29,
+      "slots": 392
+    }
+  },
+  "confirmation": {
+    "parent": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "locked": {
+      "harmonic": 0.23249679497839992,
+      "ndcg": 0.26129821692635413,
+      "recall": 0.20941424885837123,
+      "gained": 29,
+      "displaced": 29,
+      "slots": 384
+    },
+    "control": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "matched": {
+      "harmonic": 0.23169760997093367,
+      "ndcg": 0.26082923175586215,
+      "recall": 0.20841954653677572,
+      "gained": 26,
+      "displaced": 54,
+      "slots": 1409
+    },
+    "active": {
+      "harmonic": 0.23249679497839992,
+      "ndcg": 0.26129821692635413,
+      "recall": 0.20941424885837123,
+      "gained": 29,
+      "displaced": 29,
+      "slots": 384
+    }
+  },
+  "fixed": {
+    "parent": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "locked": {
+      "harmonic": 0.22767450221673644,
+      "ndcg": 0.25522795492645495,
+      "recall": 0.20549051677555544,
+      "gained": 132,
+      "displaced": 223,
+      "slots": 2526
+    },
+    "control": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "matched": {
+      "harmonic": 0.22724725844339563,
+      "ndcg": 0.2549230393561396,
+      "recall": 0.204992228037688,
+      "gained": 178,
+      "displaced": 445,
+      "slots": 9604
+    },
+    "active": {
+      "harmonic": 0.22767450221673644,
+      "ndcg": 0.25522795492645495,
+      "recall": 0.20549051677555544,
+      "gained": 132,
+      "displaced": 223,
+      "slots": 2526
+    }
+  },
+  "reserve": {
+    "parent": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "locked": {
+      "harmonic": 0.22469297366433522,
+      "ndcg": 0.2520201761457584,
+      "recall": 0.2027123471853835,
+      "gained": 51,
+      "displaced": 113,
+      "slots": 1279
+    },
+    "control": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "matched": {
+      "harmonic": 0.224472073575191,
+      "ndcg": 0.251819903658406,
+      "recall": 0.20248233986104,
+      "gained": 86,
+      "displaced": 212,
+      "slots": 4833
+    },
+    "active": {
+      "harmonic": 0.22469297366433522,
+      "ndcg": 0.2520201761457584,
+      "recall": 0.2027123471853835,
+      "gained": 51,
+      "displaced": 113,
+      "slots": 1279
+    }
+  },
+  "replication": {
+    "parent": {
+      "harmonic": 0.22703764706803775,
+      "ndcg": 0.25606773646018394,
+      "recall": 0.20391953604750152,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "locked": {
+      "harmonic": 0.22681031411911567,
+      "ndcg": 0.25590607263737414,
+      "recall": 0.20365531156246033,
+      "gained": 58,
+      "displaced": 88,
+      "slots": 1035
+    },
+    "control": {
+      "harmonic": 0.22703764706803775,
+      "ndcg": 0.25606773646018394,
+      "recall": 0.20391953604750152,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "matched": {
+      "harmonic": 0.2265357261356057,
+      "ndcg": 0.2556467609988878,
+      "recall": 0.20337678363380127,
+      "gained": 87,
+      "displaced": 193,
+      "slots": 3872
+    },
+    "active": {
+      "harmonic": 0.22681031411911567,
+      "ndcg": 0.25590607263737414,
+      "recall": 0.20365531156246033,
+      "gained": 58,
+      "displaced": 88,
+      "slots": 1035
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "fresh_native": {
+    "parent": {
+      "score": 0.18322398841868753,
+      "swaps": 0,
+      "correct_added": 0,
+      "correct_displaced": 0
+    },
+    "artist": {
+      "score": 0.18321969717146838,
+      "swaps": 12,
+      "correct_added": 0,
+      "correct_displaced": 1
+    },
+    "popularity": {
+      "score": 0.18322975176737655,
+      "swaps": 26,
+      "correct_added": 6,
+      "correct_displaced": 3
+    },
+    "native": {
+      "score": 0.18324450236454815,
+      "swaps": 60,
+      "correct_added": 12,
+      "correct_displaced": 8
+    }
+  },
+  "separate": {
+    "parent": {
+      "score": 0.2266376053784877,
+      "swaps": 0,
+      "correct_added": 0,
+      "correct_displaced": 0
+    },
+    "artist": {
+      "score": 0.2266327502972976,
+      "swaps": 20,
+      "correct_added": 1,
+      "correct_displaced": 3
+    },
+    "popularity": {
+      "score": 0.22660987717613612,
+      "swaps": 22,
+      "correct_added": 3,
+      "correct_displaced": 8
+    },
+    "native": {
+      "score": 0.2266190366800469,
+      "swaps": 36,
+      "correct_added": 9,
+      "correct_displaced": 12
+    }
+  },
+  "development_a": {
+    "parent": {
+      "score": 0.22227250472498797,
+      "swaps": 0,
+      "correct_added": 0,
+      "correct_displaced": 0
+    },
+    "artist": {
+      "score": 0.22230358957886037,
+      "swaps": 7,
+      "correct_added": 2,
+      "correct_displaced": 0
+    },
+    "popularity": {
+      "score": 0.22227759669561115,
+      "swaps": 11,
+      "correct_added": 2,
+      "correct_displaced": 1
+    },
+    "native": {
+      "score": 0.2223162545478711,
+      "swaps": 21,
+      "correct_added": 8,
+      "correct_displaced": 9
+    }
+  },
+  "confirmation": {
+    "parent": {
+      "score": 0.2325191319606176,
+      "swaps": 0,
+      "correct_added": 0,
+      "correct_displaced": 0
+    },
+    "artist": {
+      "score": 0.2325191319606176,
+      "swaps": 3,
+      "correct_added": 0,
+      "correct_displaced": 0
+    },
+    "popularity": {
+      "score": 0.23250319627060592,
+      "swaps": 10,
+      "correct_added": 2,
+      "correct_displaced": 4
+    },
+    "native": {
+      "score": 0.23256868091112656,
+      "swaps": 18,
+      "correct_added": 5,
+      "correct_displaced": 1
+    }
+  },
+  "fixed": {
+    "parent": {
+      "score": 0.227868153103115,
+      "swaps": 0,
+      "correct_added": 0,
+      "correct_displaced": 0
+    },
+    "artist": {
+      "score": 0.22787122705012142,
+      "swaps": 53,
+      "correct_added": 9,
+      "correct_displaced": 9
+    },
+    "popularity": {
+      "score": 0.22786786602165277,
+      "swaps": 90,
+      "correct_added": 11,
+      "correct_displaced": 12
+    },
+    "native": {
+      "score": 0.22787844542968855,
+      "swaps": 137,
+      "correct_added": 28,
+      "correct_displaced": 22
+    }
+  },
+  "reserve": {
+    "parent": {
+      "score": 0.2250183720630882,
+      "swaps": 0,
+      "correct_added": 0,
+      "correct_displaced": 0
+    },
+    "artist": {
+      "score": 0.2249888614776887,
+      "swaps": 30,
+      "correct_added": 2,
+      "correct_displaced": 6
+    },
+    "popularity": {
+      "score": 0.22499357544620793,
+      "swaps": 42,
+      "correct_added": 5,
+      "correct_displaced": 11
+    },
+    "native": {
+      "score": 0.22501949008511798,
+      "swaps": 84,
+      "correct_added": 13,
+      "correct_displaced": 16
+    }
+  }
+}

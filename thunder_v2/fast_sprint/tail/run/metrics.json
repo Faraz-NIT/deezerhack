@@ -1,0 +1,189 @@
+{
+  "fit_rows": [
+    62000,
+    63500
+  ],
+  "sources": [
+    "combined forced boundary",
+    "expanded title",
+    "native before paired taste",
+    "joint towers"
+  ],
+  "minimum_probability_delta": 0.025,
+  "fit": {
+    "contested_examples": 9681,
+    "distinct_songs": 7894,
+    "support_cells": 37
+  },
+  "confirmation": {
+    "n": 1500,
+    "pool": {
+      "outsiders": 2487,
+      "queries_with_outsiders": 1500,
+      "hidden_outsiders": 225
+    },
+    "arms": {
+      "typed_residual": {
+        "changes": 206,
+        "correct_gained": 14,
+        "correct_lost": 16,
+        "ndcg": 0.26127234065446675,
+        "recall": 0.2094177059124471,
+        "harmonic": 0.23248868165923905,
+        "delta_95ci": [
+          -0.00021307779337112614,
+          0.00014123174798824978
+        ]
+      },
+      "support_only": {
+        "changes": 26,
+        "correct_gained": 2,
+        "correct_lost": 1,
+        "ndcg": 0.26130225440254545,
+        "recall": 0.20945171943583743,
+        "harmonic": 0.23252148476122472,
+        "delta_95ci": [
+          -4.7205383691985295e-05,
+          3.991665313246989e-05
+        ]
+      },
+      "shuffled": {
+        "changes": 196,
+        "correct_gained": 14,
+        "correct_lost": 17,
+        "ndcg": 0.2612628607125701,
+        "recall": 0.20939066459582303,
+        "harmonic": 0.23246826422033148,
+        "delta_95ci": [
+          -0.000206535093111751,
+          0.00011146469319293985
+        ]
+      }
+    },
+    "r16": {
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "harmonic": 0.2325191319606176
+    }
+  },
+  "fixed": {
+    "n": 10000,
+    "pool": {
+      "outsiders": 16355,
+      "queries_with_outsiders": 10000,
+      "hidden_outsiders": 1405
+    },
+    "arms": {
+      "typed_residual": {
+        "changes": 1440,
+        "correct_gained": 71,
+        "correct_lost": 95,
+        "ndcg": 0.2553650492871332,
+        "recall": 0.2057117910344032,
+        "harmonic": 0.2278648462144028,
+        "delta_95ci": [
+          -5.650988143016816e-05,
+          5.409834473076788e-05
+        ]
+      },
+      "support_only": {
+        "changes": 251,
+        "correct_gained": 11,
+        "correct_lost": 9,
+        "ndcg": 0.25539567656683254,
+        "recall": 0.20571313601889837,
+        "harmonic": 0.22787786361148027,
+        "delta_95ci": [
+          -6.116057975857902e-06,
+          2.820440724791429e-05
+        ]
+      },
+      "shuffled": {
+        "changes": 1363,
+        "correct_gained": 84,
+        "correct_lost": 79,
+        "ndcg": 0.25541005773183045,
+        "recall": 0.2057857361147573,
+        "harmonic": 0.2279281270242498,
+        "delta_95ci": [
+          5.645376862774972e-06,
+          0.0001235725563536176
+        ]
+      }
+    },
+    "r16": {
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "harmonic": 0.227868153103115
+    }
+  },
+  "reserve": {
+    "n": 5000,
+    "pool": {
+      "outsiders": 8179,
+      "queries_with_outsiders": 5000,
+      "hidden_outsiders": 735
+    },
+    "arms": {
+      "typed_residual": {
+        "changes": 712,
+        "correct_gained": 31,
+        "correct_lost": 44,
+        "ndcg": 0.2522103025069176,
+        "recall": 0.20301415259506436,
+        "harmonic": 0.22495391126435024,
+        "delta_95ci": [
+          -0.000172411291602783,
+          3.09663211216511e-05
+        ]
+      },
+      "support_only": {
+        "changes": 131,
+        "correct_gained": 3,
+        "correct_lost": 2,
+        "ndcg": 0.2522648011278536,
+        "recall": 0.20309669499856084,
+        "harmonic": 0.22502626071534607,
+        "delta_95ci": [
+          -1.2475308384456152e-05,
+          3.34554311388624e-05
+        ]
+      },
+      "shuffled": {
+        "changes": 696,
+        "correct_gained": 42,
+        "correct_lost": 47,
+        "ndcg": 0.2522436901282577,
+        "recall": 0.20308515417950865,
+        "harmonic": 0.22501077777484288,
+        "delta_95ci": [
+          -7.474913349846887e-05,
+          5.8118400666123944e-05
+        ]
+      }
+    },
+    "r16": {
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "harmonic": 0.2250183720630882
+    }
+  },
+  "test": {
+    "n": 7000,
+    "pool": {
+      "outsiders": 11320,
+      "queries_with_outsiders": 7000
+    },
+    "arms": {
+      "typed_residual": {
+        "changes": 1025
+      },
+      "support_only": {
+        "changes": 143
+      },
+      "shuffled": {
+        "changes": 916
+      }
+    }
+  }
+}

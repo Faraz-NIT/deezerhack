@@ -1,0 +1,74 @@
+{
+  "local_checkpoint_sha256": {
+    "true_teacher": "5ac6135eb1558bae43315a205fc5c7a6354e9e4b2b424141fe422cd9b60df37c",
+    "shuffled_teacher": "f95feea53182406aa67661cd4aa6a56eb14c126663066ee4995f928c9299eb31",
+    "continued_joint": "97d4959579dc83ac0978e63348fe8a10684a63ac4d041145639ef20355601018"
+  },
+  "panels": {
+    "fixed": {
+      "ranks_sha256": "1a3e7c026bdc2e577151924939fb1150bf3777f69e706acdce8decfec2743d7d",
+      "scores": {
+        "true_teacher": [
+          0.22777318821959971
+        ],
+        "shuffled_teacher": [
+          0.22777386793352944
+        ],
+        "continued_joint": [
+          0.22792254843708662
+        ],
+        "native": [
+          0.2278138917706327
+        ],
+        "original_joint": [
+          0.22792757319351936
+        ]
+      }
+    },
+    "reserve": {
+      "ranks_sha256": "e277dfbbafe0aed835f9ba828a88b9d052e506783ad55a48d816cabf0b7d46b5",
+      "scores": {
+        "true_teacher": [
+          0.22513273615214463
+        ],
+        "shuffled_teacher": [
+          0.22507133496343065
+        ],
+        "continued_joint": [
+          0.2251206306622599
+        ],
+        "native": [
+          0.2250168525767142
+        ],
+        "original_joint": [
+          0.22507745003263813
+        ]
+      }
+    },
+    "development": {
+      "ranks_sha256": "557940dc9e0d4deb72a555aae6bf5a90473bc0879d8a090a41da0edcb88dc0fa",
+      "scores": {
+        "true_teacher": [
+          0.22232522913087335,
+          0.2319828183299388
+        ],
+        "shuffled_teacher": [
+          0.22234557763359294,
+          0.2321486878208604
+        ],
+        "continued_joint": [
+          0.22224543788986764,
+          0.231755746370618
+        ],
+        "native": [
+          0.22225539750567483,
+          0.23246415519470787
+        ],
+        "original_joint": [
+          0.22228866376782924,
+          0.23172673300500168
+        ]
+      }
+    }
+  }
+}

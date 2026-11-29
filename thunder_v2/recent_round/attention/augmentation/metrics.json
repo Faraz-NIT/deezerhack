@@ -1,0 +1,154 @@
+{
+  "grid": [
+    0.0,
+    0.025,
+    0.075,
+    0.15
+  ],
+  "native_max_relative_error": 0.004457519855350256,
+  "treatment": "mask_ensemble",
+  "control": "single_mask",
+  "scope": "5, 10 or 25 visible tracks",
+  "mask_ensemble_selection": {
+    "0.0": 0.22227250472498797,
+    "0.025": 0.22213413221625353,
+    "0.075": 0.22211200751328763,
+    "0.15": 0.22171723461248014
+  },
+  "single_mask_selection": {
+    "0.0": 0.22227250472498797,
+    "0.025": 0.2218659393993427,
+    "0.075": 0.22099624007506327,
+    "0.15": 0.21996844872220261
+  },
+  "weights": {
+    "mask_ensemble": 0.0,
+    "single_mask": 0.0
+  },
+  "confirmation": {
+    "parent": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "gained": 0,
+      "displaced": 0,
+      "replaced": 0
+    },
+    "locked": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "gained": 0,
+      "displaced": 0,
+      "replaced": 0
+    },
+    "control": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "gained": 0,
+      "displaced": 0,
+      "replaced": 0
+    },
+    "matched": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "gained": 0,
+      "displaced": 0,
+      "replaced": 0
+    },
+    "active": {
+      "harmonic": 0.23191438281105314,
+      "ndcg": 0.2607724958525295,
+      "recall": 0.20880697886413524,
+      "gained": 86,
+      "displaced": 87,
+      "replaced": 913
+    }
+  },
+  "fixed": {
+    "parent": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "gained": 0,
+      "displaced": 0,
+      "replaced": 0
+    },
+    "locked": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "gained": 0,
+      "displaced": 0,
+      "replaced": 0
+    },
+    "control": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "gained": 0,
+      "displaced": 0,
+      "replaced": 0
+    },
+    "matched": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "gained": 0,
+      "displaced": 0,
+      "replaced": 0
+    },
+    "active": {
+      "harmonic": 0.2278124752006382,
+      "ndcg": 0.25530817291969216,
+      "recall": 0.20566333367510484,
+      "gained": 544,
+      "displaced": 535,
+      "replaced": 5988
+    }
+  },
+  "reserve": {
+    "parent": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "gained": 0,
+      "displaced": 0,
+      "replaced": 0
+    },
+    "locked": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "gained": 0,
+      "displaced": 0,
+      "replaced": 0
+    },
+    "control": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "gained": 0,
+      "displaced": 0,
+      "replaced": 0
+    },
+    "matched": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "gained": 0,
+      "displaced": 0,
+      "replaced": 0
+    },
+    "active": {
+      "harmonic": 0.2249424700773831,
+      "ndcg": 0.2522713368822543,
+      "recall": 0.20295599538088205,
+      "gained": 288,
+      "displaced": 297,
+      "replaced": 3021
+    }
+  }
+}

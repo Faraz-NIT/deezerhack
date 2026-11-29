@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "parent": {
+      "ndcg": 0.25531247992787603,
+      "recall": 0.20564308351365684,
+      "score": 0.22780176570554184
+    },
+    "raw": {
+      "ndcg": 0.25523587675157466,
+      "recall": 0.2056102545751594,
+      "score": 0.2277511300551561
+    },
+    "engineered": {
+      "ndcg": 0.2552871710709442,
+      "recall": 0.2055912109562964,
+      "score": 0.2277598632907041
+    },
+    "shuffled": {
+      "ndcg": 0.25529841622609023,
+      "recall": 0.20562054354700365,
+      "score": 0.22778233786234547
+    }
+  },
+  "rankings_sha256": "3a74a849364315db5cd442306a7185ef6c07d93cbd64950815a3611b2ef1c14f",
+  "queries": 10000,
+  "verified": "exact metadata index range, seed exclusion, 50 distinct songs, original hidden labels and scenario-weighted score"
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "parent_manifest": "experiment_parallel/research_next/metadata_plain_interest_heads/manifest.json",
+  "parent_manifest_sha256": "473c6135814fdc3ea4bcb9c4de4a1d6ae6e6f9bc2c7dec821ad0f1ae17659c38",
+  "catalog_limit": 8249131,
+  "metadata_count": 8249131,
+  "recipe": "experiment_parallel/research_next/dart_interest/results/metrics.json",
+  "validation_score": 0.2276540709225461,
+  "selected": [
+    "mart",
+    0.05
+  ],
+  "test_sha256": "a3a9a2fd4c98899fbb24a76ae59bc5a66d97bacf3cba71d5bbd6409cc2f74422",
+  "sparse_actions": "exact frozen parent actions",
+  "files": {
+    "development_60000_65000.npz": {
+      "rows": [
+        60000,
+        65000
+      ],
+      "sha256": "23bc19a7aa554a5511cd64b7db8347345e34fe66562fa8bd9b040c6e5f8cabd2",
+      "score": {
+        "ndcg": 0.25427603507000923,
+        "recall": 0.20168027941781225,
+        "score": 0.22494462812639754
+      },
+      "mode": "labelled"
+    },
+    "validation.npz": {
+      "rows": [
+        0,
+        10000
+      ],
+      "sha256": "612bdf177bf16240395984c0b6c633a8c041b3f2e7a6f9ed4d966842fec5a954",
+      "score": {
+        "ndcg": 0.25508473811997256,
+        "recall": 0.20555013273694556,
+        "score": 0.2276540709225461
+      },
+      "mode": "labelled"
+    },
+    "test.npz": {
+      "rows": [
+        0,
+        7000
+      ],
+      "sha256": "9a29b1f6de616589e72f15460d90a6d357d3ec63827f37d2f56e70963bfcf4f1",
+      "score": null,
+      "mode": "test"
+    },
+    "development_70000_80000.npz": {
+      "rows": [
+        70000,
+        80000
+      ],
+      "sha256": "429cac2f06572d6e6f39c48b9c532d7bdf0ee051cf8d7b3ef936fe3c378d6129",
+      "score": {
+        "ndcg": 0.25220136501416734,
+        "recall": 0.20160468922573196,
+        "score": 0.22408241292042347
+      },
+      "mode": "labelled"
+    },
+    "reserve_65000_70000.npz": {
+      "rows": [
+        65000,
+        70000
+      ],
+      "sha256": "b4edf8f7d37cbe73788e0b442d26b9cec2a34556cb4fccb38fc09ffca52f19ce",
+      "score": {
+        "ndcg": 0.25217895938919394,
+        "recall": 0.2031843404108729,
+        "score": 0.22504587239020246
+      },
+      "mode": "labelled",
+      "selection_allowed": false
+    }
+  },
+  "complete": true,
+  "attention_gate_fit_rows": [
+    60000,
+    62000
+  ],
+  "selection_rows": [
+    62000,
+    63500
+  ],
+  "confirmation_rows": [
+    63500,
+    65000
+  ],
+  "models": {
+    "experiment_parallel/research_next/dart_interest/results/mart.ubj": "0dd7ea2f713409bd2e221127f9512c2ea37e014a94e348d115063448382b3b8e"
+  }
+}

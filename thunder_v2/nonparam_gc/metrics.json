@@ -1,0 +1,741 @@
+{
+  "method": "k2, two-hop cooccurrence D^(-1/2), paper max normalization, Eq12, sigmoid of frozen B+C logits, raw-logit matched diagnostic",
+  "eligible_catalog": 8249131,
+  "donors": 890000,
+  "edges": 59443968,
+  "unique_head_items": 522789,
+  "degree_normalization": "row sums of X@X.T and X.T@X (diagonals included)",
+  "self_top1_items": 0.8569652383657651,
+  "supported_item_pairs": 487021,
+  "requested_item_is_either_neighbor": 0.885142954423295,
+  "zero_id_policy": "unsupported item or playlist falls back to its actual vector at weight 1, second weight 0",
+  "slate": 120,
+  "selection_window": [
+    62000,
+    63500
+  ],
+  "grid": [
+    0.0,
+    0.01,
+    0.025,
+    0.05,
+    0.1
+  ],
+  "query_rosters": {
+    "development": {
+      "queries": 3000,
+      "no_seed": 282,
+      "self_strongest": 0.9763333333333334,
+      "actual_query_is_either": 0.9923333333333333
+    },
+    "fixed": {
+      "queries": 10000,
+      "no_seed": 1045,
+      "self_strongest": 0.9717,
+      "actual_query_is_either": 0.992
+    },
+    "reserve": {
+      "queries": 5000,
+      "no_seed": 556,
+      "self_strongest": 0.9708,
+      "actual_query_is_either": 0.99
+    }
+  },
+  "selection": {
+    "0.0": {
+      "playlists": 1500,
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "plain_recall": 0.19754923913377603,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "membership_slots": 0,
+      "changed_playlists": 0
+    },
+    "0.01": {
+      "playlists": 1500,
+      "harmonic": 0.2223121919011137,
+      "ndcg": 0.2506413340885169,
+      "recall": 0.19973663559697324,
+      "plain_recall": 0.19771870790809187,
+      "correct_added": 114,
+      "correct_displaced": 91,
+      "membership_slots": 1360,
+      "changed_playlists": 859
+    },
+    "0.025": {
+      "playlists": 1500,
+      "harmonic": 0.22231444240664155,
+      "ndcg": 0.2504779634410462,
+      "recall": 0.19984414338868245,
+      "plain_recall": 0.19785826101870718,
+      "correct_added": 231,
+      "correct_displaced": 210,
+      "membership_slots": 3062,
+      "changed_playlists": 1201
+    },
+    "0.05": {
+      "playlists": 1500,
+      "harmonic": 0.2212996212834797,
+      "ndcg": 0.24950300018169697,
+      "recall": 0.1988248150159078,
+      "plain_recall": 0.19688760255529086,
+      "correct_added": 421,
+      "correct_displaced": 422,
+      "membership_slots": 5565,
+      "changed_playlists": 1332
+    },
+    "0.1": {
+      "playlists": 1500,
+      "harmonic": 0.21854214495823113,
+      "ndcg": 0.24574257461287857,
+      "recall": 0.1967630916483113,
+      "plain_recall": 0.19492100931446088,
+      "correct_added": 691,
+      "correct_displaced": 832,
+      "membership_slots": 9747,
+      "changed_playlists": 1408
+    }
+  },
+  "chosen_weight": 0.025,
+  "platt": [
+    0.07587932822006911,
+    -4.3076210689788414
+  ],
+  "confirmation": {
+    "parent": {
+      "playlists": 1500,
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "plain_recall": 0.2050257719734011,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "membership_slots": 0,
+      "changed_playlists": 0
+    },
+    "locked": {
+      "playlists": 1500,
+      "harmonic": 0.23111063654005626,
+      "ndcg": 0.2602223368691594,
+      "recall": 0.20785715534243243,
+      "plain_recall": 0.20331771266055942,
+      "correct_added": 215,
+      "correct_displaced": 260,
+      "membership_slots": 2771,
+      "changed_playlists": 1189
+    },
+    "joint_diagnostic": {
+      "playlists": 1500,
+      "harmonic": 0.23111063654005626,
+      "ndcg": 0.2602223368691594,
+      "recall": 0.20785715534243243,
+      "plain_recall": 0.20331771266055942,
+      "correct_added": 215,
+      "correct_displaced": 260,
+      "membership_slots": 2771,
+      "changed_playlists": 1189
+    },
+    "user_diagnostic": {
+      "playlists": 1500,
+      "harmonic": 0.23165889799857536,
+      "ndcg": 0.26079740633274273,
+      "recall": 0.20837721957053235,
+      "plain_recall": 0.20390979181361618,
+      "correct_added": 126,
+      "correct_displaced": 145,
+      "membership_slots": 1686,
+      "changed_playlists": 811
+    },
+    "item_diagnostic": {
+      "playlists": 1500,
+      "harmonic": 0.23082815231897466,
+      "ndcg": 0.26035190180128415,
+      "recall": 0.20731837316935384,
+      "plain_recall": 0.20281337678537034,
+      "correct_added": 182,
+      "correct_displaced": 232,
+      "membership_slots": 2552,
+      "changed_playlists": 1166
+    },
+    "joint_logits_diagnostic": {
+      "playlists": 1500,
+      "harmonic": 0.23221665776371053,
+      "ndcg": 0.2609386369292998,
+      "recall": 0.20919066929447674,
+      "plain_recall": 0.20474040603393534,
+      "correct_added": 71,
+      "correct_displaced": 77,
+      "membership_slots": 914,
+      "changed_playlists": 723
+    },
+    "anchored_025": {
+      "playlists": 1500,
+      "harmonic": 0.23110545370277233,
+      "ndcg": 0.2602366377632329,
+      "recall": 0.20783964803453314,
+      "plain_recall": 0.20329527411782194,
+      "correct_added": 213,
+      "correct_displaced": 259,
+      "membership_slots": 2762,
+      "changed_playlists": 1189
+    },
+    "platt_025": {
+      "playlists": 1500,
+      "harmonic": 0.23232124076484412,
+      "ndcg": 0.26098766453443867,
+      "recall": 0.20932892197025285,
+      "plain_recall": 0.204909139150613,
+      "correct_added": 62,
+      "correct_displaced": 69,
+      "membership_slots": 853,
+      "changed_playlists": 679
+    },
+    "base_native": {
+      "playlists": 1500,
+      "harmonic": 0.19467095345161692,
+      "ndcg": 0.21503725281181965,
+      "recall": 0.17782869734226783,
+      "plain_recall": 0.17479188528558384,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "membership_slots": 0,
+      "changed_playlists": 0
+    },
+    "base_joint": {
+      "playlists": 1500,
+      "harmonic": 0.18880346707985374,
+      "ndcg": 0.2090828628660234,
+      "recall": 0.17211013550380108,
+      "plain_recall": 0.1692250156855169,
+      "correct_added": 1674,
+      "correct_displaced": 1913,
+      "membership_slots": 16787,
+      "changed_playlists": 1500
+    },
+    "base_user": {
+      "playlists": 1500,
+      "harmonic": 0.19353206710064474,
+      "ndcg": 0.21332500578953223,
+      "recall": 0.17710017745342227,
+      "plain_recall": 0.17398390604390004,
+      "correct_added": 997,
+      "correct_displaced": 1065,
+      "membership_slots": 10288,
+      "changed_playlists": 1258
+    },
+    "base_item": {
+      "playlists": 1500,
+      "harmonic": 0.191831827157867,
+      "ndcg": 0.21457807764058512,
+      "recall": 0.17344578630990443,
+      "plain_recall": 0.1706080124534544,
+      "correct_added": 813,
+      "correct_displaced": 888,
+      "membership_slots": 8055,
+      "changed_playlists": 1494
+    },
+    "base_native_prob": {
+      "playlists": 1500,
+      "harmonic": 0.19467095345161692,
+      "ndcg": 0.21503725281181965,
+      "recall": 0.17782869734226783,
+      "plain_recall": 0.17479188528558384,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "membership_slots": 0,
+      "changed_playlists": 0
+    },
+    "base_joint_prob": {
+      "playlists": 1500,
+      "harmonic": 0.17092947360799426,
+      "ndcg": 0.19296977419248157,
+      "recall": 0.15340779709596913,
+      "plain_recall": 0.15089592414434258,
+      "correct_added": 2491,
+      "correct_displaced": 3486,
+      "membership_slots": 27743,
+      "changed_playlists": 1500
+    },
+    "base_user_prob": {
+      "playlists": 1500,
+      "harmonic": 0.18333191861517148,
+      "ndcg": 0.20295801429892196,
+      "recall": 0.16716683936981558,
+      "plain_recall": 0.16453242169419555,
+      "correct_added": 1563,
+      "correct_displaced": 2043,
+      "membership_slots": 16136,
+      "changed_playlists": 1156
+    },
+    "base_item_prob": {
+      "playlists": 1500,
+      "harmonic": 0.1829560761915519,
+      "ndcg": 0.20732025191371986,
+      "recall": 0.16371622466050817,
+      "plain_recall": 0.16116313990751968,
+      "correct_added": 1681,
+      "correct_displaced": 2146,
+      "membership_slots": 19039,
+      "changed_playlists": 1498
+    },
+    "base_anchored_prob": {
+      "playlists": 1500,
+      "harmonic": 0.17131507818534125,
+      "ndcg": 0.19342697352269894,
+      "recall": 0.15374005286123124,
+      "plain_recall": 0.15130938654120116,
+      "correct_added": 2474,
+      "correct_displaced": 3447,
+      "membership_slots": 27600,
+      "changed_playlists": 1500
+    },
+    "base_platt_native": {
+      "playlists": 1500,
+      "harmonic": 0.19467095345161692,
+      "ndcg": 0.21503725281181965,
+      "recall": 0.17782869734226783,
+      "plain_recall": 0.17479188528558384,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "membership_slots": 0,
+      "changed_playlists": 0
+    },
+    "base_platt_joint": {
+      "playlists": 1500,
+      "harmonic": 0.18950626709317564,
+      "ndcg": 0.20889687204273663,
+      "recall": 0.1734097154597554,
+      "plain_recall": 0.17046488015596878,
+      "correct_added": 1521,
+      "correct_displaced": 1711,
+      "membership_slots": 15360,
+      "changed_playlists": 1500
+    }
+  },
+  "diagnostic_weight": 0.025,
+  "seconds": 79.26468670000031,
+  "fixed": {
+    "parent": {
+      "playlists": 10000,
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "plain_recall": 0.20302197557829413,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "membership_slots": 0,
+      "changed_playlists": 0
+    },
+    "locked": {
+      "playlists": 10000,
+      "harmonic": 0.22727549426847088,
+      "ndcg": 0.2548788063824064,
+      "recall": 0.2050668092106844,
+      "plain_recall": 0.20239427846797853,
+      "correct_added": 1462,
+      "correct_displaced": 1600,
+      "membership_slots": 18971,
+      "changed_playlists": 7920
+    },
+    "joint_diagnostic": {
+      "playlists": 10000,
+      "harmonic": 0.22727549426847088,
+      "ndcg": 0.2548788063824064,
+      "recall": 0.2050668092106844,
+      "plain_recall": 0.20239427846797853,
+      "correct_added": 1462,
+      "correct_displaced": 1600,
+      "membership_slots": 18971,
+      "changed_playlists": 7920
+    },
+    "user_diagnostic": {
+      "playlists": 10000,
+      "harmonic": 0.227595812098044,
+      "ndcg": 0.25513417299746455,
+      "recall": 0.2054231038891913,
+      "plain_recall": 0.20274910619648548,
+      "correct_added": 893,
+      "correct_displaced": 1003,
+      "membership_slots": 11649,
+      "changed_playlists": 5533
+    },
+    "item_diagnostic": {
+      "playlists": 10000,
+      "harmonic": 0.2271922215516157,
+      "ndcg": 0.2548956396555923,
+      "recall": 0.20492038117990952,
+      "plain_recall": 0.2022823982737705,
+      "correct_added": 1238,
+      "correct_displaced": 1334,
+      "membership_slots": 17156,
+      "changed_playlists": 7710
+    },
+    "joint_logits_diagnostic": {
+      "playlists": 10000,
+      "harmonic": 0.2277825299055566,
+      "ndcg": 0.2552658615693855,
+      "recall": 0.20564197931711714,
+      "plain_recall": 0.20298325942691683,
+      "correct_added": 482,
+      "correct_displaced": 535,
+      "membership_slots": 6110,
+      "changed_playlists": 4780
+    },
+    "anchored_025": {
+      "playlists": 10000,
+      "harmonic": 0.22732484783430165,
+      "ndcg": 0.2549221331742486,
+      "recall": 0.20511912221184142,
+      "plain_recall": 0.20244519042793382,
+      "correct_added": 1455,
+      "correct_displaced": 1583,
+      "membership_slots": 18891,
+      "changed_playlists": 7911
+    },
+    "platt_025": {
+      "playlists": 10000,
+      "harmonic": 0.2276543751807089,
+      "ndcg": 0.25517353304619017,
+      "recall": 0.2054930074100689,
+      "plain_recall": 0.20282484882346657,
+      "correct_added": 446,
+      "correct_displaced": 508,
+      "membership_slots": 5647,
+      "changed_playlists": 4367
+    },
+    "base_native": {
+      "playlists": 10000,
+      "harmonic": 0.1938847571341914,
+      "ndcg": 0.21304797367509304,
+      "recall": 0.17788442751404412,
+      "plain_recall": 0.1758717217939578,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "membership_slots": 0,
+      "changed_playlists": 0
+    },
+    "base_joint": {
+      "playlists": 10000,
+      "harmonic": 0.18655752140822168,
+      "ndcg": 0.20509347296784866,
+      "recall": 0.17109434527559245,
+      "plain_recall": 0.16908633583023808,
+      "correct_added": 10511,
+      "correct_displaced": 12291,
+      "membership_slots": 112027,
+      "changed_playlists": 9987
+    },
+    "base_user": {
+      "playlists": 10000,
+      "harmonic": 0.19041786407035285,
+      "ndcg": 0.20858138700619222,
+      "recall": 0.17516433867778894,
+      "plain_recall": 0.17304421887381333,
+      "correct_added": 6025,
+      "correct_displaced": 6954,
+      "membership_slots": 67733,
+      "changed_playlists": 8309
+    },
+    "base_item": {
+      "playlists": 10000,
+      "harmonic": 0.19231349341652693,
+      "ndcg": 0.212422622934641,
+      "recall": 0.17568240150584405,
+      "plain_recall": 0.1737238685593587,
+      "correct_added": 5472,
+      "correct_displaced": 5777,
+      "membership_slots": 55393,
+      "changed_playlists": 9959
+    },
+    "base_native_prob": {
+      "playlists": 10000,
+      "harmonic": 0.1938847571341914,
+      "ndcg": 0.21304797367509304,
+      "recall": 0.17788442751404412,
+      "plain_recall": 0.1758717217939578,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "membership_slots": 0,
+      "changed_playlists": 0
+    },
+    "base_joint_prob": {
+      "playlists": 10000,
+      "harmonic": 0.171112007943136,
+      "ndcg": 0.19013043144235833,
+      "recall": 0.1555523691692405,
+      "plain_recall": 0.15373096264165548,
+      "correct_added": 16274,
+      "correct_displaced": 22099,
+      "membership_slots": 186105,
+      "changed_playlists": 9998
+    },
+    "base_user_prob": {
+      "playlists": 10000,
+      "harmonic": 0.17951754812398346,
+      "ndcg": 0.1981072041484113,
+      "recall": 0.16411737357917575,
+      "plain_recall": 0.1623239430489628,
+      "correct_added": 9350,
+      "correct_displaced": 13227,
+      "membership_slots": 108402,
+      "changed_playlists": 7659
+    },
+    "base_item_prob": {
+      "playlists": 10000,
+      "harmonic": 0.18233482100588588,
+      "ndcg": 0.2039777368271596,
+      "recall": 0.164844147452758,
+      "plain_recall": 0.16275021040724852,
+      "correct_added": 11324,
+      "correct_displaced": 13938,
+      "membership_slots": 128904,
+      "changed_playlists": 9991
+    },
+    "base_anchored_prob": {
+      "playlists": 10000,
+      "harmonic": 0.17112947415605573,
+      "ndcg": 0.19014818485727472,
+      "recall": 0.15556935431617605,
+      "plain_recall": 0.15374740208728419,
+      "correct_added": 15981,
+      "correct_displaced": 21796,
+      "membership_slots": 184649,
+      "changed_playlists": 9995
+    },
+    "base_platt_native": {
+      "playlists": 10000,
+      "harmonic": 0.1938847571341914,
+      "ndcg": 0.21304797367509304,
+      "recall": 0.17788442751404412,
+      "plain_recall": 0.1758717217939578,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "membership_slots": 0,
+      "changed_playlists": 0
+    },
+    "base_platt_joint": {
+      "playlists": 10000,
+      "harmonic": 0.1882186945226039,
+      "ndcg": 0.2056201843883225,
+      "recall": 0.17353274206426547,
+      "plain_recall": 0.1714957467540249,
+      "correct_added": 9660,
+      "correct_displaced": 10980,
+      "membership_slots": 102927,
+      "changed_playlists": 9984
+    }
+  },
+  "reserve": {
+    "parent": {
+      "playlists": 5000,
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "plain_recall": 0.19854467145484359,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "membership_slots": 0,
+      "changed_playlists": 0
+    },
+    "locked": {
+      "playlists": 5000,
+      "harmonic": 0.22450228969542,
+      "ndcg": 0.25195497400880074,
+      "recall": 0.20244423114523946,
+      "plain_recall": 0.19793565559896517,
+      "correct_added": 727,
+      "correct_displaced": 802,
+      "membership_slots": 9602,
+      "changed_playlists": 3951
+    },
+    "joint_diagnostic": {
+      "playlists": 5000,
+      "harmonic": 0.22450228969542,
+      "ndcg": 0.25195497400880074,
+      "recall": 0.20244423114523946,
+      "plain_recall": 0.19793565559896517,
+      "correct_added": 727,
+      "correct_displaced": 802,
+      "membership_slots": 9602,
+      "changed_playlists": 3951
+    },
+    "user_diagnostic": {
+      "playlists": 5000,
+      "harmonic": 0.22493391551182476,
+      "ndcg": 0.25218180684435687,
+      "recall": 0.20300004474985836,
+      "plain_recall": 0.19845140404373934,
+      "correct_added": 499,
+      "correct_displaced": 522,
+      "membership_slots": 5970,
+      "changed_playlists": 2783
+    },
+    "item_diagnostic": {
+      "playlists": 5000,
+      "harmonic": 0.2245133639485726,
+      "ndcg": 0.251906588185222,
+      "recall": 0.20249349623209098,
+      "plain_recall": 0.19795377025030256,
+      "correct_added": 647,
+      "correct_displaced": 710,
+      "membership_slots": 8664,
+      "changed_playlists": 3840
+    },
+    "joint_logits_diagnostic": {
+      "playlists": 5000,
+      "harmonic": 0.22508490452682042,
+      "ndcg": 0.2523047431457196,
+      "recall": 0.2031663500365767,
+      "plain_recall": 0.19860240038942426,
+      "correct_added": 266,
+      "correct_displaced": 266,
+      "membership_slots": 3036,
+      "changed_playlists": 2334
+    },
+    "anchored_025": {
+      "playlists": 5000,
+      "harmonic": 0.224530599658219,
+      "ndcg": 0.2519527585009245,
+      "recall": 0.20249170716415027,
+      "plain_recall": 0.1980033299931095,
+      "correct_added": 721,
+      "correct_displaced": 797,
+      "membership_slots": 9540,
+      "changed_playlists": 3942
+    },
+    "platt_025": {
+      "playlists": 5000,
+      "harmonic": 0.22517867791499088,
+      "ndcg": 0.2524675817075067,
+      "recall": 0.20321357756435898,
+      "plain_recall": 0.19869102954691498,
+      "correct_added": 262,
+      "correct_displaced": 241,
+      "membership_slots": 2858,
+      "changed_playlists": 2164
+    },
+    "base_native": {
+      "playlists": 5000,
+      "harmonic": 0.1916089161258821,
+      "ndcg": 0.21200649758368556,
+      "recall": 0.1747918340383453,
+      "plain_recall": 0.17127964422518244,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "membership_slots": 0,
+      "changed_playlists": 0
+    },
+    "base_joint": {
+      "playlists": 5000,
+      "harmonic": 0.1855674524861634,
+      "ndcg": 0.20459369928278634,
+      "recall": 0.16977882445756806,
+      "plain_recall": 0.16647244715606846,
+      "correct_added": 5382,
+      "correct_displaced": 6215,
+      "membership_slots": 56025,
+      "changed_playlists": 4990
+    },
+    "base_user": {
+      "playlists": 5000,
+      "harmonic": 0.1893091174915243,
+      "ndcg": 0.20767657369164716,
+      "recall": 0.1739265969910964,
+      "plain_recall": 0.1704888843121221,
+      "correct_added": 3266,
+      "correct_displaced": 3659,
+      "membership_slots": 33668,
+      "changed_playlists": 4140
+    },
+    "base_item": {
+      "playlists": 5000,
+      "harmonic": 0.1895217861974961,
+      "ndcg": 0.21099058843311233,
+      "recall": 0.1720184892323366,
+      "plain_recall": 0.16862418701520956,
+      "correct_added": 2733,
+      "correct_displaced": 2889,
+      "membership_slots": 27865,
+      "changed_playlists": 4979
+    },
+    "base_native_prob": {
+      "playlists": 5000,
+      "harmonic": 0.1916089161258821,
+      "ndcg": 0.21200649758368556,
+      "recall": 0.1747918340383453,
+      "plain_recall": 0.17127964422518244,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "membership_slots": 0,
+      "changed_playlists": 0
+    },
+    "base_joint_prob": {
+      "playlists": 5000,
+      "harmonic": 0.1707274608087919,
+      "ndcg": 0.18980421848303175,
+      "recall": 0.15513520124497512,
+      "plain_recall": 0.15215927714418157,
+      "correct_added": 8273,
+      "correct_displaced": 11240,
+      "membership_slots": 93394,
+      "changed_playlists": 4999
+    },
+    "base_user_prob": {
+      "playlists": 5000,
+      "harmonic": 0.17849921099071628,
+      "ndcg": 0.19693283932906494,
+      "recall": 0.16322112174252085,
+      "plain_recall": 0.16036996581430693,
+      "correct_added": 4961,
+      "correct_displaced": 6950,
+      "membership_slots": 54354,
+      "changed_playlists": 3827
+    },
+    "base_item_prob": {
+      "playlists": 5000,
+      "harmonic": 0.1812542124199372,
+      "ndcg": 0.20347408078909887,
+      "recall": 0.1634094950212312,
+      "plain_recall": 0.15997225775010382,
+      "correct_added": 5744,
+      "correct_displaced": 7037,
+      "membership_slots": 64946,
+      "changed_playlists": 4996
+    },
+    "base_anchored_prob": {
+      "playlists": 5000,
+      "harmonic": 0.17071846717087236,
+      "ndcg": 0.18985696419745854,
+      "recall": 0.15508513782870773,
+      "plain_recall": 0.152160602796437,
+      "correct_added": 8152,
+      "correct_displaced": 11107,
+      "membership_slots": 92676,
+      "changed_playlists": 4997
+    },
+    "base_platt_native": {
+      "playlists": 5000,
+      "harmonic": 0.1916089161258821,
+      "ndcg": 0.21200649758368556,
+      "recall": 0.1747918340383453,
+      "plain_recall": 0.17127964422518244,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "membership_slots": 0,
+      "changed_playlists": 0
+    },
+    "base_platt_joint": {
+      "playlists": 5000,
+      "harmonic": 0.18689307656087126,
+      "ndcg": 0.205225415088712,
+      "recall": 0.17156734040277688,
+      "plain_recall": 0.16826867456203481,
+      "correct_added": 4933,
+      "correct_displaced": 5454,
+      "membership_slots": 51207,
+      "changed_playlists": 4987
+    }
+  }
+}

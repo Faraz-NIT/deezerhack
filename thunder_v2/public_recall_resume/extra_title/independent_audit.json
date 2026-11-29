@@ -1,0 +1,242 @@
+{
+  "selection": {
+    "swaps": {
+      "parent": {
+        "added": 0,
+        "displaced": 0,
+        "changed": 0
+      },
+      "old890": {
+        "added": 10,
+        "displaced": 6,
+        "changed": 68
+      },
+      "old890_forced": {
+        "added": 19,
+        "displaced": 24,
+        "changed": 297
+      },
+      "plus970": {
+        "added": 9,
+        "displaced": 6,
+        "changed": 75
+      },
+      "plus970_forced": {
+        "added": 16,
+        "displaced": 27,
+        "changed": 298
+      }
+    }
+  },
+  "confirmation": {
+    "swaps": {
+      "parent": {
+        "added": 0,
+        "displaced": 0,
+        "changed": 0
+      },
+      "old890": {
+        "added": 12,
+        "displaced": 19,
+        "changed": 65
+      },
+      "old890_forced": {
+        "added": 24,
+        "displaced": 34,
+        "changed": 283
+      },
+      "plus970": {
+        "added": 12,
+        "displaced": 20,
+        "changed": 67
+      },
+      "plus970_forced": {
+        "added": 24,
+        "displaced": 32,
+        "changed": 284
+      }
+    },
+    "plus970 minus parent": {
+      "delta": -0.00011727671896497038,
+      "paired_stratified_bootstrap_95": [
+        -0.00023893626397021513,
+        -6.370129639127904e-06
+      ]
+    },
+    "plus970 minus old890": {
+      "delta": -1.5997597572536826e-05,
+      "paired_stratified_bootstrap_95": [
+        -7.932282649589298e-05,
+        4.333397671984692e-05
+      ]
+    },
+    "plus970_forced minus old890_forced": {
+      "delta": -1.2245596205467946e-05,
+      "paired_stratified_bootstrap_95": [
+        -0.00011459487841018814,
+        0.00010252327158521213
+      ]
+    }
+  },
+  "fixed": {
+    "swaps": {
+      "parent": {
+        "added": 0,
+        "displaced": 0,
+        "changed": 0
+      },
+      "old890": {
+        "added": 73,
+        "displaced": 95,
+        "changed": 478
+      },
+      "old890_forced": {
+        "added": 125,
+        "displaced": 163,
+        "changed": 1966
+      },
+      "plus970": {
+        "added": 85,
+        "displaced": 96,
+        "changed": 488
+      },
+      "plus970_forced": {
+        "added": 116,
+        "displaced": 168,
+        "changed": 1968
+      }
+    },
+    "plus970 minus parent": {
+      "delta": -2.0514486818168365e-05,
+      "paired_stratified_bootstrap_95": [
+        -7.492824404167486e-05,
+        3.443141080349473e-05
+      ]
+    },
+    "plus970 minus old890": {
+      "delta": 2.423049348937445e-05,
+      "paired_stratified_bootstrap_95": [
+        -8.971530287803924e-06,
+        6.0046558779916476e-05
+      ]
+    },
+    "plus970_forced minus old890_forced": {
+      "delta": -2.145829402661059e-05,
+      "paired_stratified_bootstrap_95": [
+        -7.20097427550012e-05,
+        2.901213287651651e-05
+      ]
+    }
+  },
+  "holdback": {
+    "swaps": {
+      "parent": {
+        "added": 0,
+        "displaced": 0,
+        "changed": 0
+      },
+      "old890": {
+        "added": 15,
+        "displaced": 24,
+        "changed": 146
+      },
+      "old890_forced": {
+        "added": 35,
+        "displaced": 49,
+        "changed": 590
+      },
+      "plus970": {
+        "added": 14,
+        "displaced": 23,
+        "changed": 149
+      },
+      "plus970_forced": {
+        "added": 36,
+        "displaced": 49,
+        "changed": 590
+      }
+    },
+    "plus970 minus parent": {
+      "delta": -5.400001693234291e-05,
+      "paired_stratified_bootstrap_95": [
+        -0.00011413273976390303,
+        -1.778054190064003e-08
+      ]
+    },
+    "plus970 minus old890": {
+      "delta": -7.675242151561346e-07,
+      "paired_stratified_bootstrap_95": [
+        -2.1839248601418503e-05,
+        2.1123679289719588e-05
+      ]
+    },
+    "plus970_forced minus old890_forced": {
+      "delta": -7.080882730853277e-06,
+      "paired_stratified_bootstrap_95": [
+        -0.00011428129572928561,
+        9.602889997465941e-05
+      ]
+    }
+  },
+  "reserve": {
+    "swaps": {
+      "parent": {
+        "added": 0,
+        "displaced": 0,
+        "changed": 0
+      },
+      "old890": {
+        "added": 29,
+        "displaced": 45,
+        "changed": 245
+      },
+      "old890_forced": {
+        "added": 80,
+        "displaced": 97,
+        "changed": 1019
+      },
+      "plus970": {
+        "added": 24,
+        "displaced": 45,
+        "changed": 253
+      },
+      "plus970_forced": {
+        "added": 78,
+        "displaced": 103,
+        "changed": 1019
+      }
+    },
+    "plus970 minus parent": {
+      "delta": -0.00013855394429659884,
+      "paired_stratified_bootstrap_95": [
+        -0.00031567562944175703,
+        -1.294513293307806e-05
+      ]
+    },
+    "plus970 minus old890": {
+      "delta": -1.7256338812748906e-05,
+      "paired_stratified_bootstrap_95": [
+        -6.896495820739868e-05,
+        2.625063000943061e-05
+      ]
+    },
+    "plus970_forced minus old890_forced": {
+      "delta": 3.0706332140861825e-06,
+      "paired_stratified_bootstrap_95": [
+        -7.157357856548002e-05,
+        8.773202735510297e-05
+      ]
+    }
+  },
+  "test": {
+    "official_r16_identity_verified": true,
+    "changed": {
+      "parent": 0,
+      "old890": 330,
+      "old890_forced": 1369,
+      "plus970": 336,
+      "plus970_forced": 1369
+    }
+  },
+  "admission_sha256": "9a73d975d60e47624a7c5fcb38d40fea0ccfa91595ef00f9dbff930b1058d65e"
+}

@@ -1,0 +1,36 @@
+{
+  "family": "two-tower same-slate residual",
+  "selected": [
+    "joint",
+    0.0125
+  ],
+  "selected_using": [
+    62000,
+    63500
+  ],
+  "frozen_selection_sha256": "70ccc3842d554fdfa839e78a0b888633281565e8bf58f55a829b1bda6d4017ea",
+  "model_sha256": "e6191fd9aa750fca6e0664df416068249cf3232e6c7f1619387e3062659a4519",
+  "files": {
+    "development": {
+      "sha256": "dce6fc864cec99e2998bbf5045080a1e18aed05acd0d1205ebad9d9658d08d40",
+      "rows": 5000,
+      "parent": "/dev/shm/deezer_native_sl001_round13_heads/development_60000_65000.npz"
+    },
+    "validation": {
+      "sha256": "54158fa243f6f0f09116637916eef805eac296845cae5502d4528f7d776dd794",
+      "rows": 10000,
+      "parent": "/dev/shm/deezer_native_sl001_round13_heads/validation.npz"
+    },
+    "reserve": {
+      "sha256": "83db2651c09f8a2609aa4df5a527fccf53f535cd47550eb891cdc8d940cd26f3",
+      "rows": 5000,
+      "parent": "/dev/shm/deezer_native_aligned_reserve_r13/reserve_65000_70000.npz"
+    },
+    "test": {
+      "sha256": "193ac982cf928da2a3d00c94cca4cd3aa9c7b13d9f8505c3c4adff84e9405d33",
+      "rows": 7000,
+      "parent": "/dev/shm/deezer_native_sl001_round13_heads/test.npz"
+    }
+  },
+  "peak_reserved_gib": 0.349609375
+}

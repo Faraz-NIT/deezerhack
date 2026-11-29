@@ -1,0 +1,43 @@
+{
+  "protocol_sha256": "1d6bb9b1db12770795da1681b92e5a94d3ef7129d44eef012353813d1c1cd304",
+  "visible_sha256": "31cfed6887bbe1a0ffc5551f19407f7d58320bedbd43d8fefbba8daa5d4a7cee",
+  "sealed_sha256": "297d176558346df8c757abcd1b32f7f2bec9438a8899f373fc791c8e571d14e9",
+  "tuning_sha256": "60f7f41f8e2ad081c412f548061a39a05d54c4ca303d73485be34d22564c0074",
+  "roles": {
+    "fit": [
+      351,
+      341,
+      355,
+      361,
+      1750,
+      342
+    ],
+    "select": [
+      70,
+      68,
+      71,
+      72,
+      350,
+      69
+    ],
+    "blind": [
+      421,
+      409,
+      426,
+      433,
+      2100,
+      411
+    ],
+    "replication": [
+      211,
+      205,
+      213,
+      216,
+      1050,
+      205
+    ]
+  },
+  "previous_overlap": 0,
+  "excluded_donors": 110000,
+  "fit_alias_digest": "5b7867dcf1bd5a8e23fea47d6ebfee0e3bcb6fa3add9a1a9c21df9de2dc73bbf"
+}

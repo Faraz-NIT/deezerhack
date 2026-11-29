@@ -1,0 +1,9 @@
+{
+  "ndcg": 0.2553490185529966,
+  "recall": 0.2057050244905757,
+  "score": 0.2278543129926509,
+  "queries": 10000,
+  "all_ranks_metadata_eligible": true,
+  "seed_hits": 0,
+  "independent_incumbent_lists_exact": true
+}

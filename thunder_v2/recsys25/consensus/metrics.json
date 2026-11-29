@@ -1,0 +1,102 @@
+{
+  "arms": {
+    "library": "personal",
+    "donor": "personal",
+    "title": "adapted_075",
+    "retrieval": "conditional_fixed",
+    "autoregression": "residual"
+  },
+  "primary": "two_source_swap",
+  "secondary": "half_parent_rank_average",
+  "scope": "Exploratory ensemble check on the same prior branch evaluation panels. No coefficients fitted.",
+  "confirmation": {
+    "two_source_swap": {
+      "parent": 0.2325191319606176,
+      "score": 0.2325523206934521,
+      "ndcg": 0.2613194249582974,
+      "recall": 0.20949072981456557,
+      "paired_95": [
+        0.0,
+        9.687254384780975e-05
+      ],
+      "correct_added": 2,
+      "correct_displaced": 0,
+      "slots": 41,
+      "playlists": 41
+    },
+    "half_parent_rank_average": {
+      "parent": 0.2325191319606176,
+      "score": 0.2326115261650098,
+      "ndcg": 0.2613483043262006,
+      "recall": 0.2095682666915398,
+      "paired_95": [
+        -2.6327089835777297e-06,
+        0.00020575094618390015
+      ],
+      "correct_added": 8,
+      "correct_displaced": 4,
+      "slots": 95,
+      "playlists": 81
+    }
+  },
+  "fixed": {
+    "two_source_swap": {
+      "parent": 0.227868153103115,
+      "score": 0.2278384542128431,
+      "ndcg": 0.2553708814443085,
+      "recall": 0.2056649925785224,
+      "paired_95": [
+        -6.346701729111545e-05,
+        -2.77786355805114e-06
+      ],
+      "correct_added": 12,
+      "correct_displaced": 21,
+      "slots": 238,
+      "playlists": 238
+    },
+    "half_parent_rank_average": {
+      "parent": 0.227868153103115,
+      "score": 0.22784822927537643,
+      "ndcg": 0.25537517176600305,
+      "recall": 0.20567814008981133,
+      "paired_95": [
+        -5.146252108678973e-05,
+        7.450647779230062e-06
+      ],
+      "correct_added": 26,
+      "correct_displaced": 34,
+      "slots": 688,
+      "playlists": 572
+    }
+  },
+  "reserve": {
+    "two_source_swap": {
+      "parent": 0.2250183720630882,
+      "score": 0.22501173504040425,
+      "ndcg": 0.2522633848005663,
+      "recall": 0.20307394910025212,
+      "paired_95": [
+        -6.20002353643817e-05,
+        3.35546358342507e-05
+      ],
+      "correct_added": 9,
+      "correct_displaced": 6,
+      "slots": 119,
+      "playlists": 119
+    },
+    "half_parent_rank_average": {
+      "parent": 0.2250183720630882,
+      "score": 0.22499365377265132,
+      "ndcg": 0.25225354842993347,
+      "recall": 0.20305086907987452,
+      "paired_95": [
+        -9.478704253442841e-05,
+        3.789525787439224e-05
+      ],
+      "correct_added": 21,
+      "correct_displaced": 18,
+      "slots": 381,
+      "playlists": 319
+    }
+  }
+}

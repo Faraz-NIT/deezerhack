@@ -1,0 +1,23 @@
+{
+  "seed": 810781,
+  "splits": [
+    [
+      "replication",
+      50000,
+      60000,
+      6000
+    ]
+  ],
+  "catalog": 8249131,
+  "expected_counts": [
+    702,
+    682,
+    710,
+    722,
+    3500,
+    684
+  ],
+  "roster_sha256": "46175da3a6418825afc20843c4ba6162cc951055dce77079fc8e6e0a51f13fea",
+  "uses_all_unique_hidden_tracks_in_denominator": true,
+  "scope": "native retrieval and new rankers only"
+}

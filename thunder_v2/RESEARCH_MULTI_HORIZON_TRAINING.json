@@ -1,0 +1,191 @@
+{
+  "papers": [
+    "https://hexiangnan.github.io/papers/www20-future-rec.pdf",
+    "https://arxiv.org/abs/2305.10824"
+  ],
+  "metadata_tracks": 8249131,
+  "scenarios": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "valid_fit_count": 47999,
+  "fit_scenarios": [
+    0,
+    5745,
+    8052,
+    5678,
+    28524,
+    0
+  ],
+  "fit_windows": [
+    [
+      10000,
+      50000
+    ],
+    [
+      80000,
+      110000
+    ]
+  ],
+  "fit_rows_sha256": "fa1b8d216a0398e5987f600f4c45677ebbf78c1681ce7f6512208d1303af6dcb",
+  "horizon_cutoffs": [
+    5,
+    20
+  ],
+  "inference": "arithmetic average of all three residual heads",
+  "training": {
+    "all_future": [
+      {
+        "steps": 188,
+        "objective": 9.278854370117188,
+        "pooled_nll": 9.2695894241333,
+        "horizon_nll": 0.0,
+        "positive_targets_by_horizon": [
+          230209,
+          206168,
+          160351
+        ],
+        "permutation_changed": 0.618667131423362
+      },
+      {
+        "steps": 188,
+        "objective": 8.873096466064453,
+        "pooled_nll": 8.863738059997559,
+        "horizon_nll": 0.0,
+        "positive_targets_by_horizon": [
+          230209,
+          206168,
+          160351
+        ],
+        "permutation_changed": 0.6178342561435025
+      },
+      {
+        "steps": 188,
+        "objective": 8.59726619720459,
+        "pooled_nll": 8.587800025939941,
+        "horizon_nll": 0.0,
+        "positive_targets_by_horizon": [
+          230209,
+          206168,
+          160351
+        ],
+        "permutation_changed": 0.6191413843493183
+      },
+      {
+        "steps": 188,
+        "objective": 8.424736976623535,
+        "pooled_nll": 8.415127754211426,
+        "horizon_nll": 0.0,
+        "positive_targets_by_horizon": [
+          230209,
+          206168,
+          160351
+        ],
+        "permutation_changed": 0.6185112815218994
+      }
+    ],
+    "ordered": [
+      {
+        "steps": 188,
+        "objective": 9.283201217651367,
+        "pooled_nll": 9.275918006896973,
+        "horizon_nll": 9.272575378417969,
+        "positive_targets_by_horizon": [
+          230209,
+          206168,
+          160351
+        ],
+        "permutation_changed": 0.618667131423362
+      },
+      {
+        "steps": 188,
+        "objective": 8.900689125061035,
+        "pooled_nll": 8.894512176513672,
+        "horizon_nll": 8.889090538024902,
+        "positive_targets_by_horizon": [
+          230209,
+          206168,
+          160351
+        ],
+        "permutation_changed": 0.6178342561435025
+      },
+      {
+        "steps": 188,
+        "objective": 8.624272346496582,
+        "pooled_nll": 8.618685722351074,
+        "horizon_nll": 8.612197875976562,
+        "positive_targets_by_horizon": [
+          230209,
+          206168,
+          160351
+        ],
+        "permutation_changed": 0.6191413843493183
+      },
+      {
+        "steps": 188,
+        "objective": 8.448650360107422,
+        "pooled_nll": 8.444330215454102,
+        "horizon_nll": 8.435494422912598,
+        "positive_targets_by_horizon": [
+          230209,
+          206168,
+          160351
+        ],
+        "permutation_changed": 0.6185112815218994
+      }
+    ],
+    "shuffled": [
+      {
+        "steps": 188,
+        "objective": 9.28322696685791,
+        "pooled_nll": 9.273187637329102,
+        "horizon_nll": 9.274495124816895,
+        "positive_targets_by_horizon": [
+          230209,
+          206168,
+          160351
+        ],
+        "permutation_changed": 0.618667131423362
+      },
+      {
+        "steps": 188,
+        "objective": 8.898274421691895,
+        "pooled_nll": 8.887916564941406,
+        "horizon_nll": 8.88947582244873,
+        "positive_targets_by_horizon": [
+          230209,
+          206168,
+          160351
+        ],
+        "permutation_changed": 0.6178342561435025
+      },
+      {
+        "steps": 188,
+        "objective": 8.62960147857666,
+        "pooled_nll": 8.619447708129883,
+        "horizon_nll": 8.62054443359375,
+        "positive_targets_by_horizon": [
+          230209,
+          206168,
+          160351
+        ],
+        "permutation_changed": 0.6191413843493183
+      },
+      {
+        "steps": 188,
+        "objective": 8.454684257507324,
+        "pooled_nll": 8.445184707641602,
+        "horizon_nll": 8.444976806640625,
+        "positive_targets_by_horizon": [
+          230209,
+          206168,
+          160351
+        ],
+        "permutation_changed": 0.6185112815218994
+      }
+    ]
+  },
+  "seconds": 131.6993451610033
+}

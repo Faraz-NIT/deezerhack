@@ -1,0 +1,38 @@
+{
+ "first1": {
+  "alpha": 1000.0,
+  "reg": 1.0,
+  "lam": 0.0,
+  "b": 0.0,
+  "sh": 20.0
+ },
+ "first5": {
+  "alpha": 1000.0,
+  "reg": 1.0,
+  "lam": 0.0,
+  "b": 0.0,
+  "sh": 20.0
+ },
+ "first10": {
+  "alpha": 1000.0,
+  "reg": 1.0,
+  "lam": 0.0,
+  "b": 0.0,
+  "sh": 20.0
+ },
+ "rand25": {
+  "alpha": 1000.0,
+  "reg": 1.0,
+  "lam": 0.0,
+  "b": 0.0,
+  "sh": 20.0
+ },
+ "kind": "wrmf",
+ "file": "wrmf",
+ "factors": 256,
+ "min_count": 3,
+ "train_alpha": 1000.0,
+ "train_reg": 1.0,
+ "iters": 2,
+ "V": 2259896
+}

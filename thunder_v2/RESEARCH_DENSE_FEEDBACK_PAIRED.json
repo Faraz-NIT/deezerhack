@@ -1,0 +1,43 @@
+{
+  "fixed_validation_playlists": 10000,
+  "stratified_paired_bootstrap_resamples": 2000,
+  "scores": {
+    "parent": 0.2275213750210994,
+    "neural_depth_72_0.10": 0.22757094698979277,
+    "dense_feedback_72_0.10": 0.22757086479768798
+  },
+  "pairs": {
+    "neural_depth_72_0.10 vs parent": {
+      "delta": 4.957196869337377e-05,
+      "interval_95": [
+        -0.00011581027452080422,
+        0.0002062320616095805
+      ],
+      "changed_order_or_tracks": 9997,
+      "changed_track_set": 4201
+    },
+    "dense_feedback_72_0.10 vs parent": {
+      "delta": 4.948977658858489e-05,
+      "interval_95": [
+        -0.0001158179166321341,
+        0.00020607087289881344
+      ],
+      "changed_order_or_tracks": 9997,
+      "changed_track_set": 4200
+    },
+    "dense_feedback_72_0.10 vs neural_depth_72_0.10": {
+      "delta": -8.219210478888073e-08,
+      "interval_95": [
+        -2.608712068231933e-07,
+        2.9152878693733375e-08
+      ],
+      "changed_order_or_tracks": 37,
+      "changed_track_set": 2
+    }
+  },
+  "development_confirmation": {
+    "parent": 0.22443656087571567,
+    "neural_depth_72_0.10": 0.22440807632637447,
+    "dense_feedback_72_0.10": 0.22440808321078223
+  }
+}

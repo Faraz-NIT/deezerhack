@@ -1,0 +1,1027 @@
+{
+  "fit_rows": [
+    [
+      20000,
+      31000
+    ],
+    [
+      60000,
+      65000
+    ]
+  ],
+  "fit_groups": 16000,
+  "selection": [
+    70000,
+    75000
+  ],
+  "confirmation": [
+    75000,
+    80000
+  ],
+  "validation_rows": [
+    0,
+    10000
+  ],
+  "vocabulary": 262144,
+  "features": [
+    52,
+    65,
+    65
+  ],
+  "wide_widths": [
+    250,
+    400,
+    350,
+    120
+  ],
+  "mean_fixed_candidates": 631.2061,
+  "mean_fixed_graph_supported_candidates": 335.0528,
+  "joint_selected": "spectral_graph_144_0.35",
+  "graph_selected": "spectral_graph_144_0.35",
+  "independent_choices": [
+    "wide52_72_0.15",
+    "permuted_graph_72_0.05",
+    "spectral_graph_144_0.35"
+  ],
+  "matched_graph_controls": [
+    "wide52_144_0.35",
+    "permuted_graph_144_0.35"
+  ],
+  "promoted": false,
+  "graph_advantage_vs_controls": false,
+  "development": {
+    "parent": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.25120540041694034,
+          "recall": 0.20117174236002888,
+          "score": 0.22342166883988462
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 0,
+          "changed_lists": 0
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.2535740470362743,
+          "recall": 0.20188936837009916,
+          "score": 0.22479919334696516
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 0,
+          "changed_lists": 0
+        }
+      }
+    },
+    "wide52_72_0.05": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.2512405612291442,
+          "recall": 0.2012750189162946,
+          "score": 0.22349926028042497
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 85,
+          "changed_lists": 4926
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.2535769898614288,
+          "recall": 0.20212027534172372,
+          "score": 0.22494342154223182
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 77,
+          "changed_lists": 4903
+        }
+      }
+    },
+    "wide52_72_0.15": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.2511474276707688,
+          "recall": 0.20135327239261366,
+          "score": 0.22351062178428993
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 187,
+          "changed_lists": 5000
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.25348485102716,
+          "recall": 0.20211597392528938,
+          "score": 0.22490449856410383
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 221,
+          "changed_lists": 4998
+        }
+      }
+    },
+    "wide52_72_0.35": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.2509554978370404,
+          "recall": 0.20124283687859532,
+          "score": 0.22336657363749443
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 484,
+          "changed_lists": 5000
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.253294752308031,
+          "recall": 0.20207656815841057,
+          "score": 0.2248052610186882
+        },
+        "admissions": {
+          "outside_head_admits": 1,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 501,
+          "changed_lists": 4999
+        }
+      }
+    },
+    "wide52_72_0.60": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.2504709286275935,
+          "recall": 0.20093548762387328,
+          "score": 0.22298530267834368
+        },
+        "admissions": {
+          "outside_head_admits": 10,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 791,
+          "changed_lists": 5000
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.2530021394074524,
+          "recall": 0.2015845489011425,
+          "score": 0.22438546246586594
+        },
+        "admissions": {
+          "outside_head_admits": 14,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 841,
+          "changed_lists": 4999
+        }
+      }
+    },
+    "wide52_144_0.05": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.25114200785216895,
+          "recall": 0.2011618332730964,
+          "score": 0.2233904827592969
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 76,
+          "changed_lists": 4917
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.25355464526927624,
+          "recall": 0.2021431101790771,
+          "score": 0.2249487691448287
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 75,
+          "changed_lists": 4904
+        }
+      }
+    },
+    "wide52_144_0.15": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.2510802609018179,
+          "recall": 0.20119004244129526,
+          "score": 0.22338344115724676
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 201,
+          "changed_lists": 5000
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.25348736222952933,
+          "recall": 0.2021972122993469,
+          "score": 0.224955773624405
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 207,
+          "changed_lists": 5000
+        }
+      }
+    },
+    "wide52_144_0.35": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.2508597301190526,
+          "recall": 0.20123104219942745,
+          "score": 0.2233213683121245
+        },
+        "admissions": {
+          "outside_head_admits": 12,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 475,
+          "changed_lists": 5000
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.25327513028527776,
+          "recall": 0.2020764348143532,
+          "score": 0.2247974500493541
+        },
+        "admissions": {
+          "outside_head_admits": 16,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 494,
+          "changed_lists": 5000
+        }
+      }
+    },
+    "wide52_144_0.60": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.2505568215583357,
+          "recall": 0.2009962074336964,
+          "score": 0.22305672931608456
+        },
+        "admissions": {
+          "outside_head_admits": 30,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 802,
+          "changed_lists": 5000
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.25308348276479337,
+          "recall": 0.20216328835588743,
+          "score": 0.2247756265391639
+        },
+        "admissions": {
+          "outside_head_admits": 53,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 816,
+          "changed_lists": 5000
+        }
+      }
+    },
+    "permuted_graph_72_0.05": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.251242308817792,
+          "recall": 0.20128500617785217,
+          "score": 0.22350610894289946
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 87,
+          "changed_lists": 4936
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.2535891995252942,
+          "recall": 0.2021519691631307,
+          "score": 0.22496785265229116
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 77,
+          "changed_lists": 4923
+        }
+      }
+    },
+    "permuted_graph_72_0.15": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.2511281588168199,
+          "recall": 0.20121461569516913,
+          "score": 0.2234175444543219
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 220,
+          "changed_lists": 5000
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.253485798001054,
+          "recall": 0.20217045412008458,
+          "score": 0.22493859639279454
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 213,
+          "changed_lists": 4998
+        }
+      }
+    },
+    "permuted_graph_72_0.35": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.25083287266761733,
+          "recall": 0.20117187319680177,
+          "score": 0.22327428778376282
+        },
+        "admissions": {
+          "outside_head_admits": 1,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 477,
+          "changed_lists": 5000
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.2533278520099855,
+          "recall": 0.20211317732466846,
+          "score": 0.22484095097611248
+        },
+        "admissions": {
+          "outside_head_admits": 2,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 476,
+          "changed_lists": 4999
+        }
+      }
+    },
+    "permuted_graph_72_0.60": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.250548338485064,
+          "recall": 0.20095587850527713,
+          "score": 0.22302853250817226
+        },
+        "admissions": {
+          "outside_head_admits": 9,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 810,
+          "changed_lists": 5000
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.25303978726871856,
+          "recall": 0.2019194695635778,
+          "score": 0.22460762741492687
+        },
+        "admissions": {
+          "outside_head_admits": 16,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 814,
+          "changed_lists": 4999
+        }
+      }
+    },
+    "permuted_graph_144_0.05": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.25117319381412384,
+          "recall": 0.20123011574588046,
+          "score": 0.22344492091640977
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 85,
+          "changed_lists": 4910
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.25358878277280555,
+          "recall": 0.20215995945432053,
+          "score": 0.22497263642637674
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 67,
+          "changed_lists": 4924
+        }
+      }
+    },
+    "permuted_graph_144_0.15": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.25105648426680793,
+          "recall": 0.20121233730585558,
+          "score": 0.22338777110240887
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 211,
+          "changed_lists": 5000
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.2535270220636482,
+          "recall": 0.20226818107569652,
+          "score": 0.22501531061824162
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 187,
+          "changed_lists": 5000
+        }
+      }
+    },
+    "permuted_graph_144_0.35": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.25096342342264183,
+          "recall": 0.20140272117809743,
+          "score": 0.22346816620462245
+        },
+        "admissions": {
+          "outside_head_admits": 2,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 477,
+          "changed_lists": 5000
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.2534514537530784,
+          "recall": 0.2021720217444309,
+          "score": 0.22492604343256717
+        },
+        "admissions": {
+          "outside_head_admits": 8,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 472,
+          "changed_lists": 5000
+        }
+      }
+    },
+    "permuted_graph_144_0.60": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.2505010399917591,
+          "recall": 0.20102933128870326,
+          "score": 0.2230550136145273
+        },
+        "admissions": {
+          "outside_head_admits": 20,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 808,
+          "changed_lists": 5000
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.25315513169635,
+          "recall": 0.20191871922542784,
+          "score": 0.22465259145930538
+        },
+        "admissions": {
+          "outside_head_admits": 33,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 814,
+          "changed_lists": 5000
+        }
+      }
+    },
+    "spectral_graph_72_0.05": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.25131833151231175,
+          "recall": 0.20128442164938823,
+          "score": 0.22353582542292677
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 86,
+          "changed_lists": 4947
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.25360846979059076,
+          "recall": 0.20215840742352942,
+          "score": 0.22497942226678216
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 81,
+          "changed_lists": 4939
+        }
+      }
+    },
+    "spectral_graph_72_0.15": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.25123673636424937,
+          "recall": 0.20130811736429288,
+          "score": 0.22351815071384762
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 234,
+          "changed_lists": 5000
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.2534492342804901,
+          "recall": 0.20208513586710716,
+          "score": 0.22487138754597996
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 240,
+          "changed_lists": 4998
+        }
+      }
+    },
+    "spectral_graph_72_0.35": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.25100755280877474,
+          "recall": 0.20138521414804297,
+          "score": 0.22347488053449088
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 518,
+          "changed_lists": 5000
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.25341825637855686,
+          "recall": 0.2022306002084484,
+          "score": 0.22494921407282467
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 532,
+          "changed_lists": 4999
+        }
+      }
+    },
+    "spectral_graph_72_0.60": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.250663688317746,
+          "recall": 0.2011249786394603,
+          "score": 0.2231783692058407
+        },
+        "admissions": {
+          "outside_head_admits": 1,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 859,
+          "changed_lists": 5000
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.2530969906338248,
+          "recall": 0.2015961366296197,
+          "score": 0.22442993942505626
+        },
+        "admissions": {
+          "outside_head_admits": 3,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 905,
+          "changed_lists": 4999
+        }
+      }
+    },
+    "spectral_graph_144_0.05": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.2512377606564823,
+          "recall": 0.20123706650301196,
+          "score": 0.2234747522494764
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 79,
+          "changed_lists": 4943
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.25356997532666475,
+          "recall": 0.20216343971004017,
+          "score": 0.2249673898285464
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 82,
+          "changed_lists": 4941
+        }
+      }
+    },
+    "spectral_graph_144_0.15": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.2510644162020942,
+          "recall": 0.20122608263400824,
+          "score": 0.223399381995194
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 243,
+          "changed_lists": 5000
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.2534835122764121,
+          "recall": 0.20225051977774675,
+          "score": 0.22498724478360074
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 235,
+          "changed_lists": 4999
+        }
+      }
+    },
+    "spectral_graph_144_0.35": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.2510537565731477,
+          "recall": 0.20151422457410492,
+          "score": 0.22357261313099008
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 516,
+          "changed_lists": 5000
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.2534167980371151,
+          "recall": 0.20229065972421473,
+          "score": 0.22498579027852905
+        },
+        "admissions": {
+          "outside_head_admits": 0,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 538,
+          "changed_lists": 4999
+        }
+      }
+    },
+    "spectral_graph_144_0.60": {
+      "selection": {
+        "metrics": {
+          "ndcg": 0.25058267519970706,
+          "recall": 0.20137049571481655,
+          "score": 0.22329728285965805
+        },
+        "admissions": {
+          "outside_head_admits": 1,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 869,
+          "changed_lists": 5000
+        }
+      },
+      "confirmation": {
+        "metrics": {
+          "ndcg": 0.2532195225467218,
+          "recall": 0.20219007211195036,
+          "score": 0.22484582724809915
+        },
+        "admissions": {
+          "outside_head_admits": 3,
+          "outside_head_hits": 0,
+          "hidden_hits_removed": 940,
+          "changed_lists": 4999
+        }
+      }
+    }
+  },
+  "validation": {
+    "parent": {
+      "metrics": {
+        "title_only": {
+          "ndcg": 0.12983871944989384,
+          "recall": 0.09273399984334618,
+          "score": 0.1081935272872628
+        },
+        "title_first_1": {
+          "ndcg": 0.24212727489686509,
+          "recall": 0.1730380334182878,
+          "score": 0.20183395214360456
+        },
+        "first_5": {
+          "ndcg": 0.2388404104906211,
+          "recall": 0.22838612923979987,
+          "score": 0.2334963116156488
+        },
+        "first_10": {
+          "ndcg": 0.24987559993598096,
+          "recall": 0.2033404680501144,
+          "score": 0.2242189764853807
+        },
+        "title_first_10": {
+          "ndcg": 0.2569471012503884,
+          "recall": 0.20672895715313355,
+          "score": 0.22911860693392203
+        },
+        "title_random_25": {
+          "ndcg": 0.41170767249000906,
+          "recall": 0.3272997926694281,
+          "score": 0.3646832872447932
+        },
+        "overall": {
+          "ndcg": 0.25531247992787603,
+          "recall": 0.20564308351365687,
+          "score": 0.22780176570554186
+        }
+      },
+      "admissions": {
+        "outside_head_admits": 0,
+        "outside_head_hits": 0,
+        "hidden_hits_removed": 0,
+        "changed_lists": 0
+      }
+    },
+    "wide52_72_0.15": {
+      "metrics": {
+        "title_only": {
+          "ndcg": 0.1297294897375401,
+          "recall": 0.09260128774742254,
+          "score": 0.10806527053434839
+        },
+        "title_first_1": {
+          "ndcg": 0.2423199092152255,
+          "recall": 0.17297256524755308,
+          "score": 0.2018562766480779
+        },
+        "first_5": {
+          "ndcg": 0.2383469532606972,
+          "recall": 0.22813978138020755,
+          "score": 0.23313169602300587
+        },
+        "first_10": {
+          "ndcg": 0.2497953046543395,
+          "recall": 0.20290884799518058,
+          "score": 0.223924066988878
+        },
+        "title_first_10": {
+          "ndcg": 0.25694829961402266,
+          "recall": 0.20687699934217715,
+          "score": 0.22920997767844234
+        },
+        "title_random_25": {
+          "ndcg": 0.41155664116766716,
+          "recall": 0.3273827648041555,
+          "score": 0.36467550646262437
+        },
+        "overall": {
+          "ndcg": 0.25524780255197554,
+          "recall": 0.205636019336236,
+          "score": 0.22777168374480677
+        }
+      },
+      "admissions": {
+        "outside_head_admits": 0,
+        "outside_head_hits": 0,
+        "hidden_hits_removed": 460,
+        "changed_lists": 10000
+      }
+    },
+    "permuted_graph_72_0.05": {
+      "metrics": {
+        "title_only": {
+          "ndcg": 0.12966485255574342,
+          "recall": 0.09254172090087176,
+          "score": 0.10800228282363686
+        },
+        "title_first_1": {
+          "ndcg": 0.24229743182404825,
+          "recall": 0.17307154477921316,
+          "score": 0.2019158540185249
+        },
+        "first_5": {
+          "ndcg": 0.23866624308761916,
+          "recall": 0.22813779938183495,
+          "score": 0.23328329033612616
+        },
+        "first_10": {
+          "ndcg": 0.24969081772620988,
+          "recall": 0.20300979076804815,
+          "score": 0.2239435057615729
+        },
+        "title_first_10": {
+          "ndcg": 0.25698843035399704,
+          "recall": 0.2067855896733857,
+          "score": 0.22916981898577002
+        },
+        "title_random_25": {
+          "ndcg": 0.411542504597591,
+          "recall": 0.3271363580669709,
+          "score": 0.3645170396731712
+        },
+        "overall": {
+          "ndcg": 0.25527942248177254,
+          "recall": 0.2055801172688753,
+          "score": 0.2277499718830971
+        }
+      },
+      "admissions": {
+        "outside_head_admits": 0,
+        "outside_head_hits": 0,
+        "hidden_hits_removed": 159,
+        "changed_lists": 9849
+      }
+    },
+    "spectral_graph_144_0.35": {
+      "metrics": {
+        "title_only": {
+          "ndcg": 0.1295560850383244,
+          "recall": 0.0925386658662722,
+          "score": 0.10796245490244695
+        },
+        "title_first_1": {
+          "ndcg": 0.24229763681650388,
+          "recall": 0.17330685985164676,
+          "score": 0.20207597811277983
+        },
+        "first_5": {
+          "ndcg": 0.2382054403916477,
+          "recall": 0.22809617555317574,
+          "score": 0.2330412252130133
+        },
+        "first_10": {
+          "ndcg": 0.25012831767789284,
+          "recall": 0.20311026291278608,
+          "score": 0.22418051128516175
+        },
+        "title_first_10": {
+          "ndcg": 0.2567728988563154,
+          "recall": 0.20687782764023468,
+          "score": 0.22914067196086013
+        },
+        "title_random_25": {
+          "ndcg": 0.41175115007510255,
+          "recall": 0.32730875866719455,
+          "score": 0.364705908727257
+        },
+        "overall": {
+          "ndcg": 0.25517954295653456,
+          "recall": 0.20567184342741643,
+          "score": 0.2277664711682585
+        }
+      },
+      "admissions": {
+        "outside_head_admits": 1,
+        "outside_head_hits": 0,
+        "hidden_hits_removed": 1051,
+        "changed_lists": 10000
+      }
+    },
+    "wide52_144_0.35": {
+      "metrics": {
+        "title_only": {
+          "ndcg": 0.12940777530262088,
+          "recall": 0.09231837131031784,
+          "score": 0.10776099466234432
+        },
+        "title_first_1": {
+          "ndcg": 0.24270974510854107,
+          "recall": 0.17352859895743614,
+          "score": 0.20237002487846562
+        },
+        "first_5": {
+          "ndcg": 0.23826186236203986,
+          "recall": 0.22802701764208153,
+          "score": 0.23303211473447044
+        },
+        "first_10": {
+          "ndcg": 0.24961562135975549,
+          "recall": 0.20267475185506734,
+          "score": 0.22370931204502095
+        },
+        "title_first_10": {
+          "ndcg": 0.25694124749135183,
+          "recall": 0.2071058129477812,
+          "score": 0.2293475402738525
+        },
+        "title_random_25": {
+          "ndcg": 0.41170565879436943,
+          "recall": 0.3276388129625683,
+          "score": 0.36489284356671353
+        },
+        "overall": {
+          "ndcg": 0.25523739173719096,
+          "recall": 0.20576566398538312,
+          "score": 0.22784704236887218
+        }
+      },
+      "admissions": {
+        "outside_head_admits": 17,
+        "outside_head_hits": 0,
+        "hidden_hits_removed": 915,
+        "changed_lists": 10000
+      }
+    },
+    "permuted_graph_144_0.35": {
+      "metrics": {
+        "title_only": {
+          "ndcg": 0.12974520944498039,
+          "recall": 0.09284642982377103,
+          "score": 0.10823748388104872
+        },
+        "title_first_1": {
+          "ndcg": 0.2428130845001594,
+          "recall": 0.17361376577327933,
+          "score": 0.20246386106667918
+        },
+        "first_5": {
+          "ndcg": 0.2385759577599973,
+          "recall": 0.22844054096758393,
+          "score": 0.2333982675175006
+        },
+        "first_10": {
+          "ndcg": 0.2495063634306478,
+          "recall": 0.20295801671759814,
+          "score": 0.22383780426522418
+        },
+        "title_first_10": {
+          "ndcg": 0.2568705452715591,
+          "recall": 0.20704627290439756,
+          "score": 0.2292828668143896
+        },
+        "title_random_25": {
+          "ndcg": 0.4115742028455703,
+          "recall": 0.3274503255531671,
+          "score": 0.36472431301590746
+        },
+        "overall": {
+          "ndcg": 0.2552536926089768,
+          "recall": 0.20584989028493028,
+          "score": 0.22790516737524788
+        }
+      },
+      "admissions": {
+        "outside_head_admits": 3,
+        "outside_head_hits": 0,
+        "hidden_hits_removed": 918,
+        "changed_lists": 10000
+      }
+    }
+  },
+  "seconds": 356.71973009400244
+}

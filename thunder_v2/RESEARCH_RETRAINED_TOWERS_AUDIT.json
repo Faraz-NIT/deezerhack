@@ -1,0 +1,56 @@
+{
+  "source": "Direct raw hidden and seed sets in dz/proc/holdout.npz; six official scenario weights. Parent top50 exact-array comparison against saved native R13.",
+  "fixed_rows": 10000,
+  "scores": {
+    "SLATE": {
+      "rank_sha256": "27b27cca3a45fa12420c76cbacb15153deb497eba0732a2078f6fe27f89f447b",
+      "fixed": {
+        "parent": {
+          "ndcg": 0.255343117564343,
+          "recall": 0.20564297187423528,
+          "score": 0.2278138917706327
+        },
+        "query_only": {
+          "ndcg": 0.255259212722816,
+          "recall": 0.20558762925459642,
+          "score": 0.22774653793396538
+        },
+        "joint": {
+          "ndcg": 0.2553493943907087,
+          "recall": 0.20582423023116206,
+          "score": 0.22792757319351936
+        }
+      }
+    },
+    "FUSION": {
+      "rank_sha256": "b219ec6de71c9d82722bf3195dee599d50513d2452e9c7698df1eef9e74192c8",
+      "fixed": {
+        "selected": {
+          "ndcg": 0.255343117564343,
+          "recall": 0.20564297187423528,
+          "score": 0.2278138917706327
+        },
+        "parent": {
+          "ndcg": 0.255343117564343,
+          "recall": 0.20564297187423528,
+          "score": 0.2278138917706327
+        },
+        "native": {
+          "ndcg": 0.25532690373631617,
+          "recall": 0.20559439687072922,
+          "score": 0.22777763019154454
+        },
+        "query_only": {
+          "ndcg": 0.255306378070775,
+          "recall": 0.20557262422049266,
+          "score": 0.22775610023157214
+        },
+        "joint": {
+          "ndcg": 0.2552962746828621,
+          "recall": 0.20558445351499804,
+          "score": 0.22775933947300475
+        }
+      }
+    }
+  }
+}

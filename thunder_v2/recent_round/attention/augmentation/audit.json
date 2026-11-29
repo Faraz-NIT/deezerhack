@@ -1,0 +1,143 @@
+{
+  "confirmation": {
+    "parent": {
+      "harmonic": 0.2325191319606176,
+      "gained": 0,
+      "displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "locked": {
+      "harmonic": 0.2325191319606176,
+      "gained": 0,
+      "displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "control": {
+      "harmonic": 0.2325191319606176,
+      "gained": 0,
+      "displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "matched": {
+      "harmonic": 0.2325191319606176,
+      "gained": 0,
+      "displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "active": {
+      "harmonic": 0.23191438281105312,
+      "gained": 86,
+      "displaced": 87,
+      "paired95": [
+        -0.0016448095196567106,
+        0.00010215931202058462
+      ]
+    }
+  },
+  "fixed": {
+    "parent": {
+      "harmonic": 0.227868153103115,
+      "gained": 0,
+      "displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "locked": {
+      "harmonic": 0.227868153103115,
+      "gained": 0,
+      "displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "control": {
+      "harmonic": 0.227868153103115,
+      "gained": 0,
+      "displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "matched": {
+      "harmonic": 0.227868153103115,
+      "gained": 0,
+      "displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "active": {
+      "harmonic": 0.22781247520063827,
+      "gained": 544,
+      "displaced": 535,
+      "paired95": [
+        -0.00027876498793219935,
+        0.00013433634309199037
+      ]
+    }
+  },
+  "reserve": {
+    "parent": {
+      "harmonic": 0.2250183720630882,
+      "gained": 0,
+      "displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "locked": {
+      "harmonic": 0.2250183720630882,
+      "gained": 0,
+      "displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "control": {
+      "harmonic": 0.2250183720630882,
+      "gained": 0,
+      "displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "matched": {
+      "harmonic": 0.2250183720630882,
+      "gained": 0,
+      "displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "active": {
+      "harmonic": 0.2249424700773831,
+      "gained": 288,
+      "displaced": 297,
+      "paired95": [
+        -0.0003239934188445148,
+        0.00017761023130677815
+      ]
+    }
+  }
+}

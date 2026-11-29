@@ -1,0 +1,83 @@
+{
+  "fit_rows_sha256": "ccf368e53d2577fd6eb379fce99682ff34ae0ca95a9b20cc0e69a567dc62d47e",
+  "draws": 32000,
+  "narrow_hits": 469121,
+  "expanded_hits": 366283,
+  "outsider_training_hits": 27809,
+  "held_candidate_width": 160,
+  "expanded_outsider_slots": 80,
+  "papers": [
+    "https://proceedings.neurips.cc/paper/2021/hash/162d18156abe38a3b32851b72b1d44f5-Abstract.html",
+    "https://aclanthology.org/2021.emnlp-main.224/"
+  ],
+  "metadata_size": 8249131,
+  "fit_windows": [
+    [
+      10000,
+      50000
+    ],
+    [
+      80000,
+      110000
+    ]
+  ],
+  "training": {
+    "head_attention": [
+      {
+        "steps": 200,
+        "objective": -0.15923729538917542
+      },
+      {
+        "steps": 200,
+        "objective": -0.1631038784980774
+      },
+      {
+        "steps": 200,
+        "objective": -0.1650140881538391
+      },
+      {
+        "steps": 200,
+        "objective": -0.1669541895389557
+      }
+    ],
+    "expanded_attention": [
+      {
+        "steps": 200,
+        "objective": -0.16733397543430328
+      },
+      {
+        "steps": 200,
+        "objective": -0.17249441146850586
+      },
+      {
+        "steps": 200,
+        "objective": -0.1747797280550003
+      },
+      {
+        "steps": 200,
+        "objective": -0.1768057942390442
+      }
+    ],
+    "expanded_additive": [
+      {
+        "steps": 200,
+        "objective": -0.16708089411258698
+      },
+      {
+        "steps": 200,
+        "objective": -0.17225593328475952
+      },
+      {
+        "steps": 200,
+        "objective": -0.17439565062522888
+      },
+      {
+        "steps": 200,
+        "objective": -0.17627792060375214
+      }
+    ]
+  },
+  "minutes": 0.7275225578333144,
+  "oversampling": false,
+  "label_injection": false
+}

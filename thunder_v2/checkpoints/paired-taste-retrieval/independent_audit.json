@@ -1,0 +1,165 @@
+{
+  "development": {
+    "late": {
+      "late_score": 0.22512937375283437,
+      "comparison_score": 0.22512937375283437,
+      "late_minus_comparison": 0.0,
+      "paired_ci_95": [
+        0.0,
+        0.0
+      ],
+      "changed_lists": 0,
+      "changed_memberships": 0,
+      "new_hits": 0,
+      "displaced_hits": 0
+    },
+    "mean": {
+      "late_score": 0.22512937375283437,
+      "comparison_score": 0.22510001589344247,
+      "late_minus_comparison": 2.935785939189861e-05,
+      "paired_ci_95": [
+        -4.9994046597868355e-05,
+        9.780121200032644e-05
+      ],
+      "changed_lists": 3778,
+      "changed_memberships": 417,
+      "new_hits": 43,
+      "displaced_hits": 35
+    },
+    "native": {
+      "late_score": 0.22512937375283437,
+      "comparison_score": 0.22511460790879798,
+      "late_minus_comparison": 1.4765844036396247e-05,
+      "paired_ci_95": [
+        -8.485284961591773e-05,
+        0.00011680827627663782
+      ],
+      "changed_lists": 4389,
+      "changed_memberships": 775,
+      "new_hits": 82,
+      "displaced_hits": 74
+    },
+    "shuffled": {
+      "late_score": 0.22512937375283437,
+      "comparison_score": 0.22502724349911193,
+      "late_minus_comparison": 0.00010213025372243778,
+      "paired_ci_95": [
+        -1.695043895937401e-05,
+        0.00023052823802164056
+      ],
+      "changed_lists": 4451,
+      "changed_memberships": 1003,
+      "new_hits": 92,
+      "displaced_hits": 76
+    }
+  },
+  "fixed": {
+    "late": {
+      "late_score": 0.227868153103115,
+      "comparison_score": 0.227868153103115,
+      "late_minus_comparison": 0.0,
+      "paired_ci_95": [
+        0.0,
+        0.0
+      ],
+      "changed_lists": 0,
+      "changed_memberships": 0,
+      "new_hits": 0,
+      "displaced_hits": 0
+    },
+    "mean": {
+      "late_score": 0.227868153103115,
+      "comparison_score": 0.22786798303867284,
+      "late_minus_comparison": 1.7006444216760563e-07,
+      "paired_ci_95": [
+        -5.20180781466692e-05,
+        4.626964140919121e-05
+      ],
+      "changed_lists": 7425,
+      "changed_memberships": 776,
+      "new_hits": 66,
+      "displaced_hits": 50
+    },
+    "native": {
+      "late_score": 0.227868153103115,
+      "comparison_score": 0.2278138917706327,
+      "late_minus_comparison": 5.4261332482319347e-05,
+      "paired_ci_95": [
+        -2.589327963559984e-05,
+        0.00014124287252200023
+      ],
+      "changed_lists": 8714,
+      "changed_memberships": 1440,
+      "new_hits": 144,
+      "displaced_hits": 118
+    },
+    "shuffled": {
+      "late_score": 0.227868153103115,
+      "comparison_score": 0.22782701681198736,
+      "late_minus_comparison": 4.113629112764694e-05,
+      "paired_ci_95": [
+        -4.938008570976038e-05,
+        0.00012542177914535435
+      ],
+      "changed_lists": 8832,
+      "changed_memberships": 1909,
+      "new_hits": 182,
+      "displaced_hits": 174
+    }
+  },
+  "reserve": {
+    "late": {
+      "late_score": 0.22501837206308814,
+      "comparison_score": 0.22501837206308814,
+      "late_minus_comparison": 0.0,
+      "paired_ci_95": [
+        0.0,
+        0.0
+      ],
+      "changed_lists": 0,
+      "changed_memberships": 0,
+      "new_hits": 0,
+      "displaced_hits": 0
+    },
+    "mean": {
+      "late_score": 0.22501837206308814,
+      "comparison_score": 0.22499864096508937,
+      "late_minus_comparison": 1.973109799877082e-05,
+      "paired_ci_95": [
+        -8.438843885942362e-05,
+        0.00012314846693579004
+      ],
+      "changed_lists": 3709,
+      "changed_memberships": 418,
+      "new_hits": 39,
+      "displaced_hits": 37
+    },
+    "native": {
+      "late_score": 0.22501837206308814,
+      "comparison_score": 0.2250168525767142,
+      "late_minus_comparison": 1.5194863739464992e-06,
+      "paired_ci_95": [
+        -8.479129035603439e-05,
+        9.589415733736936e-05
+      ],
+      "changed_lists": 4311,
+      "changed_memberships": 658,
+      "new_hits": 64,
+      "displaced_hits": 60
+    },
+    "shuffled": {
+      "late_score": 0.22501837206308814,
+      "comparison_score": 0.22499443170094247,
+      "late_minus_comparison": 2.3940362145674632e-05,
+      "paired_ci_95": [
+        -9.701862751431353e-05,
+        0.00014745831353510852
+      ],
+      "changed_lists": 4388,
+      "changed_memberships": 910,
+      "new_hits": 85,
+      "displaced_hits": 81
+    }
+  },
+  "csv_sha256": "26642b52bffcc645f67bdc941059c42f9be8672b0d8a0ec03a7d13ce9604a04a"
+}

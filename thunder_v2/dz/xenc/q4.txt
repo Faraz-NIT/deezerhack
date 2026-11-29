@@ -1,0 +1,11 @@
+a_ep5|--entdim 0 --audio 1 --blocks X,cooc,nn,ver,seqsc --embdir /home/ubuntu/dz/nn/out_v2/ --embkey v2 --qdot 1 --epochs 5
+a_big|--entdim 0 --audio 1 --blocks X,cooc,nn,ver,seqsc --embdir /home/ubuntu/dz/nn/out_v2/ --embkey v2 --qdot 1 --epochs 3 --d 256 --dp 96 --layers 3
+a_lam|--entdim 0 --audio 1 --blocks X,cooc,nn,ver,seqsc --embdir /home/ubuntu/dz/nn/out_v2/ --embkey v2 --qdot 1 --epochs 3 --lamw 5
+a_cs|--entdim 0 --audio 1 --blocks X,cooc,nn,ver,seqsc --embdir /home/ubuntu/dz/nn/out_v2/ --embkey v2 --qdot 1 --epochs 3 --cself 1
+a_drop|--entdim 0 --audio 1 --blocks X,cooc,nn,ver,seqsc --embdir /home/ubuntu/dz/nn/out_v2/ --embkey v2 --qdot 1 --epochs 3 --drop 0.2 --wd 0.05
+n_v2|--entdim 0 --audio 0 --blocks X,cooc,nn,ver --embdir /home/ubuntu/dz/nn/out_v2/ --embkey v2 --qdot 1 --epochs 3
+n_aud|--entdim 0 --audio 1 --blocks X,cooc,nn,ver --epochs 3
+n_list|--entdim 0 --audio 0 --blocks X,cooc,nn,ver --epochs 3 --loss list
+n_bce|--entdim 0 --audio 0 --blocks X,cooc,nn,ver --epochs 3 --loss bce
+n_nopair|--entdim 0 --audio 0 --blocks X,cooc,nn,ver --epochs 3 --nopair 1
+n_notab|--entdim 0 --audio 0 --blocks X,cooc,nn,ver --epochs 3 --notab 1

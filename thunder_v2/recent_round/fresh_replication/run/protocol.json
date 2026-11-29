@@ -1,0 +1,35 @@
+{
+  "primary": "frozen pair vs frozen ordinary on one additional 7,000-query panel",
+  "secondaries": [
+    "frozen pair vs frozen previously combined 50/50 ALS and artist blend",
+    "frozen pair vs previous single-seed (.75), unequal selected weights"
+  ],
+  "seed": 2026112951,
+  "count": 7000,
+  "row_range": [
+    80000,
+    110000
+  ],
+  "official_counts": [
+    702,
+    682,
+    710,
+    722,
+    3500,
+    684
+  ],
+  "ordinary": "665590787d47013b03760e522e326b1e00bf502bdd22de93d1b3bd9b3eeddc13",
+  "pair": "34fa8a5abc85056b51dad70de5fd5a0789b469a05b5522ac86546848ed1be970",
+  "single": "326e477cf310a1edba0d35eab0db25949a011a321abd9190dc08acaf1f979e64",
+  "combined": "6b953725969c01818c96599743d91b32a5336a2c62919564c60bd4ee140ed21e",
+  "weights": {
+    "pair": 0.25,
+    "single": 0.75
+  },
+  "prior_file_sha": "2d32852b32a6d10b49d0295e4c3af306432c830f785de60eeda70d765578a287",
+  "prior_visible_sha": "31cfed6887bbe1a0ffc5551f19407f7d58320bedbd43d8fefbba8daa5d4a7cee",
+  "original_recipe_sha": "ae408324f4ac2a7e62d8a763a1ac6229d71cf0a8e250ef5b27cb4a3bff8000d0",
+  "infer": "Pairwise scenario-stratified bootstrap, 4,000 draws, percentile intervals and fraction above zero. Complete hidden tracks used in recall denominator.",
+  "candidate_depth": 64,
+  "scope": "Independent new identities for these remasked experiments. Frozen ordinary benchmark, not R16 or the public leaderboard."
+}

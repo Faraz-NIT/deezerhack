@@ -1,0 +1,32 @@
+{
+  "paper": "https://arxiv.org/html/2507.18800v1",
+  "audio_tracks": 6962509,
+  "codebook_size": 256,
+  "quantizer": "four residual K-means stages; 65536 unlabeled audio vectors; 8 Lloyd steps per stage",
+  "random_control": "permute full four-tuples among audio-present tracks",
+  "train_aliases": 32768,
+  "fit_zero": "No occurrence in any of the 32768 ranker-fit donor playlists",
+  "hash_buckets_per_metadata": 65536,
+  "heldout_aliases_excluded": 110000,
+  "loss": {
+    "metadata": [
+      6.074884414672852,
+      5.906362056732178,
+      5.681988716125488,
+      5.440121173858643
+    ],
+    "shuffled": [
+      6.212539196014404,
+      6.05472469329834,
+      5.8425092697143555,
+      5.617084980010986
+    ],
+    "semantic": [
+      6.003195762634277,
+      5.592022895812988,
+      5.159411907196045,
+      4.801314353942871
+    ]
+  },
+  "elapsed": 64.30388138000126
+}

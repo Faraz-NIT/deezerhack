@@ -1,0 +1,43 @@
+{
+  "warm_checkpoint_sha256": "49e88548407d0221fff87908655fdeff83b12987f5da1dd313b210557631a13b",
+  "miss_labels_sha256": "e59facfcc532a9cc5ffc8d5b6bb1f4d0b2c008ed258d1a73b1ab25983bca7ea5",
+  "donors": 8192,
+  "views": 2,
+  "epochs": 5,
+  "batch": 192,
+  "lr": 0.0005,
+  "miss_weight": 5,
+  "objective": "Matched hard-negative and importance-corrected sampled-catalog losses; 5x positive weight for native top500 misses, ordinary 1x, negative control shuffles misses only within query-positive slots.",
+  "models": {
+    "focused": {
+      "training_loss": [
+        8.587924003601074,
+        8.564929962158203,
+        8.558647155761719,
+        8.54892349243164,
+        8.536584854125977
+      ],
+      "sha256": "1560ea19fa7f26a77354d383331168b605898f11991bdd340b9e136aaf60c911"
+    },
+    "ordinary": {
+      "training_loss": [
+        8.075027465820312,
+        8.05706787109375,
+        8.053499221801758,
+        8.042512893676758,
+        8.036693572998047
+      ],
+      "sha256": "a5573ab4bd378b373c80f7c03062cd65107ba70f65d99607e9acd459dbf3907d"
+    },
+    "shuffled_misses": {
+      "training_loss": [
+        8.0752592086792,
+        8.053418159484863,
+        8.059089660644531,
+        8.041067123413086,
+        8.031947135925293
+      ],
+      "sha256": "58348ed410a219978e51e7bdd0b16da3f60b6d1131a85e912e947e92ac6562ef"
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "all_split_donors_disjoint": true,
+  "scores": {
+    "selection": {
+      "parent": {
+        "challenge_h": 0.21730929526904802,
+        "plain_recall": 0.19456700563279616,
+        "gained": 0,
+        "displaced": 0,
+        "changed_lists_membership": 0
+      },
+      "conditional": {
+        "challenge_h": 0.21728980035793005,
+        "plain_recall": 0.19460817023251104,
+        "gained": 6,
+        "displaced": 7,
+        "changed_lists_membership": 72
+      },
+      "shuffled": {
+        "challenge_h": 0.21732708714786167,
+        "plain_recall": 0.19458016242136278,
+        "gained": 2,
+        "displaced": 0,
+        "changed_lists_membership": 5
+      }
+    },
+    "independent": {
+      "parent": {
+        "challenge_h": 0.22703764706803775,
+        "plain_recall": 0.20075002422944938,
+        "gained": 0,
+        "displaced": 0,
+        "changed_lists_membership": 0
+      },
+      "conditional": {
+        "challenge_h": 0.22711412572934891,
+        "plain_recall": 0.20089852753912152,
+        "gained": 21,
+        "displaced": 12,
+        "changed_lists_membership": 320
+      },
+      "shuffled": {
+        "challenge_h": 0.22704904706268653,
+        "plain_recall": 0.20076403141031227,
+        "gained": 3,
+        "displaced": 2,
+        "changed_lists_membership": 23
+      }
+    },
+    "early_development": {
+      "parent": {
+        "challenge_h": 0.22227250472498797,
+        "plain_recall": 0.19754923913377603,
+        "gained": 0,
+        "displaced": 0,
+        "changed_lists_membership": 0
+      },
+      "conditional": {
+        "challenge_h": 0.2222010840857062,
+        "plain_recall": 0.19750061425626889,
+        "gained": 9,
+        "displaced": 10,
+        "changed_lists_membership": 109
+      },
+      "shuffled": {
+        "challenge_h": 0.22227280435000893,
+        "plain_recall": 0.19754728429724083,
+        "gained": 2,
+        "displaced": 2,
+        "changed_lists_membership": 9
+      }
+    },
+    "confirmation": {
+      "parent": {
+        "challenge_h": 0.2325191319606176,
+        "plain_recall": 0.2050257719734011,
+        "gained": 0,
+        "displaced": 0,
+        "changed_lists_membership": 0
+      },
+      "conditional": {
+        "challenge_h": 0.2324254308192905,
+        "plain_recall": 0.20498357601124734,
+        "gained": 7,
+        "displaced": 14,
+        "changed_lists_membership": 128
+      },
+      "shuffled": {
+        "challenge_h": 0.23250578173239816,
+        "plain_recall": 0.2050102680974321,
+        "gained": 2,
+        "displaced": 3,
+        "changed_lists_membership": 7
+      }
+    },
+    "fixed": {
+      "parent": {
+        "challenge_h": 0.227868153103115,
+        "plain_recall": 0.20302197557829413,
+        "gained": 0,
+        "displaced": 0,
+        "changed_lists_membership": 0
+      },
+      "conditional": {
+        "challenge_h": 0.22778978428574453,
+        "plain_recall": 0.20294829054998367,
+        "gained": 50,
+        "displaced": 68,
+        "changed_lists_membership": 770
+      },
+      "shuffled": {
+        "challenge_h": 0.2278620300165081,
+        "plain_recall": 0.2030165502850066,
+        "gained": 6,
+        "displaced": 11,
+        "changed_lists_membership": 50
+      }
+    },
+    "reserve": {
+      "parent": {
+        "challenge_h": 0.2250183720630882,
+        "plain_recall": 0.19854467145484359,
+        "gained": 0,
+        "displaced": 0,
+        "changed_lists_membership": 0
+      },
+      "conditional": {
+        "challenge_h": 0.2250092359328799,
+        "plain_recall": 0.19854667772414436,
+        "gained": 31,
+        "displaced": 31,
+        "changed_lists_membership": 390
+      },
+      "shuffled": {
+        "challenge_h": 0.22499138258912496,
+        "plain_recall": 0.19851258764467733,
+        "gained": 3,
+        "displaced": 4,
+        "changed_lists_membership": 26
+      }
+    }
+  }
+}

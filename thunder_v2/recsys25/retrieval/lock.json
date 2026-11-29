@@ -1,0 +1,65 @@
+{
+  "chosen": null,
+  "grid": {
+    "None": {
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "plain_recall": 0.19754923913377603,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    },
+    "0.0": {
+      "harmonic": 0.2222444246824921,
+      "ndcg": 0.25071209213701057,
+      "recall": 0.19958239365008934,
+      "plain_recall": 0.19752084722031016,
+      "gained": 1,
+      "displaced": 5,
+      "slots": 19,
+      "changed": 19
+    },
+    "0.025": {
+      "harmonic": 0.2222659384789968,
+      "ndcg": 0.250738482135646,
+      "recall": 0.19960036995865807,
+      "plain_recall": 0.1975401067136847,
+      "gained": 1,
+      "displaced": 2,
+      "slots": 9,
+      "changed": 9
+    },
+    "0.05": {
+      "harmonic": 0.2222659384789968,
+      "ndcg": 0.250738482135646,
+      "recall": 0.19960036995865807,
+      "plain_recall": 0.1975401067136847,
+      "gained": 1,
+      "displaced": 2,
+      "slots": 8,
+      "changed": 8
+    },
+    "0.1": {
+      "harmonic": 0.2222659384789968,
+      "ndcg": 0.250738482135646,
+      "recall": 0.19960036995865807,
+      "plain_recall": 0.1975401067136847,
+      "gained": 0,
+      "displaced": 1,
+      "slots": 6,
+      "changed": 6
+    },
+    "0.2": {
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "plain_recall": 0.19754923913377603,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0,
+      "changed": 0
+    }
+  }
+}

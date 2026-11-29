@@ -1,0 +1,33 @@
+{
+  "fit_windows": [
+    [
+      10000,
+      50000
+    ],
+    [
+      80000,
+      110000
+    ]
+  ],
+  "fit_playlists": 45000,
+  "development_rows": [
+    60000,
+    65000
+  ],
+  "validation_rows": [
+    0,
+    10000
+  ],
+  "modes": [
+    "joint",
+    "collab_view",
+    "audio_view"
+  ],
+  "source_width": 180,
+  "losses": [
+    12.119660073138299,
+    11.93071860455452,
+    11.854732432263964
+  ],
+  "seconds": 82.73855784600164
+}

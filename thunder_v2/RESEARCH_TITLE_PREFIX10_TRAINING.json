@@ -1,0 +1,135 @@
+{
+  "paper": "https://arxiv.org/abs/2007.00808",
+  "source": "nn/out_v2",
+  "hard_pool": 256,
+  "negatives_per_query": 128,
+  "positives_per_query": 12,
+  "scenarios": [
+    4
+  ],
+  "fit_draws_per_epoch": 30000,
+  "history": {
+    "old_masks": {
+      "unique_playlists": 30000,
+      "fit_steps": 376,
+      "epochs": [
+        {
+          "draws": 30000,
+          "steps": 94,
+          "objective": 9.383970260620117,
+          "mean_hard_negatives": 127.9695,
+          "seconds": 8.777320378001605
+        },
+        {
+          "draws": 30000,
+          "steps": 94,
+          "objective": 8.528336524963379,
+          "mean_hard_negatives": 127.9695,
+          "seconds": 12.8739079520019
+        },
+        {
+          "draws": 30000,
+          "steps": 94,
+          "objective": 8.108505249023438,
+          "mean_hard_negatives": 127.9695,
+          "seconds": 16.96493358400039
+        },
+        {
+          "draws": 30000,
+          "steps": 94,
+          "objective": 7.854426860809326,
+          "mean_hard_negatives": 127.9695,
+          "seconds": 21.156580644001224
+        }
+      ]
+    },
+    "fresh_matched": {
+      "unique_playlists": 30000,
+      "fit_steps": 376,
+      "epochs": [
+        {
+          "draws": 30000,
+          "steps": 94,
+          "objective": 7.159635066986084,
+          "mean_hard_negatives": 127.83156666666666,
+          "seconds": 4.412269962998835
+        },
+        {
+          "draws": 30000,
+          "steps": 94,
+          "objective": 6.570531845092773,
+          "mean_hard_negatives": 127.83156666666666,
+          "seconds": 8.690336747997208
+        },
+        {
+          "draws": 30000,
+          "steps": 94,
+          "objective": 6.304150104522705,
+          "mean_hard_negatives": 127.83156666666666,
+          "seconds": 13.029556473997218
+        },
+        {
+          "draws": 30000,
+          "steps": 94,
+          "objective": 6.135207176208496,
+          "mean_hard_negatives": 127.83156666666666,
+          "seconds": 17.17475194799772
+        }
+      ]
+    },
+    "fresh_diverse": {
+      "unique_playlists": 120000,
+      "fit_steps": 376,
+      "epochs": [
+        {
+          "draws": 30000,
+          "steps": 94,
+          "objective": 7.159635066986084,
+          "mean_hard_negatives": 127.83156666666666,
+          "seconds": 4.687468210002407
+        },
+        {
+          "draws": 30000,
+          "steps": 94,
+          "objective": 6.622697830200195,
+          "mean_hard_negatives": 127.76486666666666,
+          "seconds": 9.20278127000347
+        },
+        {
+          "draws": 30000,
+          "steps": 94,
+          "objective": 6.394549369812012,
+          "mean_hard_negatives": 127.8289,
+          "seconds": 13.453340142001252
+        },
+        {
+          "draws": 30000,
+          "steps": 94,
+          "objective": 6.2692646980285645,
+          "mean_hard_negatives": 127.81333333333333,
+          "seconds": 17.859031355001207
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "raw_eligible_count_before_empty_filter": 834077,
+    "raw_split_excluded_mask_ids": 110000,
+    "raw_sample_count": 120000,
+    "old_fit_count_available": 34343,
+    "raw_rows_sha256": "909415953030aef10bb10ae0c9d717e3e07b958a4f418a34cb43e0b894ee027c",
+    "older_rows_sha256": "2bd2135ab81ea7020e33ff2ad47c16f4c79568b54b6bca5addf69c943387dab9",
+    "archived_prefix_shape": [
+      1000000,
+      512
+    ],
+    "archive_checkpoints": [
+      "/home/ubuntu/dz/nn/runB/last.pt",
+      "/home/ubuntu/dz/nn/runC/last.pt"
+    ],
+    "audited_matching_query_count": 400,
+    "maximum_prefix_relative_l2": 0.00038294625119306147,
+    "independence_note": "Frozen B+C was trained on the raw permissible pool, including sampled fresh prefixes. All masked playlists were excluded from B+C fit and from the fresh adapter arm. Test and evaluation masks are excluded from all adapter fitting."
+  },
+  "seconds": 119.36163609099822
+}

@@ -1,0 +1,289 @@
+{
+  "source": "https://arxiv.org/abs/2507.03503",
+  "graph": {
+    "donors": 890000,
+    "unique_edges": 59443968,
+    "thresholds_in_distinct_donors": {
+      "catalog": [
+        1,
+        4
+      ],
+      "encounter": [
+        7,
+        926
+      ]
+    },
+    "bin_interaction_share": {
+      "catalog": [
+        0.07246133030688665,
+        0.08812773063870837,
+        0.839410939054405
+      ],
+      "encounter": [
+        0.20883242518399847,
+        0.5912741390345947,
+        0.19989343578140678
+      ]
+    }
+  },
+  "grid": [
+    0.0,
+    0.025,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "selection": "Official-mix harmonic on original holdout [62000,63500); parent at ties; reference with empty seeds preserved",
+  "scaling": "Mean min-max normalized R16 relevance on the resulting partial list minus Jensen-Shannon divergence in bits",
+  "development": [
+    {
+      "scheme": "catalog",
+      "weight": 0.0,
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "gained": 0,
+      "displaced": 0
+    },
+    {
+      "scheme": "catalog",
+      "weight": 0.025,
+      "harmonic": 0.22233433897542143,
+      "ndcg": 0.2507922556125685,
+      "recall": 0.19967661943611262,
+      "gained": 19,
+      "displaced": 17
+    },
+    {
+      "scheme": "catalog",
+      "weight": 0.1,
+      "harmonic": 0.22211701768227043,
+      "ndcg": 0.2506702515118875,
+      "recall": 0.19940345855717656,
+      "gained": 50,
+      "displaced": 52
+    },
+    {
+      "scheme": "catalog",
+      "weight": 0.25,
+      "harmonic": 0.2215723466091049,
+      "ndcg": 0.2501473216132032,
+      "recall": 0.1988564593521629,
+      "gained": 89,
+      "displaced": 119
+    },
+    {
+      "scheme": "catalog",
+      "weight": 0.5,
+      "harmonic": 0.2199205799589345,
+      "ndcg": 0.24837249102612444,
+      "recall": 0.19731722297334908,
+      "gained": 133,
+      "displaced": 237
+    },
+    {
+      "scheme": "encounter",
+      "weight": 0.0,
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "gained": 0,
+      "displaced": 0
+    },
+    {
+      "scheme": "encounter",
+      "weight": 0.025,
+      "harmonic": 0.22199548056837276,
+      "ndcg": 0.2505072092683354,
+      "recall": 0.19931073034793279,
+      "gained": 52,
+      "displaced": 62
+    },
+    {
+      "scheme": "encounter",
+      "weight": 0.1,
+      "harmonic": 0.2214919866326732,
+      "ndcg": 0.2498758631048911,
+      "recall": 0.19889870311374788,
+      "gained": 194,
+      "displaced": 225
+    },
+    {
+      "scheme": "encounter",
+      "weight": 0.25,
+      "harmonic": 0.22034117844855886,
+      "ndcg": 0.24800078741901746,
+      "recall": 0.1982322686602761,
+      "gained": 422,
+      "displaced": 534
+    },
+    {
+      "scheme": "encounter",
+      "weight": 0.5,
+      "harmonic": 0.2165486650544196,
+      "ndcg": 0.2431837185061938,
+      "recall": 0.19517214915532083,
+      "gained": 717,
+      "displaced": 1053
+    }
+  ],
+  "locked": {
+    "scheme": "catalog",
+    "weight": 0.025,
+    "harmonic": 0.22233433897542143,
+    "ndcg": 0.2507922556125685,
+    "recall": 0.19967661943611262,
+    "gained": 19,
+    "displaced": 17
+  },
+  "challenger": {
+    "scheme": "catalog",
+    "weight": 0.025,
+    "harmonic": 0.22233433897542143,
+    "ndcg": 0.2507922556125685,
+    "recall": 0.19967661943611262,
+    "gained": 19,
+    "displaced": 17
+  },
+  "confirmation": {
+    "personal": {
+      "harmonic": 0.2324129929241977,
+      "ndcg": 0.26118135082107724,
+      "recall": 0.20935333823479751,
+      "gained": 12,
+      "displaced": 21,
+      "changed_memberships": 157,
+      "mean_seed_list_js": 0.05827777507513222
+    },
+    "global": {
+      "harmonic": 0.23244444091552896,
+      "ndcg": 0.26120936739205936,
+      "recall": 0.2093863719963458,
+      "gained": 12,
+      "displaced": 16,
+      "changed_memberships": 119,
+      "mean_seed_list_js": 0.060768401272934605
+    },
+    "shuffled": {
+      "harmonic": 0.23247022208150755,
+      "ndcg": 0.2612274651727083,
+      "recall": 0.20941658339867303,
+      "gained": 15,
+      "displaced": 21,
+      "changed_memberships": 141,
+      "mean_seed_list_js": 0.06104571340578506
+    },
+    "parent": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "gained": 0,
+      "displaced": 0,
+      "changed_memberships": 0,
+      "mean_seed_list_js": 0.06113892932541344
+    },
+    "locked": {
+      "harmonic": 0.2324129929241977,
+      "ndcg": 0.26118135082107724,
+      "recall": 0.20935333823479751,
+      "gained": 12,
+      "displaced": 21,
+      "changed_memberships": 157,
+      "mean_seed_list_js": 0.05827777507513222
+    }
+  },
+  "fixed": {
+    "personal": {
+      "harmonic": 0.22783896935861486,
+      "ndcg": 0.25538672682761066,
+      "recall": 0.20565555581861902,
+      "gained": 94,
+      "displaced": 103,
+      "changed_memberships": 983,
+      "mean_seed_list_js": 0.059585235950907436
+    },
+    "global": {
+      "harmonic": 0.22778449986934232,
+      "ndcg": 0.2553238221194493,
+      "recall": 0.20560758898382356,
+      "gained": 89,
+      "displaced": 113,
+      "changed_memberships": 889,
+      "mean_seed_list_js": 0.06227519676284414
+    },
+    "shuffled": {
+      "harmonic": 0.22778429556028276,
+      "ndcg": 0.2553038922159788,
+      "recall": 0.20562018195243087,
+      "gained": 126,
+      "displaced": 144,
+      "changed_memberships": 1045,
+      "mean_seed_list_js": 0.06256607365355515
+    },
+    "parent": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "gained": 0,
+      "displaced": 0,
+      "changed_memberships": 0,
+      "mean_seed_list_js": 0.06220499967761047
+    },
+    "locked": {
+      "harmonic": 0.22783896935861486,
+      "ndcg": 0.25538672682761066,
+      "recall": 0.20565555581861902,
+      "gained": 94,
+      "displaced": 103,
+      "changed_memberships": 983,
+      "mean_seed_list_js": 0.059585235950907436
+    }
+  },
+  "reserve": {
+    "personal": {
+      "harmonic": 0.2249281777127307,
+      "ndcg": 0.2522141807653301,
+      "recall": 0.2029697272392842,
+      "gained": 46,
+      "displaced": 56,
+      "changed_memberships": 508,
+      "mean_seed_list_js": 0.06009240318649326
+    },
+    "global": {
+      "harmonic": 0.2248982898751271,
+      "ndcg": 0.2521104017392255,
+      "recall": 0.20298828576132494,
+      "gained": 42,
+      "displaced": 61,
+      "changed_memberships": 461,
+      "mean_seed_list_js": 0.06331988291783826
+    },
+    "shuffled": {
+      "harmonic": 0.2248586765643883,
+      "ndcg": 0.2520968524288229,
+      "recall": 0.20293253212655277,
+      "gained": 54,
+      "displaced": 75,
+      "changed_memberships": 567,
+      "mean_seed_list_js": 0.06375067718889899
+    },
+    "parent": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "gained": 0,
+      "displaced": 0,
+      "changed_memberships": 0,
+      "mean_seed_list_js": 0.06302756530535183
+    },
+    "locked": {
+      "harmonic": 0.2249281777127307,
+      "ndcg": 0.2522141807653301,
+      "recall": 0.2029697272392842,
+      "gained": 46,
+      "displaced": 56,
+      "changed_memberships": 508,
+      "mean_seed_list_js": 0.06009240318649326
+    }
+  }
+}

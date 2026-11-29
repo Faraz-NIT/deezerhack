@@ -1,0 +1,34 @@
+{
+  "rows": [
+    60000,
+    65000
+  ],
+  "device": "cuda",
+  "complete": true,
+  "parent_validation_score": 0.22768745920642408,
+  "selection": {
+    "legacy": {
+      "ndcg": 0.2505851485729658,
+      "recall": 0.19939035863350163,
+      "score": 0.22207547674041409
+    },
+    "deployed_anchor": {
+      "ndcg": 0.25080498728324185,
+      "recall": 0.19922759989903088,
+      "score": 0.22206069996841998
+    }
+  },
+  "confirmation": {
+    "legacy": {
+      "ndcg": 0.26080317569773354,
+      "recall": 0.20939371164775628,
+      "score": 0.2322879901531282
+    },
+    "deployed_anchor": {
+      "ndcg": 0.26089901933845344,
+      "recall": 0.20940762531112894,
+      "score": 0.23233456174694236
+    }
+  },
+  "changed_rankings": 4991
+}

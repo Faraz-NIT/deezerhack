@@ -1,0 +1,60 @@
+{
+  "fit_groups": 196000,
+  "readout_groups": 4000,
+  "all_evaluation_donors_excluded": true,
+  "description": "Two independent donor masks, balanced mass across two frozen-geometry hidden clusters where both have at least two tracks, and shared-hidden-song JS on distinct eligible masks.",
+  "literature": [
+    "https://arxiv.org/abs/2004.12832",
+    "https://arxiv.org/abs/2005.09347"
+  ],
+  "models": {
+    "late": {
+      "history": [
+        {
+          "epoch": 1,
+          "donor_objective": 8.197293281555176,
+          "diverse_hidden_views": 162179,
+          "matched_mask_consistency_groups": 31952,
+          "visible_views": 346468,
+          "distinct_mask_groups": 116113,
+          "seconds": 12.749223961000098
+        },
+        {
+          "epoch": 2,
+          "donor_objective": 8.119213104248047,
+          "diverse_hidden_views": 162179,
+          "matched_mask_consistency_groups": 31952,
+          "visible_views": 346468,
+          "distinct_mask_groups": 116113,
+          "seconds": 12.34780691099877
+        }
+      ],
+      "sha256": "49e88548407d0221fff87908655fdeff83b12987f5da1dd313b210557631a13b",
+      "parameters": 11666
+    },
+    "mean": {
+      "history": [
+        {
+          "epoch": 1,
+          "donor_objective": 8.137772560119629,
+          "diverse_hidden_views": 162179,
+          "matched_mask_consistency_groups": 31952,
+          "visible_views": 346468,
+          "distinct_mask_groups": 116113,
+          "seconds": 12.383909076001146
+        },
+        {
+          "epoch": 2,
+          "donor_objective": 8.063932418823242,
+          "diverse_hidden_views": 162179,
+          "matched_mask_consistency_groups": 31952,
+          "visible_views": 346468,
+          "distinct_mask_groups": 116113,
+          "seconds": 12.303162782001891
+        }
+      ],
+      "sha256": "9de8bc6303276d8e6dee24d3ef6dd6c80db11e6ec77fb92ee8e3c60d94c4409e",
+      "parameters": 11666
+    }
+  }
+}

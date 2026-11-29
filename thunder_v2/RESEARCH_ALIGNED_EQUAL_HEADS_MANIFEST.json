@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "complete": true,
+  "files": {
+    "development_60000_65000.npz": {
+      "rows": [
+        60000,
+        65000
+      ],
+      "sha256": "dd440cf9b5e7e23f44345f6580466151b75ce5b30df157c118f717eb31b8ef9d",
+      "score": {
+        "ndcg": 0.2543220454004609,
+        "recall": 0.20181908341797108,
+        "score": 0.2250489546016601
+      },
+      "mode": "labelled"
+    },
+    "validation.npz": {
+      "rows": [
+        0,
+        10000
+      ],
+      "sha256": "2eabea2b5b4a9000fe81ddf34e57cf83c1668c7c5bf3d233b87e0ab24cc69113",
+      "score": {
+        "ndcg": 0.25531247992787603,
+        "recall": 0.20564308351365687,
+        "score": 0.22780176570554186
+      },
+      "mode": "labelled"
+    },
+    "test.npz": {
+      "rows": [
+        0,
+        7000
+      ],
+      "sha256": "e94f3a13eb7114bc790081917d670d331a5b27cbd62aeb5a869605e3acb5c048",
+      "score": null,
+      "mode": "test"
+    },
+    "development_70000_80000.npz": {
+      "rows": [
+        70000,
+        80000
+      ],
+      "sha256": "1378aeee91b3c77c5a62c7b7854341cdc02ed7bd5c3172eceb467a642cc56957",
+      "score": {
+        "ndcg": 0.2523693662608768,
+        "recall": 0.2015502472715072,
+        "score": 0.2241150488202221
+      },
+      "mode": "labelled"
+    },
+    "reserve_65000_70000.npz": {
+      "rows": [
+        65000,
+        70000
+      ],
+      "sha256": "046ce74c49291f6be50c5799785672fd9e76beaed8b73086415198319ab4aa9b",
+      "score": {
+        "ndcg": 0.25216110419931476,
+        "recall": 0.20303238073946173,
+        "score": 0.22494552760290204
+      },
+      "mode": "labelled",
+      "selection_allowed": false
+    }
+  },
+  "metadata_count": 8249131,
+  "validation_score": 0.22780176570554186,
+  "test_sha256": "7359af73ca09655235e4ff7a7f8501c47b721ffe12f9795ec50a3c27a5d7b9bb",
+  "parent_manifest": "experiment_parallel/research_next/metadata_spectral_interest_heads/manifest.json",
+  "parent_manifest_sha256": "306c4a682bfcc527cff8c9d0016a5c3291e615c1540735aab1f4a105a2b24bc0",
+  "models": {
+    "/home/ubuntu/dz/experiment_parallel/research_next/bag_interest/results/weighted.ubj": "7aba5aa04237cdf440c2b93b7b21b7a867f32509b3385c495e3c8005f19da808",
+    "/home/ubuntu/dz/experiment_parallel/research_next/joined_interest/batch4/joined.ubj": "68acb539a7c1dcb369e84d4ed3b1a068df198d78b1c5b4f9958fbc3da5db3fd8",
+    "/home/ubuntu/dz/experiment_parallel/research_next/harmonic_tree/results/harmonic.ubj": "50595352d036af54b48788224b7edf87e8d4bb3d96fa4a907ce696d62333c991",
+    "/home/ubuntu/dz/experiment_parallel/research_next/harmonic_tree/results/ndcg_native.ubj": "d15b1367ca0c28f3171a0c429de14827b6b236c031016a560c0e372fa650393f",
+    "/home/ubuntu/dz/experiment_parallel/research_next/multiinterest/ablation/model.ubj": "d9d13b9e6e9e3a8c9966400ac9c57ca69c8e863ee2992d27a46387f59e0c9223",
+    "/home/ubuntu/dz/experiment_parallel/research_next/tabm_interest/results/mlp.pt": "cb9f397ff15b1f51d3f6fc25ca824a50a10bcc51f1b6832c84b34e2dbaea7e02",
+    "/home/ubuntu/dz/experiment_parallel/research_next/tabm_interest/results/tabm.pt": "49981e2b2dfa79bf72f691a751f61abcdf11b469d556e8210dfa69324df21f11",
+    "/home/ubuntu/dz/experiment_parallel/research_next/tabm_interest/results/training.json": "e61da6b4d2ca3de78ede98d2c872081d174da0698477777495158e031ee75f8c"
+  },
+  "recipe": "experiment_parallel/research_next/scenario_library/results/metrics.json",
+  "selected": "equal",
+  "sparse_actions": "exact frozen parent actions",
+  "attention_gate_fit_rows": [
+    60000,
+    62000
+  ],
+  "selection_rows": [
+    62000,
+    63500
+  ],
+  "confirmation_rows": [
+    63500,
+    65000
+  ],
+  "development_replay": {
+    "replaces_sha256": "b1e71654ef81e705a05987cbbaef6602565dbc76eb21226716be209270e54602",
+    "residual": "d53bdabe637e843b3d7e7cb1a13882187a96e116c0720d3e322b1944727e2917",
+    "spectral": "1dc3417cc1053dabfd5c673729f1e72b07aff1181376be4ff0ba688aa5e7c351",
+    "verified_half_metrics": [
+      {
+        "ndcg": 0.25059412171844136,
+        "recall": 0.1995488703031851,
+        "score": 0.22217728490653205
+      },
+      {
+        "ndcg": 0.2611604343290614,
+        "recall": 0.20935231940339694,
+        "score": 0.23240408354276587
+      }
+    ]
+  }
+}

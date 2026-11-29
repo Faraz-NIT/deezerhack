@@ -1,0 +1,26 @@
+{
+  "paper": "https://doi.org/10.1145/3705328.3748061",
+  "adaptation": "interest-guided seed modality filtering; no diffusion or full original architecture",
+  "training_donors": 32768,
+  "excluded_original_aliases": 110000,
+  "epochs": 4,
+  "loss": {
+    "static": [
+      3.2809152603149414,
+      2.863369941711426,
+      2.823026180267334,
+      2.7806711196899414
+    ],
+    "conditional": [
+      3.268484115600586,
+      2.85807466506958,
+      2.8194494247436523,
+      2.7776780128479004
+    ]
+  },
+  "catalog": 8249131,
+  "source_width": 120,
+  "query_dimension": 256,
+  "seconds": 65.50797328499903,
+  "control": "same initialization, examples, optimizer and gate; pooled playlist context zeroed"
+}

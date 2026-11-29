@@ -1,0 +1,45 @@
+{
+  "status": "duplicate_data_access_assumption_verified",
+  "proposed_additional_windows": [
+    [
+      10000,
+      60000
+    ],
+    [
+      80000,
+      110000
+    ]
+  ],
+  "original_all_mask_withheld_donors": 890000,
+  "already_deployed_sparse_complete_donors": 980000,
+  "already_deployed_sparse_excluded_windows": [
+    [
+      0,
+      10000
+    ],
+    [
+      70000,
+      80000
+    ]
+  ],
+  "raw_proposed_aliases": 80000,
+  "after_current_evaluation_alias_exclusions": 73700,
+  "after_all_new_remask_fit_and_evaluation_alias_exclusions": 65300,
+  "requested_currently_eligible_aliases_missing_from_the_deployed_sparse_index": 0,
+  "deployed_sparse_active_official_rows": 1017,
+  "exact_matching_official_sparse_rows_after_metadata_filter": 7000,
+  "official_r16_native_reference_matches_inherited_parent": true,
+  "deployed_anchor": {
+    "original_sparse_sha256": "b3b092e67841c34458bfb076b56dadbd84f6e459777f36cfc694f979f9a95e60",
+    "native_head_sha256": "61b68fe3a93f7e988f0f6f810d7c9ad739cacb2e674fce69c99145d285ea4dde",
+    "r16_official_ranks_sha256": "b20765ffec3b3d0e2d38bab1fe84706abed90e407c09d093bef4d6051c1180f4",
+    "expanded_recipe_sha256": "ace483b582a6d4bddb22758db58ea8954e44f081531828dcdbe049ee9209fd89",
+    "deployed_binary_sha256": "ec776841bf56b8080d1278952cebca7aa8f7c5639443a2ede2ef5f9f902412ef"
+  },
+  "source_roles": [
+    "cache_interest_width_heads.py fresh_neighbors: release excludes fixed and sparse calibration rows",
+    "near_duplicate_retrieval.cpp: indexed canonical overlap, ordered match and prefix slots, rarity and same-title gating",
+    "paired_taste_late_retrieval.py: late signal reranks cached predecessor dense head with inherited sparse branch"
+  ],
+  "decision": "This would reweight or shrink an existing donor pool; it does not provide new donor data. No experiment training was started."
+}

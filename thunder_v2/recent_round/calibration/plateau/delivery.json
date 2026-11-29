@@ -1,0 +1,190 @@
+{
+  "xenc_to_joint": {
+    "official_additions_by_rank_decile": [
+      899,
+      1402,
+      2209,
+      4141,
+      16300
+    ],
+    "official_changed_positions_by_rank_decile": [
+      39477,
+      54523,
+      59725,
+      62273,
+      64003
+    ],
+    "official_additions_per_query_by_scenario": [
+      6.739316239316239,
+      3.271260997067449,
+      2.8619718309859157,
+      3.224376731301939,
+      3.289142857142857,
+      3.095029239766082
+    ],
+    "fixed": {
+      "scenario_standardized_H_delta": 0.0030034847728056813,
+      "movement_standardized_H_delta": 0.002946956204801343,
+      "official_query_count_with_matching_fine_cell": 6994,
+      "official_query_count": 7000,
+      "expected_adds_by_decile_at_official_mix_and_size": [
+        955.0784511450158,
+        1664.911630135201,
+        2419.184200273504,
+        4461.114042605393,
+        16537.128740967983
+      ],
+      "official_over_expected_by_decile": [
+        0.9412839321442286,
+        0.8420867357903848,
+        0.9131177360327745,
+        0.9282434747132269,
+        0.9856608275425385
+      ],
+      "expected_changed_positions_by_decile_at_official_mix_and_size": [
+        39420.84655927485,
+        54241.23827786229,
+        59855.799624183426,
+        62386.71430589562,
+        64002.86950793153
+      ],
+      "local_additions_per_query_by_scenario": [
+        6.315789473684211,
+        3.308839190628328,
+        3.264069264069264,
+        3.17353579175705,
+        3.5467654716603243,
+        3.3986013986013988
+      ]
+    },
+    "reserve": {
+      "scenario_standardized_H_delta": 0.0022811723985400323,
+      "movement_standardized_H_delta": 0.0022714673667750818,
+      "official_query_count_with_matching_fine_cell": 6983,
+      "official_query_count": 7000,
+      "expected_adds_by_decile_at_official_mix_and_size": [
+        1021.7380231194632,
+        1633.1078168860479,
+        2433.856822516677,
+        4381.9090273109105,
+        16479.68974268861
+      ],
+      "official_over_expected_by_decile": [
+        0.8798732939929823,
+        0.8584858791952168,
+        0.9076129620952113,
+        0.9450219012285722,
+        0.9890962909196558
+      ],
+      "expected_changed_positions_by_decile_at_official_mix_and_size": [
+        40018.312500235086,
+        55015.264317713925,
+        60052.74430872244,
+        62498.78279565836,
+        63930.50420727064
+      ],
+      "local_additions_per_query_by_scenario": [
+        6.487410071942446,
+        3.407949790794979,
+        3.459537572254335,
+        3.152263374485597,
+        3.447937933850551,
+        3.321533923303835
+      ]
+    }
+  },
+  "equal_to_joint": {
+    "official_additions_by_rank_decile": [
+      0,
+      0,
+      1,
+      6,
+      2492
+    ],
+    "official_changed_positions_by_rank_decile": [
+      5425,
+      15265,
+      23910,
+      27260,
+      31102
+    ],
+    "official_additions_per_query_by_scenario": [
+      0.5270655270655271,
+      0.4032258064516129,
+      0.36619718309859156,
+      0.3365650969529086,
+      0.3345714285714286,
+      0.2631578947368421
+    ],
+    "fixed": {
+      "scenario_standardized_H_delta": 0.0001258074879774418,
+      "movement_standardized_H_delta": 0.00014886558283352946,
+      "official_query_count_with_matching_fine_cell": 6996,
+      "official_query_count": 7000,
+      "expected_adds_by_decile_at_official_mix_and_size": [
+        0.0,
+        0.0,
+        1.3727517088517225,
+        12.162161684428488,
+        2582.720502223829
+      ],
+      "official_over_expected_by_decile": [
+        0.0,
+        0.0,
+        0.7284638536975333,
+        0.4933333527116274,
+        0.9648740534851855
+      ],
+      "expected_changed_positions_by_decile_at_official_mix_and_size": [
+        5704.6668658187555,
+        15321.751781153302,
+        23833.556370478032,
+        27041.958566931433,
+        31093.06947924684
+      ],
+      "local_additions_per_query_by_scenario": [
+        0.5425837320574163,
+        0.4355697550585729,
+        0.3939393939393939,
+        0.34490238611713664,
+        0.3330662928099339,
+        0.32727272727272727
+      ]
+    },
+    "reserve": {
+      "scenario_standardized_H_delta": -2.844208585595087e-06,
+      "movement_standardized_H_delta": -1.74747637488315e-05,
+      "official_query_count_with_matching_fine_cell": 6988,
+      "official_query_count": 7000,
+      "expected_adds_by_decile_at_official_mix_and_size": [
+        0.0,
+        0.0,
+        1.4291547570436913,
+        10.187107946590478,
+        2506.016192928059
+      ],
+      "official_over_expected_by_decile": [
+        0.0,
+        0.0,
+        0.6997142857142857,
+        0.588979721375009,
+        0.9944069822981941
+      ],
+      "expected_changed_positions_by_decile_at_official_mix_and_size": [
+        5694.390425650321,
+        15389.676802900161,
+        24261.91193652606,
+        27103.657884269825,
+        31063.531899629863
+      ],
+      "local_additions_per_query_by_scenario": [
+        0.49460431654676257,
+        0.399581589958159,
+        0.38872832369942195,
+        0.3271604938271605,
+        0.33768885259289505,
+        0.29793510324483774
+      ]
+    }
+  }
+}

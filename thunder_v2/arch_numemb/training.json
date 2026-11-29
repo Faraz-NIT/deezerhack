@@ -1,0 +1,72 @@
+{
+  "fit": 24000,
+  "allowed_ranges": [
+    [
+      10000,
+      50000
+    ],
+    [
+      80000,
+      110000
+    ]
+  ],
+  "seed": 43187,
+  "width": 160,
+  "features": 91,
+  "positives": 353653,
+  "rows_sha256": "5fa844570be8224129003a6452f391328c95e2446b254e44019ece95b49501a1",
+  "batch": 64,
+  "epochs": 4,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0008,
+  "weight_decay": 0.02,
+  "loss": "listwise + 0.25 weighted BCE with frozen anchor",
+  "arms": {
+    "scalar": {
+      "parameters": 26977,
+      "loss": [
+        4.714536190032959,
+        4.696436882019043,
+        4.690014839172363,
+        4.68689489364624
+      ],
+      "sha256": "a0aa79b9f19f88f1db93b17e37a87235a461dce22e46e570b529ba942e959076",
+      "seconds": 5.232948616001522
+    },
+    "scalar_matched": {
+      "parameters": 97395,
+      "loss": [
+        4.7124342918396,
+        4.6947407722473145,
+        4.688801288604736,
+        4.684805393218994
+      ],
+      "sha256": "f3180989ff201a1e7cafdfc42e42fbe27769af3b2a36d14096613b467a6a7183",
+      "seconds": 4.163292012999591
+    },
+    "periodic_smooth": {
+      "parameters": 97229,
+      "loss": [
+        4.714298248291016,
+        4.6927571296691895,
+        4.682064533233643,
+        4.674837112426758
+      ],
+      "sha256": "c48a037cd026d88a42ab3d51d469e01c54a1167f6dbf08bfa907fba9d5cce514",
+      "seconds": 4.992320402001496
+    },
+    "periodic_fine": {
+      "parameters": 97229,
+      "loss": [
+        4.718111991882324,
+        4.691437244415283,
+        4.673660755157471,
+        4.652745246887207
+      ],
+      "sha256": "dfe63f802253390ee1dbaec5e2122aef6f5eed456da667994a81e4ddebad6dda",
+      "seconds": 4.8787083360002725
+    }
+  },
+  "paper": "https://arxiv.org/abs/2203.05556",
+  "peak_gpu_bytes": 862029824
+}

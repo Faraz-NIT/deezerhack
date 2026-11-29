@@ -1,0 +1,181 @@
+{
+  "counts": {
+    "original_playlists": 890000,
+    "extra_playlists": 80000,
+    "queried_titles": 11992,
+    "exact_groups": 11991,
+    "token_groups": 6788,
+    "old_counts": 62486813,
+    "expanded_counts": 66925120
+  },
+  "extra_holdout_slices": [
+    [
+      10000,
+      60000
+    ],
+    [
+      80000,
+      110000
+    ]
+  ],
+  "extra_ids_sha256": "ec733844e0aa09d616693d57760118f480288f8724abd0a5ca38e47149f2901b",
+  "leakage_overlap": 0,
+  "primary": "Official-scenario-weighted harmonic score. Choose sparse/all and probability margin on 62000:63500. Hold top 40 fixed. Old 890k uses identical learned scorer, gates and source functions.",
+  "sparse_scope": [
+    0,
+    1
+  ],
+  "all_scope": [
+    0,
+    1,
+    4,
+    5
+  ],
+  "shared_fit_rows": [
+    70000,
+    76000
+  ],
+  "note": "Local reports use historically evaluated playlists, all disjoint from both title counts and new admission fit except the dedicated 70-76k fit set.",
+  "fit_candidate_examples": 199988,
+  "lock": {
+    "selection": [
+      62000,
+      63500
+    ],
+    "selected": {
+      "scope": "all",
+      "gate": 0.075,
+      "score": 0.22244757897094586,
+      "recall": 0.19777542567082296,
+      "swaps": {
+        "correct_added": 9,
+        "correct_displaced": 6,
+        "slots": 75,
+        "playlists": 75
+      }
+    },
+    "trials": [
+      {
+        "scope": "sparse",
+        "gate": null,
+        "score": 0.22227250472498797,
+        "recall": 0.19754923913377626,
+        "swaps": {
+          "correct_added": 0,
+          "correct_displaced": 0,
+          "slots": 0,
+          "playlists": 0
+        }
+      },
+      {
+        "scope": "sparse",
+        "gate": 0.0,
+        "score": 0.222076493170881,
+        "recall": 0.1973196788690083,
+        "swaps": {
+          "correct_added": 12,
+          "correct_displaced": 21,
+          "slots": 223,
+          "playlists": 223
+        }
+      },
+      {
+        "scope": "sparse",
+        "gate": 0.015,
+        "score": 0.22221989490953015,
+        "recall": 0.197476946858671,
+        "swaps": {
+          "correct_added": 12,
+          "correct_displaced": 10,
+          "slots": 108,
+          "playlists": 108
+        }
+      },
+      {
+        "scope": "sparse",
+        "gate": 0.035,
+        "score": 0.22229046690563548,
+        "recall": 0.19755650515044001,
+        "swaps": {
+          "correct_added": 8,
+          "correct_displaced": 4,
+          "slots": 59,
+          "playlists": 59
+        }
+      },
+      {
+        "scope": "sparse",
+        "gate": 0.075,
+        "score": 0.2222962147995179,
+        "recall": 0.19756316612271912,
+        "swaps": {
+          "correct_added": 5,
+          "correct_displaced": 1,
+          "slots": 31,
+          "playlists": 31
+        }
+      },
+      {
+        "scope": "all",
+        "gate": null,
+        "score": 0.22227250472498797,
+        "recall": 0.19754923913377626,
+        "swaps": {
+          "correct_added": 0,
+          "correct_displaced": 0,
+          "slots": 0,
+          "playlists": 0
+        }
+      },
+      {
+        "scope": "all",
+        "gate": 0.0,
+        "score": 0.22187123852871984,
+        "recall": 0.19713012937568697,
+        "swaps": {
+          "correct_added": 35,
+          "correct_displaced": 60,
+          "slots": 621,
+          "playlists": 621
+        }
+      },
+      {
+        "scope": "all",
+        "gate": 0.015,
+        "score": 0.22208744731999264,
+        "recall": 0.19736082162746804,
+        "swaps": {
+          "correct_added": 29,
+          "correct_displaced": 41,
+          "slots": 357,
+          "playlists": 357
+        }
+      },
+      {
+        "scope": "all",
+        "gate": 0.035,
+        "score": 0.2223279253809959,
+        "recall": 0.19763140091487946,
+        "swaps": {
+          "correct_added": 18,
+          "correct_displaced": 18,
+          "slots": 190,
+          "playlists": 190
+        }
+      },
+      {
+        "scope": "all",
+        "gate": 0.075,
+        "score": 0.22244757897094586,
+        "recall": 0.19777542567082296,
+        "swaps": {
+          "correct_added": 9,
+          "correct_displaced": 6,
+          "slots": 75,
+          "playlists": 75
+        }
+      }
+    ],
+    "forced": "One replacement per eligible sparse-title playlist with a non-empty title source."
+  }
+}

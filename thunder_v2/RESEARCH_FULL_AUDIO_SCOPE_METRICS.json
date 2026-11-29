@@ -1,0 +1,33 @@
+{
+  "compact_ids": 1114610,
+  "audio_present": 1059544,
+  "missing_collab_and_audio": 282761,
+  "catalog_hash": "73c8fa8ba8cfd2b080e9c9afee24714d40550aaf38e379b0993795becf4e69e3",
+  "catalog_size": 8249131,
+  "panels": {
+    "development": {
+      "rows": 5000,
+      "genuine_cold_outside_seats": 137742,
+      "queries_with_cold_outsiders": 4503
+    },
+    "validation": {
+      "rows": 10000,
+      "genuine_cold_outside_seats": 274112,
+      "queries_with_cold_outsiders": 8955
+    },
+    "reserve": {
+      "rows": 5000,
+      "genuine_cold_outside_seats": 136176,
+      "queries_with_cold_outsiders": 4444
+    },
+    "test": {
+      "rows": 7000,
+      "genuine_cold_outside_seats": 192151,
+      "queries_with_cold_outsiders": 6298
+    }
+  },
+  "scope_change": {
+    "old_size": 985903,
+    "added_vs_old": 290364
+  }
+}

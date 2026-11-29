@@ -1,0 +1,989 @@
+{
+  "fit_groups": 5000,
+  "positive_candidate_exposures": 64914,
+  "fit_range": [
+    70000,
+    75000
+  ],
+  "query_offsets": "3-fold cross-fit by playlist, using only relevant candidates. Positive exposure weighting. Inverse denominators divided by predicted query expectation, then ratio capped at 12.",
+  "features": [
+    "scenario",
+    "seed_count",
+    "avg_seed_log_count",
+    "avg_seed_log_pop",
+    "seed_known_artists",
+    "seed_known_albums",
+    "near_weight",
+    "log_dense_1_to_50_span",
+    "relative_50_to_100_span",
+    "head_unique_artists",
+    "head_unique_albums",
+    "mean_seed_donor_length",
+    "mean_head_log_count",
+    "rank",
+    "score_50",
+    "previous_gap",
+    "r16_minus_r13",
+    "final_rank",
+    "near_recip_rank",
+    "log_count",
+    "log_pop",
+    "donor_mean_length",
+    "donor_position",
+    "donor_first_share",
+    "log_artist_count",
+    "log_album_count",
+    "seed_artist_match_share",
+    "seed_album_match_share",
+    "head_artist_match_share",
+    "head_album_match_share",
+    "seed_log_count_difference",
+    "seed_donor_length_difference",
+    "seed_last_artist_match",
+    "seed_last_album_match"
+  ],
+  "denominators": [
+    "hidden track count",
+    "ideal DCG at 50"
+  ],
+  "within_playlist_reference": "Subtract mean of predicted log utility across the first 120 dense R16 candidates. No true length at inference.",
+  "placebo": "Whole target pair permuted among queries with the same visible scenario and R16 score-span quartile.",
+  "model_sha256": {
+    "conditional": [
+      "fff6ee9325d3c3f5cfe72ab9730f4c23ce482a6a69cc03c49f743d005d349387",
+      "8d8047fc4437fb4d71932eecd5256ba97883221bd7548c625a39bbffaf68426e"
+    ],
+    "shuffled": [
+      "79c769c536ec4191a75b59ad89984fe6f399bbf303911509180c45fad71625d2",
+      "f34a0b60066b83af60484c7472ee686b002b2489b85f68f75803c0f4a08a371e"
+    ]
+  },
+  "selection": [
+    75000,
+    76000
+  ],
+  "independent": [
+    76000,
+    80000
+  ],
+  "development_checks": [
+    [
+      62000,
+      63500
+    ],
+    [
+      63500,
+      65000
+    ]
+  ],
+  "criterion": "Highest unweighted mean Recall@50, then challenge harmonic, then smaller correction. Zero includes parent.",
+  "log_ratio_weights": [
+    0.65,
+    0.35
+  ],
+  "candidate_depth": 120,
+  "development_provenance": "Some frozen ancestral features were developed on the broader 70\u201380k interval; splits are disjoint for the new challenger only.",
+  "selection_curve": {
+    "0.0": {
+      "parent": {
+        "challenge_h": 0.21730929526904802,
+        "challenge_ndcg": 0.24445078837938655,
+        "challenge_recall": 0.19559255608925463,
+        "plain_recall": 0.19456700563279616
+      },
+      "candidate": {
+        "challenge_h": 0.21730929526904802,
+        "challenge_ndcg": 0.24445078837938655,
+        "challenge_recall": 0.19559255608925463,
+        "plain_recall": 0.19456700563279616
+      },
+      "all": {
+        "rows": 1000,
+        "changed_memberships": 0,
+        "new_slots": 0,
+        "correct_added": 0,
+        "correct_displaced": 0,
+        "net_hits": 0,
+        "plain_recall_delta": 0.0
+      },
+      "long_over_50": {
+        "rows": 434,
+        "changed_memberships": 0,
+        "new_slots": 0,
+        "correct_added": 0,
+        "correct_displaced": 0,
+        "net_hits": 0,
+        "plain_recall_delta": 0.0
+      },
+      "short_at_most_10": {
+        "rows": 154,
+        "changed_memberships": 0,
+        "new_slots": 0,
+        "correct_added": 0,
+        "correct_displaced": 0,
+        "net_hits": 0,
+        "plain_recall_delta": 0.0
+      }
+    },
+    "0.005": {
+      "parent": {
+        "challenge_h": 0.21730929526904802,
+        "challenge_ndcg": 0.24445078837938655,
+        "challenge_recall": 0.19559255608925463,
+        "plain_recall": 0.19456700563279616
+      },
+      "candidate": {
+        "challenge_h": 0.2172869064674532,
+        "challenge_ndcg": 0.24443169537770895,
+        "challenge_recall": 0.19556850465337208,
+        "plain_recall": 0.19454848711427764
+      },
+      "all": {
+        "rows": 1000,
+        "changed_memberships": 15,
+        "new_slots": 15,
+        "correct_added": 2,
+        "correct_displaced": 2,
+        "net_hits": 0,
+        "plain_recall_delta": -1.8518518518518518e-05
+      },
+      "long_over_50": {
+        "rows": 434,
+        "changed_memberships": 6,
+        "new_slots": 6,
+        "correct_added": 2,
+        "correct_displaced": 1,
+        "net_hits": 1,
+        "plain_recall_delta": 4.266939750810718e-05
+      },
+      "short_at_most_10": {
+        "rows": 154,
+        "changed_memberships": 0,
+        "new_slots": 0,
+        "correct_added": 0,
+        "correct_displaced": 0,
+        "net_hits": 0,
+        "plain_recall_delta": 0.0
+      }
+    },
+    "0.0125": {
+      "parent": {
+        "challenge_h": 0.21730929526904802,
+        "challenge_ndcg": 0.24445078837938655,
+        "challenge_recall": 0.19559255608925463,
+        "plain_recall": 0.19456700563279616
+      },
+      "candidate": {
+        "challenge_h": 0.21727537983916068,
+        "challenge_ndcg": 0.24441944919425437,
+        "challenge_recall": 0.19555766896616367,
+        "plain_recall": 0.1945377908452114
+      },
+      "all": {
+        "rows": 1000,
+        "changed_memberships": 38,
+        "new_slots": 38,
+        "correct_added": 5,
+        "correct_displaced": 5,
+        "net_hits": 0,
+        "plain_recall_delta": -2.921478758476029e-05
+      },
+      "long_over_50": {
+        "rows": 434,
+        "changed_memberships": 16,
+        "new_slots": 16,
+        "correct_added": 4,
+        "correct_displaced": 3,
+        "net_hits": 1,
+        "plain_recall_delta": 3.7490299905258e-05
+      },
+      "short_at_most_10": {
+        "rows": 154,
+        "changed_memberships": 5,
+        "new_slots": 5,
+        "correct_added": 0,
+        "correct_displaced": 0,
+        "net_hits": 0,
+        "plain_recall_delta": 0.0
+      }
+    },
+    "0.025": {
+      "parent": {
+        "challenge_h": 0.21730929526904802,
+        "challenge_ndcg": 0.24445078837938655,
+        "challenge_recall": 0.19559255608925463,
+        "plain_recall": 0.19456700563279616
+      },
+      "candidate": {
+        "challenge_h": 0.21728980035793005,
+        "challenge_ndcg": 0.24435813988868574,
+        "challenge_recall": 0.19562030773790648,
+        "plain_recall": 0.19460817023251104
+      },
+      "all": {
+        "rows": 1000,
+        "changed_memberships": 72,
+        "new_slots": 75,
+        "correct_added": 6,
+        "correct_displaced": 7,
+        "net_hits": -1,
+        "plain_recall_delta": 4.116459971489475e-05
+      },
+      "long_over_50": {
+        "rows": 434,
+        "changed_memberships": 30,
+        "new_slots": 32,
+        "correct_added": 4,
+        "correct_displaced": 5,
+        "net_hits": -1,
+        "plain_recall_delta": -3.0759959772956146e-05
+      },
+      "short_at_most_10": {
+        "rows": 154,
+        "changed_memberships": 11,
+        "new_slots": 12,
+        "correct_added": 1,
+        "correct_displaced": 0,
+        "net_hits": 1,
+        "plain_recall_delta": 0.0006493506493506492
+      }
+    },
+    "0.05": {
+      "parent": {
+        "challenge_h": 0.21730929526904802,
+        "challenge_ndcg": 0.24445078837938655,
+        "challenge_recall": 0.19559255608925463,
+        "plain_recall": 0.19456700563279616
+      },
+      "candidate": {
+        "challenge_h": 0.21728032780122733,
+        "challenge_ndcg": 0.24434490601961406,
+        "challenge_recall": 0.1956134341640975,
+        "plain_recall": 0.19460121349813056
+      },
+      "all": {
+        "rows": 1000,
+        "changed_memberships": 149,
+        "new_slots": 155,
+        "correct_added": 11,
+        "correct_displaced": 12,
+        "net_hits": -1,
+        "plain_recall_delta": 3.420786533438816e-05
+      },
+      "long_over_50": {
+        "rows": 434,
+        "changed_memberships": 60,
+        "new_slots": 64,
+        "correct_added": 8,
+        "correct_displaced": 9,
+        "net_hits": -1,
+        "plain_recall_delta": -4.429563557538812e-05
+      },
+      "short_at_most_10": {
+        "rows": 154,
+        "changed_memberships": 27,
+        "new_slots": 28,
+        "correct_added": 1,
+        "correct_displaced": 0,
+        "net_hits": 1,
+        "plain_recall_delta": 0.0006493506493506492
+      }
+    }
+  },
+  "selected": 0.025,
+  "diagnostic": 0.025,
+  "qualified": false,
+  "panels": {
+    "selection": {
+      "conditional": {
+        "parent": {
+          "challenge_h": 0.21730929526904802,
+          "challenge_ndcg": 0.24445078837938655,
+          "challenge_recall": 0.19559255608925463,
+          "plain_recall": 0.19456700563279616
+        },
+        "candidate": {
+          "challenge_h": 0.21728980035793005,
+          "challenge_ndcg": 0.24435813988868574,
+          "challenge_recall": 0.19562030773790648,
+          "plain_recall": 0.19460817023251104
+        },
+        "all": {
+          "rows": 1000,
+          "changed_memberships": 72,
+          "new_slots": 75,
+          "correct_added": 6,
+          "correct_displaced": 7,
+          "net_hits": -1,
+          "plain_recall_delta": 4.116459971489475e-05
+        },
+        "long_over_50": {
+          "rows": 434,
+          "changed_memberships": 30,
+          "new_slots": 32,
+          "correct_added": 4,
+          "correct_displaced": 5,
+          "net_hits": -1,
+          "plain_recall_delta": -3.0759959772956146e-05
+        },
+        "short_at_most_10": {
+          "rows": 154,
+          "changed_memberships": 11,
+          "new_slots": 12,
+          "correct_added": 1,
+          "correct_displaced": 0,
+          "net_hits": 1,
+          "plain_recall_delta": 0.0006493506493506492
+        },
+        "paired_to_parent_95": {
+          "challenge_h": [
+            -0.00019892888940533024,
+            0.0001918035923738181
+          ],
+          "plain_recall": [
+            -0.00014201306245158958,
+            0.0003059702641784447
+          ]
+        }
+      },
+      "shuffled": {
+        "parent": {
+          "challenge_h": 0.21730929526904802,
+          "challenge_ndcg": 0.24445078837938655,
+          "challenge_recall": 0.19559255608925463,
+          "plain_recall": 0.19456700563279616
+        },
+        "candidate": {
+          "challenge_h": 0.21732708714786167,
+          "challenge_ndcg": 0.24447633131348467,
+          "challenge_recall": 0.1956050304439827,
+          "plain_recall": 0.19458016242136278
+        },
+        "all": {
+          "rows": 1000,
+          "changed_memberships": 5,
+          "new_slots": 5,
+          "correct_added": 2,
+          "correct_displaced": 0,
+          "net_hits": 2,
+          "plain_recall_delta": 1.3156788566624638e-05
+        },
+        "long_over_50": {
+          "rows": 434,
+          "changed_memberships": 2,
+          "new_slots": 2,
+          "correct_added": 2,
+          "correct_displaced": 0,
+          "net_hits": 2,
+          "plain_recall_delta": 3.0315181029089028e-05
+        },
+        "short_at_most_10": {
+          "rows": 154,
+          "changed_memberships": 1,
+          "new_slots": 1,
+          "correct_added": 0,
+          "correct_displaced": 0,
+          "net_hits": 0,
+          "plain_recall_delta": 0.0
+        },
+        "paired_to_parent_95": {
+          "challenge_h": [
+            -8.854836329397209e-07,
+            4.9642514473114525e-05
+          ],
+          "plain_recall": [
+            0.0,
+            3.62589323245045e-05
+          ]
+        }
+      },
+      "paired_vs_placebo_95": {
+        "challenge_h": [
+          -0.00021548095255156732,
+          0.0001739617681081981
+        ],
+        "plain_recall": [
+          -0.00015503024818097342,
+          0.00029514686738585713
+        ]
+      },
+      "ranks_sha256": "e65a08b163d2eb5dd69ce4acf1564d9947f45963915739b0f0264b72bb145d93"
+    },
+    "independent": {
+      "conditional": {
+        "parent": {
+          "challenge_h": 0.22703764706803775,
+          "challenge_ndcg": 0.25606773646018394,
+          "challenge_recall": 0.20391953604750152,
+          "plain_recall": 0.20075002422944938
+        },
+        "candidate": {
+          "challenge_h": 0.2271141257293489,
+          "challenge_ndcg": 0.2560288923983885,
+          "challenge_recall": 0.2040676330500608,
+          "plain_recall": 0.20089852753912152
+        },
+        "all": {
+          "rows": 4000,
+          "changed_memberships": 320,
+          "new_slots": 326,
+          "correct_added": 21,
+          "correct_displaced": 12,
+          "net_hits": 9,
+          "plain_recall_delta": 0.00014850330967214413
+        },
+        "long_over_50": {
+          "rows": 1751,
+          "changed_memberships": 115,
+          "new_slots": 118,
+          "correct_added": 16,
+          "correct_displaced": 7,
+          "net_hits": 9,
+          "plain_recall_delta": 5.021059471392853e-05
+        },
+        "short_at_most_10": {
+          "rows": 666,
+          "changed_memberships": 64,
+          "new_slots": 67,
+          "correct_added": 2,
+          "correct_displaced": 0,
+          "net_hits": 2,
+          "plain_recall_delta": 0.000875875875875876
+        },
+        "paired_to_parent_95": {
+          "challenge_h": [
+            -7.063023828428188e-05,
+            0.0002619141930237765
+          ],
+          "plain_recall": [
+            -2.9560276082142565e-05,
+            0.00039088312219771046
+          ]
+        }
+      },
+      "shuffled": {
+        "parent": {
+          "challenge_h": 0.22703764706803775,
+          "challenge_ndcg": 0.25606773646018394,
+          "challenge_recall": 0.20391953604750152,
+          "plain_recall": 0.20075002422944938
+        },
+        "candidate": {
+          "challenge_h": 0.22704904706268653,
+          "challenge_ndcg": 0.2560740477470968,
+          "challenge_recall": 0.20393392695742812,
+          "plain_recall": 0.20076403141031227
+        },
+        "all": {
+          "rows": 4000,
+          "changed_memberships": 23,
+          "new_slots": 24,
+          "correct_added": 3,
+          "correct_displaced": 2,
+          "net_hits": 1,
+          "plain_recall_delta": 1.400718086290708e-05
+        },
+        "long_over_50": {
+          "rows": 1751,
+          "changed_memberships": 10,
+          "new_slots": 10,
+          "correct_added": 2,
+          "correct_displaced": 2,
+          "net_hits": 0,
+          "plain_recall_delta": 2.7022723933337543e-07
+        },
+        "short_at_most_10": {
+          "rows": 666,
+          "changed_memberships": 4,
+          "new_slots": 5,
+          "correct_added": 0,
+          "correct_displaced": 0,
+          "net_hits": 0,
+          "plain_recall_delta": 0.0
+        },
+        "paired_to_parent_95": {
+          "challenge_h": [
+            -1.0683786204700868e-05,
+            4.27461922016585e-05
+          ],
+          "plain_recall": [
+            -9.052558464476418e-06,
+            5.000134231229192e-05
+          ]
+        }
+      },
+      "paired_vs_placebo_95": {
+        "challenge_h": [
+          -8.374497984994511e-05,
+          0.00024967587082921764
+        ],
+        "plain_recall": [
+          -4.470266672305934e-05,
+          0.00038300694302064033
+        ]
+      },
+      "ranks_sha256": "874dacd2de85aeddf0ff5d95bab5a12a3e2626ec7b37b96bda7ce20187a01cb5"
+    },
+    "early_development": {
+      "conditional": {
+        "parent": {
+          "challenge_h": 0.22227250472498797,
+          "challenge_ndcg": 0.2507449966367018,
+          "challenge_recall": 0.199606832435334,
+          "plain_recall": 0.19754923913377603
+        },
+        "candidate": {
+          "challenge_h": 0.2222010840857062,
+          "challenge_ndcg": 0.25065719415163334,
+          "challenge_recall": 0.19954727858819898,
+          "plain_recall": 0.19750061425626889
+        },
+        "all": {
+          "rows": 1500,
+          "changed_memberships": 109,
+          "new_slots": 112,
+          "correct_added": 9,
+          "correct_displaced": 10,
+          "net_hits": -1,
+          "plain_recall_delta": -4.862487750712652e-05
+        },
+        "long_over_50": {
+          "rows": 676,
+          "changed_memberships": 44,
+          "new_slots": 46,
+          "correct_added": 6,
+          "correct_displaced": 8,
+          "net_hits": -2,
+          "plain_recall_delta": -1.102177444392477e-05
+        },
+        "short_at_most_10": {
+          "rows": 253,
+          "changed_memberships": 23,
+          "new_slots": 23,
+          "correct_added": 0,
+          "correct_displaced": 0,
+          "net_hits": 0,
+          "plain_recall_delta": 0.0
+        },
+        "paired_to_parent_95": {
+          "challenge_h": [
+            -0.00025665010396341283,
+            7.084797374794435e-05
+          ],
+          "plain_recall": [
+            -0.0002213450303262414,
+            0.00010821001087140125
+          ]
+        }
+      },
+      "shuffled": {
+        "parent": {
+          "challenge_h": 0.22227250472498797,
+          "challenge_ndcg": 0.2507449966367018,
+          "challenge_recall": 0.199606832435334,
+          "plain_recall": 0.19754923913377603
+        },
+        "candidate": {
+          "challenge_h": 0.22227280435000893,
+          "challenge_ndcg": 0.25074816465612826,
+          "challenge_recall": 0.19960530815328326,
+          "plain_recall": 0.19754728429724083
+        },
+        "all": {
+          "rows": 1500,
+          "changed_memberships": 9,
+          "new_slots": 10,
+          "correct_added": 2,
+          "correct_displaced": 2,
+          "net_hits": 0,
+          "plain_recall_delta": -1.954836535220735e-06
+        },
+        "long_over_50": {
+          "rows": 676,
+          "changed_memberships": 6,
+          "new_slots": 7,
+          "correct_added": 2,
+          "correct_displaced": 2,
+          "net_hits": 0,
+          "plain_recall_delta": -4.33765503377382e-06
+        },
+        "short_at_most_10": {
+          "rows": 253,
+          "changed_memberships": 1,
+          "new_slots": 1,
+          "correct_added": 0,
+          "correct_displaced": 0,
+          "net_hits": 0,
+          "plain_recall_delta": 0.0
+        },
+        "paired_to_parent_95": {
+          "challenge_h": [
+            -2.1099018982340123e-05,
+            2.1489263544089557e-05
+          ],
+          "plain_recall": [
+            -2.3255813953460686e-05,
+            1.7391304347830205e-05
+          ]
+        }
+      },
+      "paired_vs_placebo_95": {
+        "challenge_h": [
+          -0.0002442459539081967,
+          7.305155424203249e-05
+        ],
+        "plain_recall": [
+          -0.00021911949186343357,
+          0.00011174864458153501
+        ]
+      },
+      "ranks_sha256": "501883704298f76dec98f53062297e570ee6d2c09f6e8923fe3d2d93dbd0ef4f"
+    },
+    "confirmation": {
+      "conditional": {
+        "parent": {
+          "challenge_h": 0.2325191319606176,
+          "challenge_ndcg": 0.2612949386296183,
+          "challenge_recall": 0.20945260182413494,
+          "plain_recall": 0.2050257719734011
+        },
+        "candidate": {
+          "challenge_h": 0.2324254308192905,
+          "challenge_ndcg": 0.26112295920618234,
+          "challenge_recall": 0.209411062669661,
+          "plain_recall": 0.20498357601124734
+        },
+        "all": {
+          "rows": 1500,
+          "changed_memberships": 128,
+          "new_slots": 131,
+          "correct_added": 7,
+          "correct_displaced": 14,
+          "net_hits": -7,
+          "plain_recall_delta": -4.219596215379861e-05
+        },
+        "long_over_50": {
+          "rows": 661,
+          "changed_memberships": 44,
+          "new_slots": 44,
+          "correct_added": 4,
+          "correct_displaced": 9,
+          "net_hits": -5,
+          "plain_recall_delta": -5.5464290319177305e-05
+        },
+        "short_at_most_10": {
+          "rows": 254,
+          "changed_memberships": 18,
+          "new_slots": 20,
+          "correct_added": 0,
+          "correct_displaced": 0,
+          "net_hits": 0,
+          "plain_recall_delta": 0.0
+        },
+        "paired_to_parent_95": {
+          "challenge_h": [
+            -0.0002515088547418852,
+            6.330696944916516e-05
+          ],
+          "plain_recall": [
+            -0.00018508149476914037,
+            0.00012118231056546861
+          ]
+        }
+      },
+      "shuffled": {
+        "parent": {
+          "challenge_h": 0.2325191319606176,
+          "challenge_ndcg": 0.2612949386296183,
+          "challenge_recall": 0.20945260182413494,
+          "plain_recall": 0.2050257719734011
+        },
+        "candidate": {
+          "challenge_h": 0.23250578173239816,
+          "challenge_ndcg": 0.26128660277463694,
+          "challenge_recall": 0.2094362925520117,
+          "plain_recall": 0.2050102680974321
+        },
+        "all": {
+          "rows": 1500,
+          "changed_memberships": 7,
+          "new_slots": 8,
+          "correct_added": 2,
+          "correct_displaced": 3,
+          "net_hits": -1,
+          "plain_recall_delta": -1.5503875968992238e-05
+        },
+        "long_over_50": {
+          "rows": 661,
+          "changed_memberships": 3,
+          "new_slots": 4,
+          "correct_added": 2,
+          "correct_displaced": 2,
+          "net_hits": 0,
+          "plain_recall_delta": 0.0
+        },
+        "short_at_most_10": {
+          "rows": 254,
+          "changed_memberships": 0,
+          "new_slots": 0,
+          "correct_added": 0,
+          "correct_displaced": 0,
+          "net_hits": 0,
+          "plain_recall_delta": 0.0
+        },
+        "paired_to_parent_95": {
+          "challenge_h": [
+            -4.302086621904011e-05,
+            2.496919126418473e-06
+          ],
+          "plain_recall": [
+            -4.6511627906975495e-05,
+            0.0
+          ]
+        }
+      },
+      "paired_vs_placebo_95": {
+        "challenge_h": [
+          -0.00024450548141275174,
+          7.524907468030155e-05
+        ],
+        "plain_recall": [
+          -0.0001711179948671822,
+          0.00012614309560246553
+        ]
+      },
+      "ranks_sha256": "e431473a4d13ce5d4ce45b0283da6077bb0d14be107057a9fac4850224343564"
+    },
+    "fixed": {
+      "conditional": {
+        "parent": {
+          "challenge_h": 0.227868153103115,
+          "challenge_ndcg": 0.25538944473387776,
+          "challenge_recall": 0.2057013524524984,
+          "plain_recall": 0.20302197557829413
+        },
+        "candidate": {
+          "challenge_h": 0.22778978428574453,
+          "challenge_ndcg": 0.25531001785942425,
+          "challenge_recall": 0.2056251536018711,
+          "plain_recall": 0.20294829054998367
+        },
+        "all": {
+          "rows": 10000,
+          "changed_memberships": 770,
+          "new_slots": 778,
+          "correct_added": 50,
+          "correct_displaced": 68,
+          "net_hits": -18,
+          "plain_recall_delta": -7.368502831044738e-05
+        },
+        "long_over_50": {
+          "rows": 4356,
+          "changed_memberships": 314,
+          "new_slots": 318,
+          "correct_added": 32,
+          "correct_displaced": 49,
+          "net_hits": -17,
+          "plain_recall_delta": -4.07591857256625e-05
+        },
+        "short_at_most_10": {
+          "rows": 1674,
+          "changed_memberships": 135,
+          "new_slots": 136,
+          "correct_added": 0,
+          "correct_displaced": 4,
+          "net_hits": -4,
+          "plain_recall_delta": -0.0003833134209478296
+        },
+        "paired_to_parent_95": {
+          "challenge_h": [
+            -0.00014876314276154323,
+            -1.6870472051167685e-05
+          ],
+          "plain_recall": [
+            -0.00016079421159300307,
+            5.859743436122083e-06
+          ]
+        }
+      },
+      "shuffled": {
+        "parent": {
+          "challenge_h": 0.227868153103115,
+          "challenge_ndcg": 0.25538944473387776,
+          "challenge_recall": 0.2057013524524984,
+          "plain_recall": 0.20302197557829413
+        },
+        "candidate": {
+          "challenge_h": 0.2278620300165081,
+          "challenge_ndcg": 0.25538266324492176,
+          "challenge_recall": 0.20569577238381503,
+          "plain_recall": 0.2030165502850066
+        },
+        "all": {
+          "rows": 10000,
+          "changed_memberships": 50,
+          "new_slots": 51,
+          "correct_added": 6,
+          "correct_displaced": 11,
+          "net_hits": -5,
+          "plain_recall_delta": -5.425293287537507e-06
+        },
+        "long_over_50": {
+          "rows": 4356,
+          "changed_memberships": 22,
+          "new_slots": 23,
+          "correct_added": 5,
+          "correct_displaced": 9,
+          "net_hits": -4,
+          "plain_recall_delta": -6.99869355113668e-06
+        },
+        "short_at_most_10": {
+          "rows": 1674,
+          "changed_memberships": 8,
+          "new_slots": 8,
+          "correct_added": 0,
+          "correct_displaced": 0,
+          "net_hits": 0,
+          "plain_recall_delta": 0.0
+        },
+        "paired_to_parent_95": {
+          "challenge_h": [
+            -1.5386781810196316e-05,
+            3.896086102713605e-06
+          ],
+          "plain_recall": [
+            -1.5209635389007437e-05,
+            5.107446322242384e-06
+          ]
+        }
+      },
+      "paired_vs_placebo_95": {
+        "challenge_h": [
+          -0.00014244959829080585,
+          -1.2083219609600188e-05
+        ],
+        "plain_recall": [
+          -0.00015092164887342134,
+          1.2270338478100734e-05
+        ]
+      },
+      "ranks_sha256": "47832f8bda6b57cf7945a08e9bfbc21bbfb6052e37738af737a48ed9a9ab7c8e"
+    },
+    "reserve": {
+      "conditional": {
+        "parent": {
+          "challenge_h": 0.2250183720630882,
+          "challenge_ndcg": 0.25225959348185084,
+          "challenge_recall": 0.20308721848545097,
+          "plain_recall": 0.19854467145484359
+        },
+        "candidate": {
+          "challenge_h": 0.2250092359328799,
+          "challenge_ndcg": 0.25222790284630886,
+          "challenge_recall": 0.20309287657098868,
+          "plain_recall": 0.19854667772414436
+        },
+        "all": {
+          "rows": 5000,
+          "changed_memberships": 390,
+          "new_slots": 398,
+          "correct_added": 31,
+          "correct_displaced": 31,
+          "net_hits": 0,
+          "plain_recall_delta": 2.006269300788405e-06
+        },
+        "long_over_50": {
+          "rows": 2116,
+          "changed_memberships": 162,
+          "new_slots": 167,
+          "correct_added": 19,
+          "correct_displaced": 22,
+          "net_hits": -3,
+          "plain_recall_delta": -1.8609543561830628e-05
+        },
+        "short_at_most_10": {
+          "rows": 826,
+          "changed_memberships": 59,
+          "new_slots": 59,
+          "correct_added": 0,
+          "correct_displaced": 1,
+          "net_hits": -1,
+          "plain_recall_delta": -0.00017295053614666204
+        },
+        "paired_to_parent_95": {
+          "challenge_h": [
+            -9.488498299424081e-05,
+            7.223130838803282e-05
+          ],
+          "plain_recall": [
+            -9.381100138819986e-05,
+            9.028524539933594e-05
+          ]
+        }
+      },
+      "shuffled": {
+        "parent": {
+          "challenge_h": 0.2250183720630882,
+          "challenge_ndcg": 0.25225959348185084,
+          "challenge_recall": 0.20308721848545097,
+          "plain_recall": 0.19854467145484359
+        },
+        "candidate": {
+          "challenge_h": 0.22499138258912496,
+          "challenge_ndcg": 0.25224426208894324,
+          "challenge_recall": 0.20305318671583486,
+          "plain_recall": 0.19851258764467733
+        },
+        "all": {
+          "rows": 5000,
+          "changed_memberships": 26,
+          "new_slots": 27,
+          "correct_added": 3,
+          "correct_displaced": 4,
+          "net_hits": -1,
+          "plain_recall_delta": -3.2083810166279174e-05
+        },
+        "long_over_50": {
+          "rows": 2116,
+          "changed_memberships": 10,
+          "new_slots": 11,
+          "correct_added": 2,
+          "correct_displaced": 2,
+          "net_hits": 0,
+          "plain_recall_delta": -3.0485807481767046e-06
+        },
+        "short_at_most_10": {
+          "rows": 826,
+          "changed_memberships": 4,
+          "new_slots": 4,
+          "correct_added": 0,
+          "correct_displaced": 1,
+          "net_hits": -1,
+          "plain_recall_delta": -0.00017295053614666204
+        },
+        "paired_to_parent_95": {
+          "challenge_h": [
+            -8.445852760992147e-05,
+            5.927077724441481e-06
+          ],
+          "plain_recall": [
+            -0.0001084082653721119,
+            9.293644770509008e-06
+          ]
+        }
+      },
+      "paired_vs_placebo_95": {
+        "challenge_h": [
+          -5.1544886539345997e-05,
+          8.843882010872089e-05
+        ],
+        "plain_recall": [
+          -3.937014573490438e-05,
+          0.00010914040011816561
+        ]
+      },
+      "ranks_sha256": "f18f527a1d603b69823916e746fc11301b0371b2394a468f86a5f8fb34a914d3"
+    }
+  },
+  "seconds": 28.4060448740056
+}

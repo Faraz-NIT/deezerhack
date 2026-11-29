@@ -1,0 +1,107 @@
+{
+  "publication": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/d5753be6f71fbfefaf47aa27ec41279c-Abstract-Conference.html",
+  "item_covariance": "equal weight per positive train-frequency stratum",
+  "support": [
+    {
+      "start_inclusive": 1,
+      "stop_exclusive": 3,
+      "catalog_tracks": 5452474,
+      "sampled_tracks": 12000
+    },
+    {
+      "start_inclusive": 3,
+      "stop_exclusive": 10,
+      "catalog_tracks": 1537083,
+      "sampled_tracks": 12000
+    },
+    {
+      "start_inclusive": 10,
+      "stop_exclusive": 30,
+      "catalog_tracks": 469525,
+      "sampled_tracks": 12000
+    },
+    {
+      "start_inclusive": 30,
+      "stop_exclusive": 100,
+      "catalog_tracks": 177477,
+      "sampled_tracks": 12000
+    },
+    {
+      "start_inclusive": 100,
+      "stop_exclusive": 300,
+      "catalog_tracks": 52496,
+      "sampled_tracks": 12000
+    },
+    {
+      "start_inclusive": 300,
+      "stop_exclusive": 1000,
+      "catalog_tracks": 17514,
+      "sampled_tracks": 12000
+    },
+    {
+      "start_inclusive": 1000,
+      "stop_exclusive": null,
+      "catalog_tracks": 5216,
+      "sampled_tracks": 5216
+    }
+  ],
+  "query_fit_windows": [
+    [
+      10000,
+      50000
+    ],
+    [
+      80000,
+      110000
+    ]
+  ],
+  "query_fit_count": 16384,
+  "rank": 6,
+  "max_coefficient": 0.72,
+  "target_score_rms": 0.7102720064915203,
+  "unmatched_rms": {
+    "frequency_axes": 0.9864888979048894,
+    "partial_whitening": 4.033553635329422,
+    "random_axes": 2.200121043670825
+  },
+  "matched_scores": {
+    "frequency_axes": {
+      "rms": 0.7102720064915202,
+      "weight": [
+        0.72,
+        0.72,
+        0.72,
+        0.72,
+        0.72,
+        0.72
+      ],
+      "stratum_mean_energy": 0.3946415168467456
+    },
+    "partial_whitening": {
+      "rms": 0.7102720064915202,
+      "weight": [
+        0.17609087933536605,
+        0.17588576472481302,
+        0.1750663323700071,
+        0.17237110440952444,
+        0.17057738201541262,
+        0.17003787395687442
+      ],
+      "stratum_mean_energy": 0.9553897451407466
+    },
+    "random_axes": {
+      "rms": 0.7102720064915203,
+      "weight": [
+        0.3228331498100015,
+        0.3224571065075499,
+        0.32095481445723645,
+        0.3160135651703755,
+        0.312725075428252,
+        0.3117359777160754
+      ],
+      "stratum_mean_energy": 0.23498647165929296
+    }
+  },
+  "variance_explained_by_top_axes": 0.30118032869748484,
+  "eligible_catalog": 8249131
+}

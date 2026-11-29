@@ -1,0 +1,93 @@
+{
+  "files": {
+    "submission_val0.22492409_xenc3stack.csv": {
+      "sha256": "174a934f0e3674a6a6187dffd008ff6ec5de3ddbccda9b8bbaaa22a5f5e5fccd",
+      "predictions": 350000
+    },
+    "submission_val0.22707998_cross_attention_wider.csv": {
+      "sha256": "29733697faf7e5f8bfb3d3bec30a2e03d1f7ab54b52c9c2e765e1c8a7a702ed2",
+      "predictions": 350000
+    },
+    "submission_val0.22780177_equal.csv": {
+      "sha256": "7359af73ca09655235e4ff7a7f8501c47b721ffe12f9795ec50a3c27a5d7b9bb",
+      "predictions": 350000
+    },
+    "submission_experimental_val0.22792757_joint_tower.csv": {
+      "sha256": "55602238284521572084318a345d545b78882a56b571dcb6f1811f9bdf551e36",
+      "predictions": 350000
+    }
+  },
+  "total_playlists": 7000,
+  "pairs": {
+    "xenc3stack vs cross_attention_wider": {
+      "common_tracks": 321781,
+      "changed_membership_slots": 28219,
+      "changed_membership_playlists": 6888,
+      "same_rank_positions": 60460,
+      "order_identical_playlists": 0,
+      "same_first_prediction": 5747,
+      "mean_common": 45.968714285714285,
+      "median_common": 47.0
+    },
+    "xenc3stack vs equal": {
+      "common_tracks": 325207,
+      "changed_membership_slots": 24793,
+      "changed_membership_playlists": 6685,
+      "same_rank_positions": 70494,
+      "order_identical_playlists": 0,
+      "same_first_prediction": 5356,
+      "mean_common": 46.45814285714286,
+      "median_common": 48.0
+    },
+    "xenc3stack vs joint_tower": {
+      "common_tracks": 325049,
+      "changed_membership_slots": 24951,
+      "changed_membership_playlists": 6702,
+      "same_rank_positions": 69999,
+      "order_identical_playlists": 0,
+      "same_first_prediction": 5343,
+      "mean_common": 46.43557142857143,
+      "median_common": 48.0
+    },
+    "cross_attention_wider vs equal": {
+      "common_tracks": 331238,
+      "changed_membership_slots": 18762,
+      "changed_membership_playlists": 6463,
+      "same_rank_positions": 87775,
+      "order_identical_playlists": 0,
+      "same_first_prediction": 5774,
+      "mean_common": 47.319714285714284,
+      "median_common": 48.0
+    },
+    "cross_attention_wider vs joint_tower": {
+      "common_tracks": 330992,
+      "changed_membership_slots": 19008,
+      "changed_membership_playlists": 6504,
+      "same_rank_positions": 87168,
+      "order_identical_playlists": 0,
+      "same_first_prediction": 5770,
+      "mean_common": 47.284571428571425,
+      "median_common": 48.0
+    },
+    "equal vs joint_tower": {
+      "common_tracks": 347501,
+      "changed_membership_slots": 2499,
+      "changed_membership_playlists": 2287,
+      "same_rank_positions": 247038,
+      "order_identical_playlists": 10,
+      "same_first_prediction": 6918,
+      "mean_common": 49.643,
+      "median_common": 50.0
+    }
+  },
+  "across_four": {
+    "in_all_four_membership_slots": 313488,
+    "mean_common": 44.784,
+    "same_set_on_all_four_playlists": 44,
+    "unchanged_rank_positions_all_four": 31288,
+    "identical_ordered_slates_all_four": 0,
+    "same_top1_all_four": 4984,
+    "union_playlist_track_pairs": 386812
+  },
+  "scope": "All 7,000 test playlists, aligned by playlist ID and rank. Public evaluation subset identities and hidden targets unavailable."
+}

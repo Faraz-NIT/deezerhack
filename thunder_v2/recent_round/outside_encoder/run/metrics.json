@@ -1,0 +1,277 @@
+{
+  "select": {
+    "parent": {
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "real_locked": {
+      "harmonic": 0.2222910059362384,
+      "ndcg": 0.25075498010042796,
+      "recall": 0.19963034714763628,
+      "gained": 3,
+      "displaced": 2,
+      "slots": 119
+    },
+    "missing_locked": {
+      "harmonic": 0.22227883677809676,
+      "ndcg": 0.25074531624306995,
+      "recall": 0.19961684312343708,
+      "gained": 2,
+      "displaced": 2,
+      "slots": 116
+    },
+    "missing_matched": {
+      "harmonic": 0.22227883677809676,
+      "ndcg": 0.25074531624306995,
+      "recall": 0.19961684312343708,
+      "gained": 2,
+      "displaced": 2,
+      "slots": 116
+    },
+    "real_active": {
+      "harmonic": 0.22212501010022626,
+      "ndcg": 0.2505979988904609,
+      "recall": 0.19946209205497656,
+      "gained": 8,
+      "displaced": 21,
+      "slots": 355
+    },
+    "missing_active": {
+      "harmonic": 0.22205757214946295,
+      "ndcg": 0.2505455714479826,
+      "recall": 0.19938655108665349,
+      "gained": 6,
+      "displaced": 24,
+      "slots": 353
+    },
+    "genuine_outside_600": {
+      "proposals": 44229,
+      "playlists": 1135,
+      "positives": 214
+    }
+  },
+  "confirmation": {
+    "parent": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "real_locked": {
+      "harmonic": 0.23253067330038574,
+      "ndcg": 0.26130435217040504,
+      "recall": 0.20946528328454453,
+      "gained": 2,
+      "displaced": 1,
+      "slots": 55
+    },
+    "missing_locked": {
+      "harmonic": 0.2325191103767521,
+      "ndcg": 0.26129506374347344,
+      "recall": 0.20945248640400568,
+      "gained": 1,
+      "displaced": 1,
+      "slots": 55
+    },
+    "missing_matched": {
+      "harmonic": 0.2325191103767521,
+      "ndcg": 0.26129506374347344,
+      "recall": 0.20945248640400568,
+      "gained": 1,
+      "displaced": 1,
+      "slots": 55
+    },
+    "real_active": {
+      "harmonic": 0.23245039510966448,
+      "ndcg": 0.2612282543133889,
+      "recall": 0.20938389950655956,
+      "gained": 7,
+      "displaced": 14,
+      "slots": 256
+    },
+    "missing_active": {
+      "harmonic": 0.23254179425830757,
+      "ndcg": 0.2613010011361277,
+      "recall": 0.20948548600215214,
+      "gained": 8,
+      "displaced": 8,
+      "slots": 262
+    },
+    "genuine_outside_600": {
+      "proposals": 44577,
+      "playlists": 1148,
+      "positives": 227
+    }
+  },
+  "fixed": {
+    "parent": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "real_locked": {
+      "harmonic": 0.2278260057497494,
+      "ndcg": 0.25536403497667537,
+      "recall": 0.2056491466919973,
+      "gained": 14,
+      "displaced": 26,
+      "slots": 536
+    },
+    "missing_locked": {
+      "harmonic": 0.22783590617352142,
+      "ndcg": 0.25536971395926955,
+      "recall": 0.20566159738945639,
+      "gained": 11,
+      "displaced": 19,
+      "slots": 519
+    },
+    "missing_matched": {
+      "harmonic": 0.22783590617352142,
+      "ndcg": 0.25536971395926955,
+      "recall": 0.20566159738945639,
+      "gained": 11,
+      "displaced": 19,
+      "slots": 519
+    },
+    "real_active": {
+      "harmonic": 0.22770829816583968,
+      "ndcg": 0.25522420267558027,
+      "recall": 0.20554801871068612,
+      "gained": 53,
+      "displaced": 162,
+      "slots": 2171
+    },
+    "missing_active": {
+      "harmonic": 0.22771121970941724,
+      "ndcg": 0.25523769389969025,
+      "recall": 0.20554402980516945,
+      "gained": 58,
+      "displaced": 154,
+      "slots": 2156
+    },
+    "genuine_outside_600": {
+      "proposals": 294939,
+      "playlists": 7576,
+      "positives": 1623
+    }
+  },
+  "reserve": {
+    "parent": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "real_locked": {
+      "harmonic": 0.22497785296308476,
+      "ndcg": 0.2522278317133241,
+      "recall": 0.20304179405969713,
+      "gained": 2,
+      "displaced": 11,
+      "slots": 268
+    },
+    "missing_locked": {
+      "harmonic": 0.2249730897898338,
+      "ndcg": 0.25222703944382613,
+      "recall": 0.2030345483440354,
+      "gained": 0,
+      "displaced": 8,
+      "slots": 263
+    },
+    "missing_matched": {
+      "harmonic": 0.2249730897898338,
+      "ndcg": 0.25222703944382613,
+      "recall": 0.2030345483440354,
+      "gained": 0,
+      "displaced": 8,
+      "slots": 263
+    },
+    "real_active": {
+      "harmonic": 0.2248357525866797,
+      "ndcg": 0.2520817394980324,
+      "recall": 0.20290498312485158,
+      "gained": 19,
+      "displaced": 74,
+      "slots": 1015
+    },
+    "missing_active": {
+      "harmonic": 0.22482591813587421,
+      "ndcg": 0.25206846531232263,
+      "recall": 0.20289756441028983,
+      "gained": 23,
+      "displaced": 82,
+      "slots": 1037
+    },
+    "genuine_outside_600": {
+      "proposals": 143080,
+      "playlists": 3723,
+      "positives": 699
+    }
+  },
+  "replication": {
+    "parent": {
+      "harmonic": 0.22703764706803775,
+      "ndcg": 0.25606773646018394,
+      "recall": 0.20391953604750152,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "real_locked": {
+      "harmonic": 0.2270690954516842,
+      "ndcg": 0.2560833341021288,
+      "recall": 0.20396038617027104,
+      "gained": 8,
+      "displaced": 6,
+      "slots": 214
+    },
+    "missing_locked": {
+      "harmonic": 0.22703158364570578,
+      "ndcg": 0.2560628928765313,
+      "recall": 0.20391282478893827,
+      "gained": 4,
+      "displaced": 5,
+      "slots": 199
+    },
+    "missing_matched": {
+      "harmonic": 0.22703158364570578,
+      "ndcg": 0.2560628928765313,
+      "recall": 0.20391282478893827,
+      "gained": 4,
+      "displaced": 5,
+      "slots": 199
+    },
+    "real_active": {
+      "harmonic": 0.2270002181748846,
+      "ndcg": 0.2560043755968859,
+      "recall": 0.20389933065746885,
+      "gained": 32,
+      "displaced": 51,
+      "slots": 805
+    },
+    "missing_active": {
+      "harmonic": 0.22698761906315496,
+      "ndcg": 0.2559984527784381,
+      "recall": 0.20388275762835292,
+      "gained": 23,
+      "displaced": 43,
+      "slots": 797
+    },
+    "genuine_outside_600": {
+      "proposals": 118784,
+      "playlists": 3018,
+      "positives": 646
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "sha256": "26642b52bffcc645f67bdc941059c42f9be8672b0d8a0ec03a7d13ce9604a04a",
+  "playlists": 7000,
+  "predictions": 350000,
+  "unique_tracks": 133885,
+  "metadata_rows": 8249131,
+  "index_rows": 8315750,
+  "duplicate_tracks_within_playlist": 0,
+  "out_of_metadata_tracks": 0,
+  "visible_seed_predictions": 0,
+  "source": "Indexed Deezer test and metadata"
+}

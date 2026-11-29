@@ -1,0 +1,225 @@
+{
+  "development_rows": [
+    70000,
+    80000
+  ],
+  "scenario_policy": {
+    "title_only": {
+      "neural_weight": 0.35,
+      "playlist_match": false,
+      "confirmed_gain": 0.0024579405553542683,
+      "changed_metrics": 339
+    },
+    "title_first_1": {
+      "neural_weight": 1.0,
+      "playlist_match": true,
+      "confirmed_gain": 0.00022263454888948875,
+      "changed_metrics": 411
+    },
+    "first_5": {
+      "neural_weight": 0.35,
+      "playlist_match": false,
+      "confirmed_gain": 0.00017708678596803362,
+      "changed_metrics": 470
+    },
+    "first_10": {
+      "neural_weight": 0.7,
+      "playlist_match": false,
+      "confirmed_gain": -6.414870196677636e-05,
+      "changed_metrics": 378
+    },
+    "title_first_10": {
+      "neural_weight": 0.5,
+      "playlist_match": true,
+      "confirmed_gain": 0.00048512662191146916,
+      "changed_metrics": 1767
+    },
+    "title_random_25": {
+      "neural_weight": 0.7,
+      "playlist_match": false,
+      "confirmed_gain": 0.0,
+      "changed_metrics": 0
+    }
+  },
+  "playlist_policy": {
+    "title_only": {
+      "min_confidence": 1.0,
+      "blend_index": 0,
+      "blend_weight": 0.0,
+      "fit_score": 0.09823656339217436,
+      "confirmation_gain": 0.0,
+      "confirmation_coverage": 0,
+      "validation_coverage": 0,
+      "near_duplicate_queries": 0,
+      "exact_duplicate_queries": 0
+    },
+    "title_first_1": {
+      "min_confidence": 0.68,
+      "blend_index": 1,
+      "blend_weight": 0.15,
+      "fit_score": 0.19209124588453502,
+      "confirmation_gain": 6.964286161556532e-05,
+      "confirmation_coverage": 104,
+      "validation_coverage": 214,
+      "near_duplicate_queries": 214,
+      "exact_duplicate_queries": 214
+    },
+    "first_5": {
+      "min_confidence": 0.76,
+      "blend_index": 0,
+      "blend_weight": 0.0,
+      "fit_score": 0.237803377100078,
+      "confirmation_gain": -0.003846974341471271,
+      "confirmation_coverage": 96,
+      "validation_coverage": 0,
+      "near_duplicate_queries": 231,
+      "exact_duplicate_queries": 52
+    },
+    "first_10": {
+      "min_confidence": 0.84,
+      "blend_index": 1,
+      "blend_weight": 0.15,
+      "fit_score": 0.21827404172735732,
+      "confirmation_gain": 0.0004837728567537447,
+      "confirmation_coverage": 47,
+      "validation_coverage": 88,
+      "near_duplicate_queries": 124,
+      "exact_duplicate_queries": 28
+    },
+    "title_first_10": {
+      "min_confidence": 0.68,
+      "blend_index": 1,
+      "blend_weight": 0.15,
+      "fit_score": 0.22431195755750585,
+      "confirmation_gain": 0.0007398584013683096,
+      "confirmation_coverage": 328,
+      "validation_coverage": 717,
+      "near_duplicate_queries": 717,
+      "exact_duplicate_queries": 167
+    },
+    "title_random_25": {
+      "min_confidence": 1.0,
+      "blend_index": 0,
+      "blend_weight": 0.0,
+      "fit_score": 0.3530026477363557,
+      "confirmation_gain": 0.0,
+      "confirmation_coverage": 0,
+      "validation_coverage": 0,
+      "near_duplicate_queries": 343,
+      "exact_duplicate_queries": 22
+    }
+  },
+  "validation": {
+    "dense_reference": {
+      "title_only": {
+        "ndcg": 0.12596182578301623,
+        "recall": 0.09031676637609366,
+        "score": 0.10520194974435151
+      },
+      "title_first_1": {
+        "ndcg": 0.24109616971131578,
+        "recall": 0.1718718109511039,
+        "score": 0.2006820733907295
+      },
+      "first_5": {
+        "ndcg": 0.23712500990786328,
+        "recall": 0.22888082489899975,
+        "score": 0.2329299927945706
+      },
+      "first_10": {
+        "ndcg": 0.2485110428969224,
+        "recall": 0.20074665142797965,
+        "score": 0.22208972861065115
+      },
+      "title_first_10": {
+        "ndcg": 0.25372617033458006,
+        "recall": 0.20468066773452784,
+        "score": 0.22657970018316861
+      },
+      "title_random_25": {
+        "ndcg": 0.4089887420099291,
+        "recall": 0.32667154998167464,
+        "score": 0.36322467783530615
+      },
+      "overall": {
+        "ndcg": 0.25263234502211107,
+        "recall": 0.2039841557617535,
+        "score": 0.22571674711265
+      }
+    },
+    "near_duplicate_addon": {
+      "title_only": {
+        "ndcg": 0.12596182578301623,
+        "recall": 0.09031676637609366,
+        "score": 0.10520194974435151
+      },
+      "title_first_1": {
+        "ndcg": 0.2415130749515036,
+        "recall": 0.17232877923732715,
+        "score": 0.20113796105917886
+      },
+      "first_5": {
+        "ndcg": 0.23712500990786328,
+        "recall": 0.22888082489899975,
+        "score": 0.2329299927945706
+      },
+      "first_10": {
+        "ndcg": 0.24881827850641558,
+        "recall": 0.20095196342484092,
+        "score": 0.22233806037125622
+      },
+      "title_first_10": {
+        "ndcg": 0.2545918092509489,
+        "recall": 0.20532640841102423,
+        "score": 0.22732050959017294
+      },
+      "title_random_25": {
+        "ndcg": 0.4089887420099291,
+        "recall": 0.32667154998167464,
+        "score": 0.36322467783530615
+      },
+      "overall": {
+        "ndcg": 0.2531374721208472,
+        "recall": 0.20437272433327858,
+        "score": 0.22615624835965495
+      }
+    },
+    "scenario_routed": {
+      "title_only": {
+        "ndcg": 0.12874809257611983,
+        "recall": 0.09199471320801027,
+        "score": 0.1073117088508985
+      },
+      "title_first_1": {
+        "ndcg": 0.24031558205147102,
+        "recall": 0.17113805541382024,
+        "score": 0.1999114245351565
+      },
+      "first_5": {
+        "ndcg": 0.23683013391324834,
+        "recall": 0.22813367738247126,
+        "score": 0.2324005785054517
+      },
+      "first_10": {
+        "ndcg": 0.2485110428969224,
+        "recall": 0.20074665142797965,
+        "score": 0.22208972861065115
+      },
+      "title_first_10": {
+        "ndcg": 0.2545749930797225,
+        "recall": 0.20494607303782691,
+        "score": 0.22708053655139498
+      },
+      "title_random_25": {
+        "ndcg": 0.4089887420099291,
+        "recall": 0.32667154998167464,
+        "score": 0.36322467783530615
+      },
+      "overall": {
+        "ndcg": 0.2532302187587634,
+        "recall": 0.20413786165095202,
+        "score": 0.22604933565328303
+      }
+    }
+  }
+}

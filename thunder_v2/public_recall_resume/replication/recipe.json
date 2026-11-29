@@ -1,0 +1,18 @@
+{
+  "primary": "combined",
+  "reference": "ordinary playlist/title/native ranker",
+  "metric": "Official-scenario-weighted harmonic score at 50; also report plain Recall@50",
+  "secondary": "Equal probability average on shared candidates; combined score for new candidates",
+  "splits": [
+    [
+      "replication",
+      50000,
+      60000,
+      6000
+    ]
+  ],
+  "model_sha256": {
+    "ordinary": "665590787d47013b03760e522e326b1e00bf502bdd22de93d1b3bd9b3eeddc13",
+    "combined": "6b953725969c01818c96599743d91b32a5336a2c62919564c60bd4ee140ed21e"
+  }
+}

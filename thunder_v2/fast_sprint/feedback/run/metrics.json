@@ -1,0 +1,20 @@
+{
+  "development": {
+    "parent": 0.2325191319606176,
+    "candidate": 0.23027262324812586,
+    "rows": 1500,
+    "changed": 1492
+  },
+  "fixed": {
+    "parent": 0.227868153103115,
+    "candidate": 0.2275848677457022,
+    "rows": 10000,
+    "changed": 9957
+  },
+  "reserve": {
+    "parent": 0.2250183720630882,
+    "candidate": 0.22477772936452423,
+    "rows": 5000,
+    "changed": 4987
+  }
+}

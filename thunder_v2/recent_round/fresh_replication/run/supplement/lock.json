@@ -1,0 +1,32 @@
+{
+  "recipe": "edfcdc79f39ed7877cfdc07ce8abbcc230fd008fe2241c91f0080ab19c7717b4",
+  "sources": {
+    "freeze.py": "a7c85842fe5a8490715ee808c2c03de77cfe97c5e74297226e2f4f9fcfadbac4"
+  },
+  "parent_lock": "126bce02e3cfc1214058fe767eccf538795adb5868c4d5028243837054d394c0",
+  "inputs": {
+    "blind_ranks.npz": "fb945b0f08ebd1f93aa52d2f6ccaa9bb3de619fcc749dc3599b7f158d457f238",
+    "visible.npz": "46ca057acaee5cd12e1e1eac1e16a3ae21e73613e87a87c8ba190659cc6b395f",
+    "roster.json": "e8f62ab102d1f5edfdf1a254c40fe92df3dd1a5f397a9ec901dd32bccb1b7d4d",
+    "protocol.json": "074defa227b4968d1dc4d025f89d8e43b42f2ed7948deb1fc29b137d877faeb8"
+  },
+  "parent_raw_rank_files": {
+    "pair_ranks.npz": "e7b2b6730ef33a1a18748a738183989ff6f7863732fe0a4c7613806dc88517f2",
+    "stronger/ranks.npz": "e3f594ea6a69f8a0ab2a7ec6f0986475711ed7e9f45f0d41f79d5fcb1b4468ab"
+  },
+  "ranks": "f711a158fb05b53940e791b27b260bc5e0bea4b3f05edc4474ef4a1af15a3c4a",
+  "sealed_digest_as_recorded_in_prior_roster": "4eb2a9138484c773f12f2569b85ab68172176506b5a00b9fd2586d44d6147935",
+  "identity_count": 7000,
+  "visible_diagnostics": {
+    "pair_residual": {
+      "events_with_changed_order": 4401,
+      "events_with_changed_membership": 317,
+      "rank_cells_checked_with_independent_sort": 350000
+    },
+    "single_residual": {
+      "events_with_changed_order": 5062,
+      "events_with_changed_membership": 1572,
+      "rank_cells_checked_with_independent_sort": 350000
+    }
+  }
+}

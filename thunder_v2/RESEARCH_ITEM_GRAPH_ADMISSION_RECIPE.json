@@ -1,0 +1,95 @@
+{
+  "method": "Shared binary cutoff model and split calibration for a matched graph candidate comparison",
+  "backend_working_dir": "~/dz/experiment_parallel/research_next/arch_item_graph",
+  "environment": {
+    "PYTHONPATH": "../cutoff_admission:../spectral_cf:../arch_poisson:../cohort_cooc:../deep_native:../sra_union:../../..",
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2"
+  },
+  "command": [
+    "python3",
+    "-u",
+    "graph_candidate_admission.py",
+    "--heads",
+    "/dev/shm/deezer_native_sl001_round13_heads",
+    "--reserve",
+    "/dev/shm/deezer_native_aligned_reserve_r13/reserve_65000_70000.npz",
+    "--graph",
+    "/dev/shm/dz-arch-item-graph",
+    "--output",
+    "/dev/shm/dz-arch-item-graph/admission"
+  ],
+  "gallery_command": [
+    "python3",
+    "-u",
+    "cache_item_graph_admission.py",
+    "--weights",
+    "/dev/shm/dz-arch-item-graph",
+    "--spectral",
+    "../metadata_spectral_interest_heads/basis.npz",
+    "--output",
+    "/dev/shm/dz-arch-item-graph/admission"
+  ],
+  "training_rows": [
+    60000,
+    61500
+  ],
+  "calibration_rows": [
+    61500,
+    62000
+  ],
+  "selection_rows": [
+    62000,
+    63500
+  ],
+  "confirmation_rows": [
+    63500,
+    65000
+  ],
+  "max_candidates_per_arm": 64,
+  "protected_ranks": 44,
+  "selected": "self_only_0.025",
+  "graph_selected": "graph_0.200",
+  "approved_parent_score": 0.2278138917706327,
+  "promoted": false,
+  "official_ranks_written": false,
+  "arm_metrics": "RESEARCH_ITEM_GRAPH_ADMISSION_METRICS.json",
+  "metrics_sha256": "305d1bce36beddbf13e1d0d4c673d173eb3ca64f410daf7fd65ce0af9f27b2ac",
+  "model_sha256": "f7756d0a0f071bd4eadcce74c10cac1080006615905135e4abedc8210709d706",
+  "gallery_sha256": "7fe0432c42e7f35b69ce391eaf7d885d40405522ebcc8b35d25501ab8bcab70f",
+  "native_inputs": {
+    "holdout_ix.npy": "14245d16f05d3410622fa0cd726409ad83c303999e25d09fa8e6c1baf57c84f0",
+    "holdout_sc.npy": "a631d2f9a09a252018a48e8559b876cc0714752713b62531a86d3f6ae3559b41"
+  },
+  "rank_files": {
+    "confirmation": {
+      "file": "RESEARCH_ITEM_GRAPH_ADMISSION_CONFIRMATION_TOP50.npz",
+      "rows": [
+        63500,
+        65000
+      ],
+      "sha256": "c3fef188eb9038770cd08c20e101fb69a88c6cfbd05f47087a0cd685852c14b5"
+    },
+    "validation": {
+      "file": "RESEARCH_ITEM_GRAPH_ADMISSION_TOP50.npz",
+      "rows": [
+        0,
+        10000
+      ],
+      "sha256": "673cbbd20673924a83703336fa40841fd42ac5273b39201e130e84e1c6fff7bd"
+    },
+    "reserve": {
+      "file": "RESEARCH_ITEM_GRAPH_ADMISSION_RESERVE_TOP50.npz",
+      "rows": [
+        65000,
+        70000
+      ],
+      "sha256": "a7b958e8a08a28aad50820687768395b7b542db13d5f3fba1d2681f9b6bc77f6"
+    }
+  },
+  "source_sha256": {
+    "graph_candidate_admission.py": "394d86cffedf4d921bc6311fc788816d388f40fc0f109f43c2c6619676dc9076",
+    "cache_item_graph_admission.py": "d74cc08fbc2f4cd5bf55aac22300ab191278a6ef74dff5a3edbf0a888b8915fc"
+  }
+}

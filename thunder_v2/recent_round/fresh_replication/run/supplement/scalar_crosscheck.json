@@ -1,0 +1,41 @@
+{
+  "n": 7000,
+  "independently_recomputed_harmonic": {
+    "equal_blend": 0.20276027259278093,
+    "pair": 0.201267743206677,
+    "ordinary": 0.20107092408080546,
+    "single": 0.2014700576534055,
+    "pair_residual": 0.20275300005942268,
+    "single_residual": 0.20276107880057687
+  },
+  "correct_added_and_displaced": {
+    "pair_vs_ordinary": [
+      420,
+      350
+    ],
+    "pair_vs_single": [
+      894,
+      845
+    ],
+    "pair_vs_equal_blend": [
+      2047,
+      2317
+    ],
+    "equal_blend_vs_ordinary": [
+      2320,
+      1980
+    ],
+    "pair_residual_vs_equal_blend": [
+      45,
+      44
+    ],
+    "single_residual_vs_equal_blend": [
+      243,
+      265
+    ],
+    "pair_residual_vs_single_residual": [
+      240,
+      217
+    ]
+  }
+}

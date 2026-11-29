@@ -1,0 +1,66 @@
+{
+  "arm": "mixed",
+  "source_paper": "https://research.google/pubs/mixed-negative-sampling-for-learning-two-tower-neural-networks-in-recommendations/",
+  "fixed_fit_seed": 20267,
+  "fit_playlists": 45000,
+  "fit_windows": [
+    [
+      10000,
+      50000
+    ],
+    [
+      80000,
+      110000
+    ]
+  ],
+  "negative_order": [
+    "hard",
+    "popularity",
+    "uniform",
+    "hard_fallback"
+  ],
+  "candidate_modes": [
+    "joint",
+    "audio_raw",
+    "audio_prior"
+  ],
+  "width": 180,
+  "last_prior_coefficients": [
+    0.18000032007694244,
+    0.15279151499271393,
+    0.15370973944664001,
+    0.15423408150672913,
+    0.14672794938087463,
+    0.15462425351142883
+  ],
+  "epochs": [
+    {
+      "loss": 12.19639295212766,
+      "negative_sources": [
+        2250000,
+        1125000,
+        1125000,
+        0
+      ]
+    },
+    {
+      "loss": 11.98615151263298,
+      "negative_sources": [
+        2250000,
+        1125000,
+        1125000,
+        0
+      ]
+    },
+    {
+      "loss": 11.8892822265625,
+      "negative_sources": [
+        2250000,
+        1125000,
+        1125000,
+        0
+      ]
+    }
+  ],
+  "seconds": 27.536022603002493
+}

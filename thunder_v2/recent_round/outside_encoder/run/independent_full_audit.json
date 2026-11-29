@@ -1,0 +1,219 @@
+{
+  "original_v3_checked": true,
+  "confirmation": {
+    "parent": {
+      "harmonic": 0.2325191319606176,
+      "gained": 0,
+      "displaced": 0,
+      "changed_slots": 0
+    },
+    "real_locked": {
+      "harmonic": 0.23253067330038574,
+      "gained": 2,
+      "displaced": 1,
+      "changed_slots": 55,
+      "delta_vs_parent": [
+        -1.829657161657866e-05,
+        5.034408675229085e-05
+      ],
+      "delta_vs_missing_matched": [
+        0.0,
+        3.4967016104146126e-05
+      ]
+    },
+    "missing_locked": {
+      "harmonic": 0.2325191103767521,
+      "gained": 1,
+      "displaced": 1,
+      "changed_slots": 55
+    },
+    "missing_matched": {
+      "harmonic": 0.2325191103767521,
+      "gained": 1,
+      "displaced": 1,
+      "changed_slots": 55
+    },
+    "real_active": {
+      "harmonic": 0.23245039510966448,
+      "gained": 7,
+      "displaced": 14,
+      "changed_slots": 256,
+      "delta_vs_parent": [
+        -0.00018969819303460352,
+        5.2289745935626236e-05
+      ],
+      "delta_vs_missing_active": [
+        -0.00019067535853452554,
+        -1.3191597948776581e-06
+      ]
+    },
+    "missing_active": {
+      "harmonic": 0.2325417942583076,
+      "gained": 8,
+      "displaced": 8,
+      "changed_slots": 262
+    }
+  },
+  "fixed": {
+    "parent": {
+      "harmonic": 0.227868153103115,
+      "gained": 0,
+      "displaced": 0,
+      "changed_slots": 0
+    },
+    "real_locked": {
+      "harmonic": 0.2278260057497494,
+      "gained": 14,
+      "displaced": 26,
+      "changed_slots": 536,
+      "delta_vs_parent": [
+        -8.143063652783361e-05,
+        -1.157391576031497e-05
+      ],
+      "delta_vs_missing_matched": [
+        -2.7246089269446215e-05,
+        6.098199635199548e-06
+      ]
+    },
+    "missing_locked": {
+      "harmonic": 0.22783590617352142,
+      "gained": 11,
+      "displaced": 19,
+      "changed_slots": 519
+    },
+    "missing_matched": {
+      "harmonic": 0.22783590617352142,
+      "gained": 11,
+      "displaced": 19,
+      "changed_slots": 519
+    },
+    "real_active": {
+      "harmonic": 0.22770829816583968,
+      "gained": 53,
+      "displaced": 162,
+      "changed_slots": 2171,
+      "delta_vs_parent": [
+        -0.00026819565579459386,
+        -2.8091423980473216e-05
+      ],
+      "delta_vs_missing_active": [
+        -6.891327249986604e-05,
+        6.174611964231061e-05
+      ]
+    },
+    "missing_active": {
+      "harmonic": 0.22771121970941724,
+      "gained": 58,
+      "displaced": 154,
+      "changed_slots": 2156
+    }
+  },
+  "reserve": {
+    "parent": {
+      "harmonic": 0.2250183720630882,
+      "gained": 0,
+      "displaced": 0,
+      "changed_slots": 0
+    },
+    "real_locked": {
+      "harmonic": 0.22497785296308476,
+      "gained": 2,
+      "displaced": 11,
+      "changed_slots": 268,
+      "delta_vs_parent": [
+        -9.86061879435035e-05,
+        4.602671452190452e-06
+      ],
+      "delta_vs_missing_matched": [
+        -2.5315235911171214e-05,
+        4.1269566218231326e-05
+      ]
+    },
+    "missing_locked": {
+      "harmonic": 0.22497308978983377,
+      "gained": 0,
+      "displaced": 8,
+      "changed_slots": 263
+    },
+    "missing_matched": {
+      "harmonic": 0.22497308978983377,
+      "gained": 0,
+      "displaced": 8,
+      "changed_slots": 263
+    },
+    "real_active": {
+      "harmonic": 0.22483575258667965,
+      "gained": 19,
+      "displaced": 74,
+      "changed_slots": 1015,
+      "delta_vs_parent": [
+        -0.0002810603252775885,
+        -8.233128115278932e-05
+      ],
+      "delta_vs_missing_active": [
+        -5.109928919349027e-05,
+        7.599159988382203e-05
+      ]
+    },
+    "missing_active": {
+      "harmonic": 0.22482591813587421,
+      "gained": 23,
+      "displaced": 82,
+      "changed_slots": 1037
+    }
+  },
+  "replication": {
+    "parent": {
+      "harmonic": 0.22703764706803775,
+      "gained": 0,
+      "displaced": 0,
+      "changed_slots": 0
+    },
+    "real_locked": {
+      "harmonic": 0.2270690954516842,
+      "gained": 8,
+      "displaced": 6,
+      "changed_slots": 214,
+      "delta_vs_parent": [
+        -1.954527787709423e-05,
+        0.00010641346279390694
+      ],
+      "delta_vs_missing_matched": [
+        -3.932230151768717e-06,
+        0.00010852168252995505
+      ]
+    },
+    "missing_locked": {
+      "harmonic": 0.22703158364570578,
+      "gained": 4,
+      "displaced": 5,
+      "changed_slots": 199
+    },
+    "missing_matched": {
+      "harmonic": 0.22703158364570578,
+      "gained": 4,
+      "displaced": 5,
+      "changed_slots": 199
+    },
+    "real_active": {
+      "harmonic": 0.2270002181748846,
+      "gained": 32,
+      "displaced": 51,
+      "changed_slots": 805,
+      "delta_vs_parent": [
+        -0.0001544905537285382,
+        0.00010311558230651496
+      ],
+      "delta_vs_missing_active": [
+        -0.00012089487797159598,
+        0.00013924434018284385
+      ]
+    },
+    "missing_active": {
+      "harmonic": 0.2269876190631549,
+      "gained": 23,
+      "displaced": 43,
+      "changed_slots": 797
+    }
+  }
+}

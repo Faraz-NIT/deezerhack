@@ -1,0 +1,213 @@
+{
+  "title_detector": "unique-function-words-and-script",
+  "origin": "donor_playlist_title_language",
+  "direct_catalog": 153688,
+  "backed_off": 1474480,
+  "languages": [
+    "",
+    "fr",
+    "de",
+    "es",
+    "en",
+    "pt",
+    "hi",
+    "ar",
+    "tr",
+    "it",
+    "ru",
+    "ja",
+    "nl",
+    "sv",
+    "pl",
+    "script_cyrillic",
+    "ko",
+    "script_greek",
+    "id",
+    "script_arabic"
+  ],
+  "grid": [
+    0.0,
+    0.01,
+    0.03,
+    0.075,
+    0.15
+  ],
+  "training": {
+    "eligible": 1456,
+    "rows": 3000,
+    "candidates": 174720
+  },
+  "weights": {
+    "real": 0.075,
+    "shuffle": 0.03,
+    "direct": 0.075
+  },
+  "confirmation": {
+    "parent": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "locked": {
+      "harmonic": 0.2324955409667485,
+      "ndcg": 0.2611946110981955,
+      "recall": 0.2094788066690188,
+      "gained": 10,
+      "displaced": 13,
+      "slots": 90
+    },
+    "shuffle_locked": {
+      "harmonic": 0.23247558928099793,
+      "ndcg": 0.2612525991635176,
+      "recall": 0.20940914323023643,
+      "gained": 4,
+      "displaced": 9,
+      "slots": 48
+    },
+    "real": {
+      "harmonic": 0.2324955409667485,
+      "ndcg": 0.2611946110981955,
+      "recall": 0.2094788066690188,
+      "gained": 10,
+      "displaced": 13,
+      "slots": 90
+    },
+    "shuffle": {
+      "harmonic": 0.23242078035137276,
+      "ndcg": 0.2611223960353294,
+      "recall": 0.2094038747642968,
+      "gained": 7,
+      "displaced": 16,
+      "slots": 118
+    },
+    "direct": {
+      "harmonic": 0.23253166315433096,
+      "ndcg": 0.2613110968822031,
+      "recall": 0.20946255581288115,
+      "gained": 9,
+      "displaced": 12,
+      "slots": 82
+    },
+    "coverage": {
+      "eligible": 734,
+      "all": 1500,
+      "title_support": 41,
+      "english_modal": 11
+    }
+  },
+  "fixed": {
+    "parent": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "locked": {
+      "harmonic": 0.22787685973428243,
+      "ndcg": 0.2553945347175621,
+      "recall": 0.20571224064976457,
+      "gained": 52,
+      "displaced": 42,
+      "slots": 532
+    },
+    "shuffle_locked": {
+      "harmonic": 0.2278798590911396,
+      "ndcg": 0.25539047836846657,
+      "recall": 0.20571976110425758,
+      "gained": 30,
+      "displaced": 26,
+      "slots": 324
+    },
+    "real": {
+      "harmonic": 0.22787685973428243,
+      "ndcg": 0.2553945347175621,
+      "recall": 0.20571224064976457,
+      "gained": 52,
+      "displaced": 42,
+      "slots": 532
+    },
+    "shuffle": {
+      "harmonic": 0.22789740763825153,
+      "ndcg": 0.2554044108022427,
+      "recall": 0.20573932421175903,
+      "gained": 77,
+      "displaced": 57,
+      "slots": 742
+    },
+    "direct": {
+      "harmonic": 0.22786617960257066,
+      "ndcg": 0.25537725116743776,
+      "recall": 0.20570604689114963,
+      "gained": 41,
+      "displaced": 44,
+      "slots": 524
+    },
+    "coverage": {
+      "eligible": 4852,
+      "all": 10000,
+      "title_support": 305,
+      "english_modal": 37
+    }
+  },
+  "reserve": {
+    "parent": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "gained": 0,
+      "displaced": 0,
+      "slots": 0
+    },
+    "locked": {
+      "harmonic": 0.22501247621442683,
+      "ndcg": 0.2522516977005846,
+      "recall": 0.20308273089537274,
+      "gained": 33,
+      "displaced": 31,
+      "slots": 302
+    },
+    "shuffle_locked": {
+      "harmonic": 0.22501302516499844,
+      "ndcg": 0.25225867406293856,
+      "recall": 0.20307910365650358,
+      "gained": 18,
+      "displaced": 17,
+      "slots": 167
+    },
+    "real": {
+      "harmonic": 0.22501247621442683,
+      "ndcg": 0.2522516977005846,
+      "recall": 0.20308273089537274,
+      "gained": 33,
+      "displaced": 31,
+      "slots": 302
+    },
+    "shuffle": {
+      "harmonic": 0.22502467595632125,
+      "ndcg": 0.2522608402517779,
+      "recall": 0.2030966805031803,
+      "gained": 39,
+      "displaced": 41,
+      "slots": 383
+    },
+    "direct": {
+      "harmonic": 0.2250138180836049,
+      "ndcg": 0.25226086883834625,
+      "recall": 0.2030789729787947,
+      "gained": 28,
+      "displaced": 24,
+      "slots": 264
+    },
+    "coverage": {
+      "eligible": 2373,
+      "all": 5000,
+      "title_support": 140,
+      "english_modal": 16
+    }
+  }
+}

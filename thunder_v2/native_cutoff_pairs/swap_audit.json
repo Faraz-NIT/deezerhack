@@ -1,0 +1,624 @@
+{
+  "fixed": {
+    "playlists": 10000,
+    "metric": {
+      "point_single": {
+        "weighted_ndcg": 0.25530276796689527,
+        "weighted_recall": 0.20581717836003677,
+        "score": 0.22790467317238494,
+        "macro_recall": 0.20316084895601397,
+        "hits": 81598,
+        "long_playlists": 4356,
+        "long_macro_recall": 0.12964544875295916,
+        "long_hits": 53475,
+        "long_mean_hidden": 107.17539026629936,
+        "short_macro_recall": 0.2598995242367558
+      },
+      "paired_single": {
+        "weighted_ndcg": 0.25527670741331554,
+        "weighted_recall": 0.20574707435150993,
+        "score": 0.22785130736343875,
+        "macro_recall": 0.2030704028495336,
+        "hits": 81590,
+        "long_playlists": 4356,
+        "long_macro_recall": 0.12961829009285414,
+        "long_hits": 53463,
+        "long_mean_hidden": 107.17539026629936,
+        "short_macro_recall": 0.2597602333187214
+      },
+      "point_bag": {
+        "weighted_ndcg": 0.2552858322382553,
+        "weighted_recall": 0.2057288834823132,
+        "score": 0.22784378651835807,
+        "macro_recall": 0.2030703206306123,
+        "hits": 81595,
+        "long_playlists": 4356,
+        "long_macro_recall": 0.12963057024331626,
+        "long_hits": 53472,
+        "long_mean_hidden": 107.17539026629936,
+        "short_macro_recall": 0.25975060990897186
+      },
+      "paired_bag": {
+        "weighted_ndcg": 0.2553168867928836,
+        "weighted_recall": 0.2058328260314078,
+        "score": 0.2279198918731366,
+        "macro_recall": 0.20314966581005395,
+        "hits": 81609,
+        "long_playlists": 4356,
+        "long_macro_recall": 0.12963798767991933,
+        "long_hits": 53471,
+        "long_mean_hidden": 107.17539026629936,
+        "short_macro_recall": 0.2598854684207674
+      },
+      "equal_loss_bags": {
+        "weighted_ndcg": 0.2552985806649978,
+        "weighted_recall": 0.20574947744534333,
+        "score": 0.2278614935703292,
+        "macro_recall": 0.20309123512557378,
+        "hits": 81601,
+        "long_playlists": 4356,
+        "long_macro_recall": 0.12962352570854604,
+        "long_hits": 53473,
+        "long_mean_hidden": 107.17539026629936,
+        "short_macro_recall": 0.25979310298889285
+      },
+      "r13": {
+        "weighted_ndcg": 0.25534311756434297,
+        "weighted_recall": 0.20564297187423514,
+        "score": 0.2278138917706326,
+        "macro_recall": 0.20295881639998037,
+        "hits": 81664,
+        "long_playlists": 4356,
+        "long_macro_recall": 0.12982121860539475,
+        "long_hits": 53547,
+        "long_mean_hidden": 107.17539026629936,
+        "short_macro_recall": 0.25940590640586536
+      },
+      "r16": {
+        "weighted_ndcg": 0.25538944473387787,
+        "weighted_recall": 0.20570135245249827,
+        "score": 0.22786815310311495,
+        "macro_recall": 0.20302197557829413,
+        "hits": 81690,
+        "long_playlists": 4356,
+        "long_macro_recall": 0.12988980158276725,
+        "long_hits": 53576,
+        "long_mean_hidden": 107.17539026629936,
+        "short_macro_recall": 0.2594648795337362
+      }
+    },
+    "changes": {
+      "r13": {
+        "point_single": {
+          "all": {
+            "changed_rankings": 9581,
+            "changed_membership": 6742,
+            "swaps": 9823,
+            "correct_added": 778,
+            "correct_displaced": 844,
+            "net_hits": -66
+          },
+          "over_50_hidden": {
+            "changed_rankings": 4134,
+            "changed_membership": 2858,
+            "swaps": 4132,
+            "correct_added": 564,
+            "correct_displaced": 636,
+            "net_hits": -72
+          }
+        },
+        "paired_single": {
+          "all": {
+            "changed_rankings": 9976,
+            "changed_membership": 7722,
+            "swaps": 12062,
+            "correct_added": 979,
+            "correct_displaced": 1053,
+            "net_hits": -74
+          },
+          "over_50_hidden": {
+            "changed_rankings": 4343,
+            "changed_membership": 3279,
+            "swaps": 5076,
+            "correct_added": 714,
+            "correct_displaced": 798,
+            "net_hits": -84
+          }
+        },
+        "point_bag": {
+          "all": {
+            "changed_rankings": 9586,
+            "changed_membership": 6650,
+            "swaps": 9360,
+            "correct_added": 756,
+            "correct_displaced": 825,
+            "net_hits": -69
+          },
+          "over_50_hidden": {
+            "changed_rankings": 4139,
+            "changed_membership": 2824,
+            "swaps": 3971,
+            "correct_added": 553,
+            "correct_displaced": 628,
+            "net_hits": -75
+          }
+        },
+        "paired_bag": {
+          "all": {
+            "changed_rankings": 9946,
+            "changed_membership": 7551,
+            "swaps": 11308,
+            "correct_added": 941,
+            "correct_displaced": 996,
+            "net_hits": -55
+          },
+          "over_50_hidden": {
+            "changed_rankings": 4323,
+            "changed_membership": 3226,
+            "swaps": 4789,
+            "correct_added": 690,
+            "correct_displaced": 766,
+            "net_hits": -76
+          }
+        },
+        "equal_loss_bags": {
+          "all": {
+            "changed_rankings": 9855,
+            "changed_membership": 7102,
+            "swaps": 10227,
+            "correct_added": 827,
+            "correct_displaced": 890,
+            "net_hits": -63
+          },
+          "over_50_hidden": {
+            "changed_rankings": 4274,
+            "changed_membership": 3038,
+            "swaps": 4342,
+            "correct_added": 608,
+            "correct_displaced": 682,
+            "net_hits": -74
+          }
+        },
+        "r16": {
+          "all": {
+            "changed_rankings": 8714,
+            "changed_membership": 1440,
+            "swaps": 1475,
+            "correct_added": 144,
+            "correct_displaced": 118,
+            "net_hits": 26
+          },
+          "over_50_hidden": {
+            "changed_rankings": 3714,
+            "changed_membership": 582,
+            "swaps": 596,
+            "correct_added": 110,
+            "correct_displaced": 81,
+            "net_hits": 29
+          }
+        }
+      },
+      "r16": {
+        "point_single": {
+          "all": {
+            "changed_rankings": 9617,
+            "changed_membership": 6980,
+            "swaps": 10237,
+            "correct_added": 800,
+            "correct_displaced": 892,
+            "net_hits": -92
+          },
+          "over_50_hidden": {
+            "changed_rankings": 4152,
+            "changed_membership": 2940,
+            "swaps": 4284,
+            "correct_added": 576,
+            "correct_displaced": 677,
+            "net_hits": -101
+          }
+        },
+        "paired_single": {
+          "all": {
+            "changed_rankings": 9977,
+            "changed_membership": 7842,
+            "swaps": 12360,
+            "correct_added": 997,
+            "correct_displaced": 1097,
+            "net_hits": -100
+          },
+          "over_50_hidden": {
+            "changed_rankings": 4343,
+            "changed_membership": 3327,
+            "swaps": 5192,
+            "correct_added": 723,
+            "correct_displaced": 836,
+            "net_hits": -113
+          }
+        },
+        "point_bag": {
+          "all": {
+            "changed_rankings": 9613,
+            "changed_membership": 6908,
+            "swaps": 9800,
+            "correct_added": 780,
+            "correct_displaced": 875,
+            "net_hits": -95
+          },
+          "over_50_hidden": {
+            "changed_rankings": 4149,
+            "changed_membership": 2914,
+            "swaps": 4130,
+            "correct_added": 566,
+            "correct_displaced": 670,
+            "net_hits": -104
+          }
+        },
+        "paired_bag": {
+          "all": {
+            "changed_rankings": 9949,
+            "changed_membership": 7701,
+            "swaps": 11634,
+            "correct_added": 955,
+            "correct_displaced": 1036,
+            "net_hits": -81
+          },
+          "over_50_hidden": {
+            "changed_rankings": 4324,
+            "changed_membership": 3278,
+            "swaps": 4901,
+            "correct_added": 691,
+            "correct_displaced": 796,
+            "net_hits": -105
+          }
+        },
+        "equal_loss_bags": {
+          "all": {
+            "changed_rankings": 9862,
+            "changed_membership": 7302,
+            "swaps": 10615,
+            "correct_added": 848,
+            "correct_displaced": 937,
+            "net_hits": -89
+          },
+          "over_50_hidden": {
+            "changed_rankings": 4276,
+            "changed_membership": 3102,
+            "swaps": 4473,
+            "correct_added": 616,
+            "correct_displaced": 719,
+            "net_hits": -103
+          }
+        },
+        "r13": {
+          "all": {
+            "changed_rankings": 8714,
+            "changed_membership": 1440,
+            "swaps": 1475,
+            "correct_added": 118,
+            "correct_displaced": 144,
+            "net_hits": -26
+          },
+          "over_50_hidden": {
+            "changed_rankings": 3714,
+            "changed_membership": 582,
+            "swaps": 596,
+            "correct_added": 81,
+            "correct_displaced": 110,
+            "net_hits": -29
+          }
+        }
+      }
+    }
+  },
+  "reserve": {
+    "playlists": 5000,
+    "metric": {
+      "point_single": {
+        "weighted_ndcg": 0.2522837763061593,
+        "weighted_recall": 0.2032350166862612,
+        "score": 0.22511869225166486,
+        "macro_recall": 0.19866685520651903,
+        "hits": 41158,
+        "long_playlists": 2116,
+        "long_macro_recall": 0.13177967247188963,
+        "long_hits": 26618,
+        "long_mean_hidden": 108.87665406427222,
+        "short_macro_recall": 0.24774219454995727
+      },
+      "paired_single": {
+        "weighted_ndcg": 0.2521794006946979,
+        "weighted_recall": 0.20308287021413104,
+        "score": 0.22498379406544183,
+        "macro_recall": 0.19854340469022463,
+        "hits": 41136,
+        "long_playlists": 2116,
+        "long_macro_recall": 0.13177847631846812,
+        "long_hits": 26606,
+        "long_mean_hidden": 108.87665406427222,
+        "short_macro_recall": 0.24752904561762987
+      },
+      "point_bag": {
+        "weighted_ndcg": 0.2523399417025098,
+        "weighted_recall": 0.20325469161325577,
+        "score": 0.2251531220162673,
+        "macro_recall": 0.1986874475897242,
+        "hits": 41178,
+        "long_playlists": 2116,
+        "long_macro_recall": 0.1318777196234723,
+        "long_hits": 26638,
+        "long_mean_hidden": 108.87665406427222,
+        "short_macro_recall": 0.24770595812252205
+      },
+      "paired_bag": {
+        "weighted_ndcg": 0.2522661794294766,
+        "weighted_recall": 0.20317366400520703,
+        "score": 0.22507404531299974,
+        "macro_recall": 0.19862099843067813,
+        "hits": 41159,
+        "long_playlists": 2116,
+        "long_macro_recall": 0.13187146133062916,
+        "long_hits": 26629,
+        "long_mean_hidden": 108.87665406427222,
+        "short_macro_recall": 0.24759534673293318
+      },
+      "equal_loss_bags": {
+        "weighted_ndcg": 0.252317739051389,
+        "weighted_recall": 0.20328548976113728,
+        "score": 0.2251631767060656,
+        "macro_recall": 0.19872999379754264,
+        "hits": 41168,
+        "long_playlists": 2116,
+        "long_macro_recall": 0.1318381756747596,
+        "long_hits": 26628,
+        "long_mean_hidden": 108.87665406427222,
+        "short_macro_recall": 0.24780873414005614
+      },
+      "r13": {
+        "weighted_ndcg": 0.2522402110607187,
+        "weighted_recall": 0.2030973070251496,
+        "score": 0.22501685257671394,
+        "macro_recall": 0.19854670460237825,
+        "hits": 41149,
+        "long_playlists": 2116,
+        "long_macro_recall": 0.13179891526431434,
+        "long_hits": 26623,
+        "long_mean_hidden": 108.87665406427222,
+        "short_macro_recall": 0.24751977056608943
+      },
+      "r16": {
+        "weighted_ndcg": 0.2522595934818509,
+        "weighted_recall": 0.20308721848545058,
+        "score": 0.22501837206308795,
+        "macro_recall": 0.19854467145484359,
+        "hits": 41153,
+        "long_playlists": 2116,
+        "long_macro_recall": 0.13181034028559646,
+        "long_hits": 26629,
+        "long_mean_hidden": 108.87665406427222,
+        "short_macro_recall": 0.24750786311716222
+      }
+    },
+    "changes": {
+      "r13": {
+        "point_single": {
+          "all": {
+            "changed_rankings": 4801,
+            "changed_membership": 3356,
+            "swaps": 4815,
+            "correct_added": 406,
+            "correct_displaced": 397,
+            "net_hits": 9
+          },
+          "over_50_hidden": {
+            "changed_rankings": 2010,
+            "changed_membership": 1366,
+            "swaps": 1932,
+            "correct_added": 282,
+            "correct_displaced": 287,
+            "net_hits": -5
+          }
+        },
+        "paired_single": {
+          "all": {
+            "changed_rankings": 4991,
+            "changed_membership": 3835,
+            "swaps": 5930,
+            "correct_added": 496,
+            "correct_displaced": 509,
+            "net_hits": -13
+          },
+          "over_50_hidden": {
+            "changed_rankings": 2112,
+            "changed_membership": 1571,
+            "swaps": 2380,
+            "correct_added": 346,
+            "correct_displaced": 363,
+            "net_hits": -17
+          }
+        },
+        "point_bag": {
+          "all": {
+            "changed_rankings": 4786,
+            "changed_membership": 3300,
+            "swaps": 4606,
+            "correct_added": 405,
+            "correct_displaced": 376,
+            "net_hits": 29
+          },
+          "over_50_hidden": {
+            "changed_rankings": 2004,
+            "changed_membership": 1344,
+            "swaps": 1850,
+            "correct_added": 285,
+            "correct_displaced": 270,
+            "net_hits": 15
+          }
+        },
+        "paired_bag": {
+          "all": {
+            "changed_rankings": 4976,
+            "changed_membership": 3724,
+            "swaps": 5531,
+            "correct_added": 489,
+            "correct_displaced": 479,
+            "net_hits": 10
+          },
+          "over_50_hidden": {
+            "changed_rankings": 2102,
+            "changed_membership": 1522,
+            "swaps": 2223,
+            "correct_added": 346,
+            "correct_displaced": 340,
+            "net_hits": 6
+          }
+        },
+        "equal_loss_bags": {
+          "all": {
+            "changed_rankings": 4921,
+            "changed_membership": 3504,
+            "swaps": 5008,
+            "correct_added": 444,
+            "correct_displaced": 425,
+            "net_hits": 19
+          },
+          "over_50_hidden": {
+            "changed_rankings": 2069,
+            "changed_membership": 1433,
+            "swaps": 2016,
+            "correct_added": 313,
+            "correct_displaced": 308,
+            "net_hits": 5
+          }
+        },
+        "r16": {
+          "all": {
+            "changed_rankings": 4311,
+            "changed_membership": 658,
+            "swaps": 676,
+            "correct_added": 64,
+            "correct_displaced": 60,
+            "net_hits": 4
+          },
+          "over_50_hidden": {
+            "changed_rankings": 1784,
+            "changed_membership": 274,
+            "swaps": 283,
+            "correct_added": 52,
+            "correct_displaced": 46,
+            "net_hits": 6
+          }
+        }
+      },
+      "r16": {
+        "point_single": {
+          "all": {
+            "changed_rankings": 4812,
+            "changed_membership": 3457,
+            "swaps": 4986,
+            "correct_added": 421,
+            "correct_displaced": 416,
+            "net_hits": 5
+          },
+          "over_50_hidden": {
+            "changed_rankings": 2015,
+            "changed_membership": 1413,
+            "swaps": 2013,
+            "correct_added": 295,
+            "correct_displaced": 306,
+            "net_hits": -11
+          }
+        },
+        "paired_single": {
+          "all": {
+            "changed_rankings": 4992,
+            "changed_membership": 3901,
+            "swaps": 6069,
+            "correct_added": 506,
+            "correct_displaced": 523,
+            "net_hits": -17
+          },
+          "over_50_hidden": {
+            "changed_rankings": 2112,
+            "changed_membership": 1597,
+            "swaps": 2443,
+            "correct_added": 356,
+            "correct_displaced": 379,
+            "net_hits": -23
+          }
+        },
+        "point_bag": {
+          "all": {
+            "changed_rankings": 4802,
+            "changed_membership": 3409,
+            "swaps": 4792,
+            "correct_added": 421,
+            "correct_displaced": 396,
+            "net_hits": 25
+          },
+          "over_50_hidden": {
+            "changed_rankings": 2011,
+            "changed_membership": 1393,
+            "swaps": 1937,
+            "correct_added": 299,
+            "correct_displaced": 290,
+            "net_hits": 9
+          }
+        },
+        "paired_bag": {
+          "all": {
+            "changed_rankings": 4976,
+            "changed_membership": 3791,
+            "swaps": 5676,
+            "correct_added": 499,
+            "correct_displaced": 493,
+            "net_hits": 6
+          },
+          "over_50_hidden": {
+            "changed_rankings": 2102,
+            "changed_membership": 1550,
+            "swaps": 2286,
+            "correct_added": 356,
+            "correct_displaced": 356,
+            "net_hits": 0
+          }
+        },
+        "equal_loss_bags": {
+          "all": {
+            "changed_rankings": 4923,
+            "changed_membership": 3593,
+            "swaps": 5165,
+            "correct_added": 459,
+            "correct_displaced": 444,
+            "net_hits": 15
+          },
+          "over_50_hidden": {
+            "changed_rankings": 2071,
+            "changed_membership": 1473,
+            "swaps": 2090,
+            "correct_added": 327,
+            "correct_displaced": 328,
+            "net_hits": -1
+          }
+        },
+        "r13": {
+          "all": {
+            "changed_rankings": 4311,
+            "changed_membership": 658,
+            "swaps": 676,
+            "correct_added": 60,
+            "correct_displaced": 64,
+            "net_hits": -4
+          },
+          "over_50_hidden": {
+            "changed_rankings": 1784,
+            "changed_membership": 274,
+            "swaps": 283,
+            "correct_added": 46,
+            "correct_displaced": 52,
+            "net_hits": -6
+          }
+        }
+      }
+    }
+  }
+}

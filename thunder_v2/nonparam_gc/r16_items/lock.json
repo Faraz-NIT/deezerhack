@@ -1,0 +1,69 @@
+{
+  "variant": "item-side R16 scores within top 120; original score for missing neighbor",
+  "grid": [
+    0,
+    0.025,
+    0.1,
+    0.25,
+    1
+  ],
+  "selection": "highest harmonic on rows 62000:63500; weaker weight on tie",
+  "selected": 0.025,
+  "development": {
+    "0": {
+      "playlists": 1500,
+      "harmonic": 0.22227250472498797,
+      "ndcg": 0.2507449966367018,
+      "recall": 0.199606832435334,
+      "plain_recall": 0.19754923913377603,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "membership_slots": 0,
+      "changed_playlists": 0
+    },
+    "0.025": {
+      "playlists": 1500,
+      "harmonic": 0.2223682065961482,
+      "ndcg": 0.25081042068133086,
+      "recall": 0.19971973940072177,
+      "plain_recall": 0.1976619477622954,
+      "correct_added": 10,
+      "correct_displaced": 6,
+      "membership_slots": 86,
+      "changed_playlists": 81
+    },
+    "0.1": {
+      "playlists": 1500,
+      "harmonic": 0.22216346302938988,
+      "ndcg": 0.2507854528555191,
+      "recall": 0.19940544227827525,
+      "plain_recall": 0.19733170445491857,
+      "correct_added": 31,
+      "correct_displaced": 26,
+      "membership_slots": 285,
+      "changed_playlists": 270
+    },
+    "0.25": {
+      "playlists": 1500,
+      "harmonic": 0.22200353200412073,
+      "ndcg": 0.25054372578377404,
+      "recall": 0.19930059794372576,
+      "plain_recall": 0.19723504669130992,
+      "correct_added": 61,
+      "correct_displaced": 69,
+      "membership_slots": 635,
+      "changed_playlists": 562
+    },
+    "1": {
+      "playlists": 1500,
+      "harmonic": 0.22162031056067352,
+      "ndcg": 0.24983944143763234,
+      "recall": 0.19912888907114545,
+      "plain_recall": 0.1971762246811942,
+      "correct_added": 218,
+      "correct_displaced": 251,
+      "membership_slots": 2271,
+      "changed_playlists": 1192
+    }
+  }
+}

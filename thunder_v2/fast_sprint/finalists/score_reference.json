@@ -1,0 +1,18 @@
+{
+  "development": {
+    "r16": "4ffbeb7c473d930749450389555b41b958bec8bb6f6240853826d1765298bae8",
+    "joint": "362580cf9ec522f1d77740d677e838cf1a50134b8b811e85036f1e288a9cfc73"
+  },
+  "fixed": {
+    "r16": "82a09eec6dbcfa2cf8d20dc565fd86b6c1f61a9c9fa79447d775e4ad33c48c63",
+    "joint": "7ad66e5669799ae55bc53414b51985f5cac875669cdfcaf60b5baec1cff6bb1a"
+  },
+  "reserve": {
+    "r16": "a93db356237b13ceb59bb2f77a3714a9c00213e528faef1f60062865fb09fb0f",
+    "joint": "6d7b33b584f9171cf7c88491b3b9dba93878b18bd27070f82177fe76d7529b11"
+  },
+  "test": {
+    "r16": "ea6c884fcd72fd9cde79c81271606b2cd7761e55211123c571a79c58de657e08",
+    "joint": "c07ad737c7f74f55f1ed468710b24427a190f3f04097bf5bca5ab520751c74df"
+  }
+}

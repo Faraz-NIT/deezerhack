@@ -1,0 +1,17 @@
+{
+  "artifacts": {
+    "blind_ranks.npz": "fb945b0f08ebd1f93aa52d2f6ccaa9bb3de619fcc749dc3599b7f158d457f238",
+    "candidate_lists.npz": "a130ecf17c705db6a2c8739503bc073291afef6b25bd2422485eb8118b275ffb",
+    "protocol.json": "074defa227b4968d1dc4d025f89d8e43b42f2ed7948deb1fc29b137d877faeb8",
+    "roster.json": "e8f62ab102d1f5edfdf1a254c40fe92df3dd1a5f397a9ec901dd32bccb1b7d4d",
+    "visible.npz": "46ca057acaee5cd12e1e1eac1e16a3ae21e73613e87a87c8ba190659cc6b395f",
+    "native.npz": "be6b3534cd576d8a619e07db56c72872d5bdb4a5bfcf8e08223a3015b26183b5",
+    "queries.npy": "942bc7a29ca5f0251599d36c76ede336d9a5fccd3cdd52fdba29b2c92c8caf1f",
+    "pair_ranks.npz": "e7b2b6730ef33a1a18748a738183989ff6f7863732fe0a4c7613806dc88517f2",
+    "stronger/ranks.npz": "e3f594ea6a69f8a0ab2a7ec6f0986475711ed7e9f45f0d41f79d5fcb1b4468ab",
+    "stronger/protocol.json": "7e1473a599378c9da2b1cbe8a9dbaac319929f532ba643091b86c8354dae2b39"
+  },
+  "previous_lock": "ae408324f4ac2a7e62d8a763a1ac6229d71cf0a8e250ef5b27cb4a3bff8000d0",
+  "pair_weight": 0.25,
+  "single_weight": 0.75
+}

@@ -1,0 +1,56 @@
+{
+  "parent_rows_replayed": 10000,
+  "catalog_metadata_ids": 8249131,
+  "new_donor_rows": 200000,
+  "exact_heldout_donor_aliases_excluded": 110000,
+  "raw_views_audited_for_labels_and_negatives": 2000,
+  "measured_models": {
+    "parent": {
+      "fixed_score": 0.22780176570554186,
+      "fixed_ndcg50": 0.25531247992787603,
+      "fixed_recall50": 0.20564308351365687,
+      "changed_track_lists": 0,
+      "newly_admitted_tracks": 0,
+      "newly_admitted_hidden_tracks": 0
+    },
+    "native": {
+      "fixed_score": 0.22777147365575284,
+      "fixed_ndcg50": 0.2553004102087536,
+      "fixed_recall50": 0.20560154497386612,
+      "changed_track_lists": 3297,
+      "newly_admitted_tracks": 4701,
+      "newly_admitted_hidden_tracks": 327
+    },
+    "fixed_replay": {
+      "fixed_score": 0.22777419654548017,
+      "fixed_ndcg50": 0.25531281052193877,
+      "fixed_recall50": 0.20559794028802042,
+      "changed_track_lists": 3183,
+      "newly_admitted_tracks": 4322,
+      "newly_admitted_hidden_tracks": 315
+    },
+    "fresh_two_views": {
+      "fixed_score": 0.22777046433834539,
+      "fixed_ndcg50": 0.25531331487998915,
+      "fixed_recall50": 0.2055915316369122,
+      "changed_track_lists": 3192,
+      "newly_admitted_tracks": 4348,
+      "newly_admitted_hidden_tracks": 314
+    }
+  },
+  "checkpoint_hashes": {
+    "fixed_replay.pt": "b1dc8ea2f496ca6fa4facdd3ea86d416cc84885befc017d3151a991c9c4e54e9",
+    "fresh_two_views.pt": "89be8c3430daeda6a7affe2dcbcc20e8d2af08ffd2b5ac85e9efd6e727b59f29"
+  },
+  "archived_native_provenance": {
+    "model_paths": [
+      "nn/runB/last.pt",
+      "nn/runC/last.pt"
+    ],
+    "raw_training_aliases_excluded": 110000,
+    "development_reference_in_training_gradients": false,
+    "raw_training_pool_included_all_new_donor_rows": true,
+    "runB_noeval": true,
+    "runC_validation_monitoring": true
+  }
+}

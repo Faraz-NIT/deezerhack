@@ -1,0 +1,19 @@
+{
+  "joint_selection_winner": "spectral_projector_0.025",
+  "rows": 10000,
+  "modified": 7774,
+  "metrics": [
+    {
+      "name": "parent",
+      "ndcg": 0.25508473811997256,
+      "recall": 0.20555013273694556,
+      "score": 0.2276540709225461
+    },
+    {
+      "name": "selected",
+      "ndcg": 0.2551419078390699,
+      "recall": 0.20556745125187686,
+      "score": 0.22768745920642408
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "training": {
+    "content": "up to 32 evenly spaced tracks with normalized collaborative embeddings",
+    "sample": 213793,
+    "clusters": 200,
+    "coherent": 196,
+    "fit_examples": 194378,
+    "validation_examples": 14916,
+    "title_disjoint_topic_accuracy": 0.3401045799255371,
+    "most_common_accuracy": 0.015084473049074818
+  },
+  "method": "200 content topics, 2% theme-purity filter, 7-epoch title classifier adapter on frozen multilingual E5; 32 distinct other titles vote on R16's top 120; only title-only evaluation queries change",
+  "donors": 889999,
+  "excluded_holdout": 110000,
+  "query_titles": 1417,
+  "candidate_tracks": 57253,
+  "supervision": "collaborative track vectors rather than pretrained track-text vectors",
+  "selection": {
+    "0.0": {
+      "overall": {
+        "ndcg": 0.2507449966367018,
+        "recall": 0.199606832435334,
+        "harmonic": 0.22227250472498797
+      },
+      "title_only": {
+        "ndcg": 0.11929893146128545,
+        "recall": 0.08834443371616922,
+        "harmonic": 0.1015144070111197
+      },
+      "title_only_count": 139,
+      "added": 0,
+      "displaced": 0,
+      "membership_slots": 0
+    },
+    "0.025": {
+      "overall": {
+        "ndcg": 0.2506395687118326,
+        "recall": 0.1994510905724295,
+        "harmonic": 0.2221345157425548
+      },
+      "title_only": {
+        "ndcg": 0.1182476558571767,
+        "recall": 0.08679145217723554,
+        "harmonic": 0.10010661738419104
+      },
+      "title_only_count": 139,
+      "added": 2,
+      "displaced": 10,
+      "membership_slots": 153
+    },
+    "0.075": {
+      "overall": {
+        "ndcg": 0.2507268693418049,
+        "recall": 0.19954496332599897,
+        "harmonic": 0.22222702073644687
+      },
+      "title_only": {
+        "ndcg": 0.11911817495946408,
+        "recall": 0.08772750527550649,
+        "harmonic": 0.10104093361093418
+      },
+      "title_only_count": 139,
+      "added": 14,
+      "displaced": 19,
+      "membership_slots": 411
+    },
+    "0.15": {
+      "overall": {
+        "ndcg": 0.2505848133405676,
+        "recall": 0.19931641100413214,
+        "harmonic": 0.22202947200212797
+      },
+      "title_only": {
+        "ndcg": 0.11770166212661337,
+        "recall": 0.08544849351899984,
+        "harmonic": 0.09901473795517231
+      },
+      "title_only_count": 139,
+      "added": 31,
+      "displaced": 41,
+      "membership_slots": 746
+    },
+    "0.3": {
+      "overall": {
+        "ndcg": 0.2503674566790906,
+        "recall": 0.19897163832324347,
+        "harmonic": 0.2217301970486391
+      },
+      "title_only": {
+        "ndcg": 0.11553428800932201,
+        "recall": 0.08201058929361414,
+        "harmonic": 0.09592792455693618
+      },
+      "title_only_count": 139,
+      "added": 46,
+      "displaced": 75,
+      "membership_slots": 1179
+    }
+  },
+  "weights": [
+    0.0,
+    0.025,
+    0.075,
+    0.15,
+    0.3
+  ],
+  "chosen": 0.0
+}

@@ -1,0 +1,423 @@
+{
+  "fit_rows": [
+    70000,
+    80000
+  ],
+  "fit_playlists": 10000,
+  "neighbors": 16,
+  "neighbors_by": "weighted predicted-track and visible-seed bags, cosine, 16 uniform neighbors",
+  "prior": "within-scenario R16 rank hit rate via monotone regression, outside prior 60% of rank 50",
+  "paper": "https://doi.org/10.3390/app16199947",
+  "selection": {
+    "residual": [
+      0.22227250472498797,
+      0.22220557364572296,
+      0.22019949356083154,
+      0.20872389753268816,
+      0.1708158422543248
+    ],
+    "ordinary": [
+      0.22227250472498797,
+      0.22223440174813447,
+      0.22019799121713987,
+      0.21109864974320539,
+      0.17887843796697644
+    ],
+    "shuffled": [
+      0.22227250472498797,
+      0.22227664986717335,
+      0.2207283823216463,
+      0.21574904514316623,
+      0.1898229293480126
+    ]
+  },
+  "weights": {
+    "residual": 0.0,
+    "ordinary": 0.0,
+    "shuffled": 0.04
+  },
+  "confirmation": {
+    "residual_locked": {
+      "parent": 0.2325191319606176,
+      "score": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "slots": 0,
+      "playlists": 0
+    },
+    "residual_matched": {
+      "parent": 0.2325191319606176,
+      "score": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "slots": 0,
+      "playlists": 0
+    },
+    "residual_active": {
+      "parent": 0.2325191319606176,
+      "score": 0.23111000520105499,
+      "ndcg": 0.25963532186364063,
+      "recall": 0.2082321891468963,
+      "paired_95": [
+        -0.002176224939426306,
+        -0.0007489316094360747
+      ],
+      "correct_added": 15,
+      "correct_displaced": 151,
+      "slots": 718,
+      "playlists": 192
+    },
+    "ordinary_locked": {
+      "parent": 0.2325191319606176,
+      "score": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "slots": 0,
+      "playlists": 0
+    },
+    "ordinary_matched": {
+      "parent": 0.2325191319606176,
+      "score": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "slots": 0,
+      "playlists": 0
+    },
+    "ordinary_active": {
+      "parent": 0.2325191319606176,
+      "score": 0.2312500723596973,
+      "ndcg": 0.25967884106865874,
+      "recall": 0.20843167188038061,
+      "paired_95": [
+        -0.002049879617720387,
+        -0.0006033649998006906
+      ],
+      "correct_added": 17,
+      "correct_displaced": 149,
+      "slots": 765,
+      "playlists": 219
+    },
+    "shuffled_locked": {
+      "parent": 0.2325191319606176,
+      "score": 0.2325012205945462,
+      "ndcg": 0.2612614778109931,
+      "recall": 0.2094450351441545,
+      "paired_95": [
+        -4.262170107117505e-05,
+        2.8164137930302646e-07
+      ],
+      "correct_added": 0,
+      "correct_displaced": 1,
+      "slots": 30,
+      "playlists": 8
+    },
+    "shuffled_matched": {
+      "parent": 0.2325191319606176,
+      "score": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "slots": 0,
+      "playlists": 0
+    },
+    "shuffled_active": {
+      "parent": 0.2325191319606176,
+      "score": 0.2313102046037496,
+      "ndcg": 0.25984182098986347,
+      "recall": 0.20842441427576197,
+      "paired_95": [
+        -0.0019801530016622876,
+        -0.000586454329557469
+      ],
+      "correct_added": 0,
+      "correct_displaced": 128,
+      "slots": 524,
+      "playlists": 41
+    }
+  },
+  "fixed": {
+    "residual_locked": {
+      "parent": 0.227868153103115,
+      "score": 0.227868153103115,
+      "ndcg": 0.2553894447338778,
+      "recall": 0.20570135245249843,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "slots": 0,
+      "playlists": 0
+    },
+    "residual_matched": {
+      "parent": 0.227868153103115,
+      "score": 0.227868153103115,
+      "ndcg": 0.2553894447338778,
+      "recall": 0.20570135245249843,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "slots": 0,
+      "playlists": 0
+    },
+    "residual_active": {
+      "parent": 0.227868153103115,
+      "score": 0.2265497821595988,
+      "ndcg": 0.2539701370689191,
+      "recall": 0.2044734305822122,
+      "paired_95": [
+        -0.0016239933667417015,
+        -0.0010370002081295409
+      ],
+      "correct_added": 116,
+      "correct_displaced": 800,
+      "slots": 5375,
+      "playlists": 1371
+    },
+    "ordinary_locked": {
+      "parent": 0.227868153103115,
+      "score": 0.227868153103115,
+      "ndcg": 0.2553894447338778,
+      "recall": 0.20570135245249843,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "slots": 0,
+      "playlists": 0
+    },
+    "ordinary_matched": {
+      "parent": 0.227868153103115,
+      "score": 0.227868153103115,
+      "ndcg": 0.2553894447338778,
+      "recall": 0.20570135245249843,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "slots": 0,
+      "playlists": 0
+    },
+    "ordinary_active": {
+      "parent": 0.227868153103115,
+      "score": 0.22649607290012153,
+      "ndcg": 0.2538323327592659,
+      "recall": 0.20447527943875388,
+      "paired_95": [
+        -0.0016962419422652919,
+        -0.0010861046161619904
+      ],
+      "correct_added": 159,
+      "correct_displaced": 862,
+      "slots": 5735,
+      "playlists": 1549
+    },
+    "shuffled_locked": {
+      "parent": 0.227868153103115,
+      "score": 0.2278418784644717,
+      "ndcg": 0.2553500234366304,
+      "recall": 0.20568410427400963,
+      "paired_95": [
+        -4.064669289527562e-05,
+        -1.3785699271813557e-05
+      ],
+      "correct_added": 0,
+      "correct_displaced": 14,
+      "slots": 111,
+      "playlists": 31
+    },
+    "shuffled_matched": {
+      "parent": 0.227868153103115,
+      "score": 0.227868153103115,
+      "ndcg": 0.2553894447338778,
+      "recall": 0.20570135245249843,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "slots": 0,
+      "playlists": 0
+    },
+    "shuffled_active": {
+      "parent": 0.227868153103115,
+      "score": 0.2265788609390799,
+      "ndcg": 0.25409624315292506,
+      "recall": 0.20443910434911328,
+      "paired_95": [
+        -0.0015939730322616752,
+        -0.0010125228241789344
+      ],
+      "correct_added": 0,
+      "correct_displaced": 678,
+      "slots": 3930,
+      "playlists": 295
+    }
+  },
+  "reserve": {
+    "residual_locked": {
+      "parent": 0.2250183720630882,
+      "score": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "slots": 0,
+      "playlists": 0
+    },
+    "residual_matched": {
+      "parent": 0.2250183720630882,
+      "score": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "slots": 0,
+      "playlists": 0
+    },
+    "residual_active": {
+      "parent": 0.2250183720630882,
+      "score": 0.22337759662992893,
+      "ndcg": 0.2507054889760716,
+      "recall": 0.2014218196501557,
+      "paired_95": [
+        -0.0021350772904420853,
+        -0.0011983361379887885
+      ],
+      "correct_added": 54,
+      "correct_displaced": 392,
+      "slots": 2704,
+      "playlists": 731
+    },
+    "ordinary_locked": {
+      "parent": 0.2250183720630882,
+      "score": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "slots": 0,
+      "playlists": 0
+    },
+    "ordinary_matched": {
+      "parent": 0.2250183720630882,
+      "score": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "slots": 0,
+      "playlists": 0
+    },
+    "ordinary_active": {
+      "parent": 0.2250183720630882,
+      "score": 0.2233341656924972,
+      "ndcg": 0.2507042402185018,
+      "recall": 0.20135201043726264,
+      "paired_95": [
+        -0.0021853265870571416,
+        -0.0012454568909476323
+      ],
+      "correct_added": 72,
+      "correct_displaced": 407,
+      "slots": 2865,
+      "playlists": 823
+    },
+    "shuffled_locked": {
+      "parent": 0.2250183720630882,
+      "score": 0.22498580623171857,
+      "ndcg": 0.25223369416795804,
+      "recall": 0.20305095102841292,
+      "paired_95": [
+        -7.638245517630412e-05,
+        -1.580860870265004e-06
+      ],
+      "correct_added": 0,
+      "correct_displaced": 9,
+      "slots": 60,
+      "playlists": 23
+    },
+    "shuffled_matched": {
+      "parent": 0.2250183720630882,
+      "score": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "slots": 0,
+      "playlists": 0
+    },
+    "shuffled_active": {
+      "parent": 0.2250183720630882,
+      "score": 0.22355799116326666,
+      "ndcg": 0.250990072225051,
+      "recall": 0.20153150777032192,
+      "paired_95": [
+        -0.0019930980231696893,
+        -0.0010404225091658712
+      ],
+      "correct_added": 0,
+      "correct_displaced": 307,
+      "slots": 2018,
+      "playlists": 161
+    }
+  }
+}

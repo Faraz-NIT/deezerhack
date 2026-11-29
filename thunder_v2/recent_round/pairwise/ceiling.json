@@ -1,0 +1,41 @@
+{
+  "confirmation": {
+    "possible_hit_gains": 735,
+    "baseline": {
+      "harmonic": 0.2325191319606176,
+      "ndcg": 0.2612949386296183,
+      "recall": 0.20945260182413494
+    },
+    "perfect_one_slot": {
+      "harmonic": 0.2586739352390504,
+      "ndcg": 0.27476683956812864,
+      "recall": 0.24436183127976407
+    }
+  },
+  "fixed": {
+    "possible_hit_gains": 4822,
+    "baseline": {
+      "harmonic": 0.227868153103115,
+      "ndcg": 0.25538944473387776,
+      "recall": 0.2057013524524984
+    },
+    "perfect_one_slot": {
+      "harmonic": 0.25092558853967256,
+      "ndcg": 0.2681108509688283,
+      "recall": 0.2358106890134069
+    }
+  },
+  "reserve": {
+    "possible_hit_gains": 2384,
+    "baseline": {
+      "harmonic": 0.2250183720630882,
+      "ndcg": 0.25225959348185084,
+      "recall": 0.20308721848545097
+    },
+    "perfect_one_slot": {
+      "harmonic": 0.2483221359599222,
+      "ndcg": 0.26514835325499025,
+      "recall": 0.2335040542772858
+    }
+  }
+}

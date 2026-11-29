@@ -1,0 +1,250 @@
+{
+  "selection": {
+    "parent": {
+      "score": 0.22227250472498797,
+      "delta": 0.0,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "locked": {
+      "score": 0.22227250472498797,
+      "delta": 0.0,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "conditional_fixed": {
+      "score": 0.2222659384789968,
+      "delta": -6.5662459911575155e-06,
+      "correct_added": 1,
+      "correct_displaced": 2,
+      "paired95": [
+        -1.974051136076696e-05,
+        0.0
+      ]
+    },
+    "static_fixed": {
+      "score": 0.2222659384789968,
+      "delta": -6.5662459911575155e-06,
+      "correct_added": 1,
+      "correct_displaced": 2,
+      "paired95": [
+        -1.974051136076696e-05,
+        0.0
+      ]
+    },
+    "static_matched": {
+      "score": 0.22227250472498797,
+      "delta": 0.0,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "candidate_coverage": {
+      "seed_playlists": 1360,
+      "static_unique_hits": 102,
+      "conditional_unique_hits": 75,
+      "conditional_minus_static_recall120": -0.0005800179315495832,
+      "paired95": [
+        -0.001651680283209817,
+        0.00022266200827563538
+      ]
+    }
+  },
+  "confirmation": {
+    "parent": {
+      "score": 0.2325191319606176,
+      "delta": 0.0,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "locked": {
+      "score": 0.2325191319606176,
+      "delta": 0.0,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "conditional_fixed": {
+      "score": 0.2325191319606176,
+      "delta": 0.0,
+      "correct_added": 2,
+      "correct_displaced": 2,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "static_fixed": {
+      "score": 0.2325191319606176,
+      "delta": 0.0,
+      "correct_added": 1,
+      "correct_displaced": 1,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "static_matched": {
+      "score": 0.2325191319606176,
+      "delta": 0.0,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "candidate_coverage": {
+      "seed_playlists": 1357,
+      "static_unique_hits": 109,
+      "conditional_unique_hits": 103,
+      "conditional_minus_static_recall120": 0.0009807936932199764,
+      "paired95": [
+        -0.00027834385231674454,
+        0.003199203310019718
+      ]
+    }
+  },
+  "fixed": {
+    "parent": {
+      "score": 0.227868153103115,
+      "delta": 0.0,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "locked": {
+      "score": 0.227868153103115,
+      "delta": 0.0,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "conditional_fixed": {
+      "score": 0.22786001426333538,
+      "delta": -8.138839779625595e-06,
+      "correct_added": 5,
+      "correct_displaced": 7,
+      "paired95": [
+        -2.6044070098162758e-05,
+        7.062301185904726e-06
+      ]
+    },
+    "static_fixed": {
+      "score": 0.22785567861114916,
+      "delta": -1.2474491965841494e-05,
+      "correct_added": 6,
+      "correct_displaced": 11,
+      "paired95": [
+        -3.052253147726169e-05,
+        3.6668744367376852e-06
+      ]
+    },
+    "static_matched": {
+      "score": 0.227868153103115,
+      "delta": 0.0,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "candidate_coverage": {
+      "seed_playlists": 8950,
+      "static_unique_hits": 698,
+      "conditional_unique_hits": 654,
+      "conditional_minus_static_recall120": -0.0003399533880014964,
+      "paired95": [
+        -0.0007446430048968382,
+        6.489707015713387e-05
+      ]
+    }
+  },
+  "reserve": {
+    "parent": {
+      "score": 0.2250183720630882,
+      "delta": 0.0,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "locked": {
+      "score": 0.2250183720630882,
+      "delta": 0.0,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "conditional_fixed": {
+      "score": 0.22501428425841322,
+      "delta": -4.087804674979267e-06,
+      "correct_added": 3,
+      "correct_displaced": 4,
+      "paired95": [
+        -1.6721276618798798e-05,
+        5.069321715687331e-06
+      ]
+    },
+    "static_fixed": {
+      "score": 0.22503780056014572,
+      "delta": 1.9428497057522032e-05,
+      "correct_added": 6,
+      "correct_displaced": 4,
+      "paired95": [
+        -5.588796891138614e-06,
+        5.8253934218468324e-05
+      ]
+    },
+    "static_matched": {
+      "score": 0.2250183720630882,
+      "delta": 0.0,
+      "correct_added": 0,
+      "correct_displaced": 0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    },
+    "candidate_coverage": {
+      "seed_playlists": 4443,
+      "static_unique_hits": 366,
+      "conditional_unique_hits": 381,
+      "conditional_minus_static_recall120": -6.85492371105682e-05,
+      "paired95": [
+        -0.0004887532480874618,
+        0.0003131991062017278
+      ]
+    }
+  }
+}

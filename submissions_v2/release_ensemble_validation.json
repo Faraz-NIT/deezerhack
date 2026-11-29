@@ -1,0 +1,1165 @@
+{
+  "method": "Weighted top-50 rank points: 51 minus one-based rank, zero if absent. Ties use the contributing model ranks in descending weight order, then the model order listed in the recipe. Only eligible unseen tracks may be returned.",
+  "selection": {
+    "criterion": "Maximize the smaller harmonic-score gain over R16 across even and odd development rows. Break ties by pooled score and then R16 weight.",
+    "grid_size": 59,
+    "development_rows": [
+      60000,
+      63500
+    ],
+    "weights": {
+      "r16_paired_taste": 0.45,
+      "joint_tower": 0.15,
+      "r13_native": 0.2,
+      "equal_six_ranker": 0.2,
+      "xenc3_stack": 0.0
+    },
+    "development_score": 0.2220118302688565,
+    "r16_development_score": 0.22196906438720004,
+    "development_fold_deltas": [
+      4.243568923639751e-05,
+      4.6448724193182134e-05
+    ],
+    "trials": [
+      {
+        "weights": {
+          "r16_paired_taste": 0.0,
+          "joint_tower": 0.0,
+          "r13_native": 0.8,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.2
+        },
+        "score": 0.22167442557120212,
+        "fold_deltas": [
+          -3.797760498822078e-05,
+          -0.0005407373284458394
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.0,
+          "joint_tower": 0.48,
+          "r13_native": 0.16,
+          "equal_six_ranker": 0.16,
+          "xenc3_stack": 0.2
+        },
+        "score": 0.22177956270438698,
+        "fold_deltas": [
+          -1.2639745662484936e-05,
+          -0.00035344891329172623
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.0,
+          "joint_tower": 0.54,
+          "r13_native": 0.18,
+          "equal_six_ranker": 0.18,
+          "xenc3_stack": 0.1
+        },
+        "score": 0.22198007241692855,
+        "fold_deltas": [
+          0.00012024558165507626,
+          -8.955092873477732e-05
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.0,
+          "joint_tower": 0.57,
+          "r13_native": 0.19,
+          "equal_six_ranker": 0.19,
+          "xenc3_stack": 0.05
+        },
+        "score": 0.22193680730971624,
+        "fold_deltas": [
+          0.00012504482969080688,
+          -0.00018026608464161153
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.0,
+          "joint_tower": 0.6,
+          "r13_native": 0.2,
+          "equal_six_ranker": 0.2,
+          "xenc3_stack": 0.0
+        },
+        "score": 0.22200646773746152,
+        "fold_deltas": [
+          0.00016011198542836835,
+          -7.763925456671927e-05
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.0,
+          "joint_tower": 0.64,
+          "r13_native": 0.08,
+          "equal_six_ranker": 0.08,
+          "xenc3_stack": 0.2
+        },
+        "score": 0.22175857516621925,
+        "fold_deltas": [
+          -5.847268627537372e-05,
+          -0.0003496426488707183
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.0,
+          "joint_tower": 0.72,
+          "r13_native": 0.09,
+          "equal_six_ranker": 0.09,
+          "xenc3_stack": 0.1
+        },
+        "score": 0.22196446450657084,
+        "fold_deltas": [
+          0.0001936773772167888,
+          -0.0001932731686918321
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.0,
+          "joint_tower": 0.76,
+          "r13_native": 0.095,
+          "equal_six_ranker": 0.095,
+          "xenc3_stack": 0.05
+        },
+        "score": 0.22192558444221042,
+        "fold_deltas": [
+          0.00011589075412885008,
+          -0.00019333788696448972
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.0,
+          "joint_tower": 0.8,
+          "r13_native": 0.0,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.2
+        },
+        "score": 0.22172922020481647,
+        "fold_deltas": [
+          -5.9099609175189416e-05,
+          -0.00040452883808328455
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.0,
+          "joint_tower": 0.8,
+          "r13_native": 0.1,
+          "equal_six_ranker": 0.1,
+          "xenc3_stack": 0.0
+        },
+        "score": 0.2219972300629299,
+        "fold_deltas": [
+          0.00015145356384935194,
+          -8.692526873391171e-05
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.0,
+          "joint_tower": 0.9,
+          "r13_native": 0.0,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.1
+        },
+        "score": 0.22196698681548355,
+        "fold_deltas": [
+          0.00020380712381359856,
+          -0.00019720466202602371
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.0,
+          "joint_tower": 0.95,
+          "r13_native": 0.0,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.05
+        },
+        "score": 0.22194286509458963,
+        "fold_deltas": [
+          0.00013173640398822517,
+          -0.0001740859969913966
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.12,
+          "joint_tower": 0.36,
+          "r13_native": 0.16,
+          "equal_six_ranker": 0.16,
+          "xenc3_stack": 0.2
+        },
+        "score": 0.22181124219825168,
+        "fold_deltas": [
+          2.3401339205142424e-05,
+          -0.0003261947166391388
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.135,
+          "joint_tower": 0.405,
+          "r13_native": 0.18,
+          "equal_six_ranker": 0.18,
+          "xenc3_stack": 0.1
+        },
+        "score": 0.22195139574223027,
+        "fold_deltas": [
+          5.9227629422120565e-05,
+          -8.264865474161276e-05
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.1425,
+          "joint_tower": 0.4275,
+          "r13_native": 0.19,
+          "equal_six_ranker": 0.19,
+          "xenc3_stack": 0.05
+        },
+        "score": 0.22190255484325264,
+        "fold_deltas": [
+          4.433786591762079e-05,
+          -0.00017201359504748215
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.15,
+          "joint_tower": 0.45,
+          "r13_native": 0.2,
+          "equal_six_ranker": 0.2,
+          "xenc3_stack": 0.0
+        },
+        "score": 0.22196127341301136,
+        "fold_deltas": [
+          5.883160543779242e-05,
+          -7.212321249575049e-05
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.16,
+          "joint_tower": 0.48,
+          "r13_native": 0.08,
+          "equal_six_ranker": 0.08,
+          "xenc3_stack": 0.2
+        },
+        "score": 0.22182924919446487,
+        "fold_deltas": [
+          7.520225197760189e-06,
+          -0.00027491989966269004
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.18,
+          "joint_tower": 0.54,
+          "r13_native": 0.09,
+          "equal_six_ranker": 0.09,
+          "xenc3_stack": 0.1
+        },
+        "score": 0.22195448636653486,
+        "fold_deltas": [
+          9.747048049010831e-05,
+          -0.0001162899872658163
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.19,
+          "joint_tower": 0.57,
+          "r13_native": 0.095,
+          "equal_six_ranker": 0.095,
+          "xenc3_stack": 0.05
+        },
+        "score": 0.2219409316203722,
+        "fold_deltas": [
+          0.00011041233793718241,
+          -0.00015802754012803066
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.2,
+          "joint_tower": 0.6,
+          "r13_native": 0.0,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.2
+        },
+        "score": 0.22178698430930188,
+        "fold_deltas": [
+          -4.021563411893414e-05,
+          -0.000311235416640826
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.2,
+          "joint_tower": 0.6,
+          "r13_native": 0.1,
+          "equal_six_ranker": 0.1,
+          "xenc3_stack": 0.0
+        },
+        "score": 0.2220043583781662,
+        "fold_deltas": [
+          0.00015761054502294591,
+          -7.932241648087035e-05
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.225,
+          "joint_tower": 0.675,
+          "r13_native": 0.0,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.1
+        },
+        "score": 0.22186172652781655,
+        "fold_deltas": [
+          3.622976928224775e-05,
+          -0.00023929365264871438
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.2375,
+          "joint_tower": 0.7125,
+          "r13_native": 0.0,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.05
+        },
+        "score": 0.22191661630749795,
+        "fold_deltas": [
+          9.984944215549185e-05,
+          -0.00019519360986339218
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.24,
+          "joint_tower": 0.24,
+          "r13_native": 0.16,
+          "equal_six_ranker": 0.16,
+          "xenc3_stack": 0.2
+        },
+        "score": 0.2217414432979605,
+        "fold_deltas": [
+          -7.065519835564027e-06,
+          -0.0004385561289326212
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.25,
+          "joint_tower": 0.75,
+          "r13_native": 0.0,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.0
+        },
+        "score": 0.2219878511011235,
+        "fold_deltas": [
+          0.00014407958599593762,
+          -9.836765597695529e-05
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.27,
+          "joint_tower": 0.27,
+          "r13_native": 0.18,
+          "equal_six_ranker": 0.18,
+          "xenc3_stack": 0.1
+        },
+        "score": 0.22187094449755343,
+        "fold_deltas": [
+          -8.413101273085921e-06,
+          -0.00017971662219282147
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.285,
+          "joint_tower": 0.285,
+          "r13_native": 0.19,
+          "equal_six_ranker": 0.19,
+          "xenc3_stack": 0.05
+        },
+        "score": 0.2218811473308061,
+        "fold_deltas": [
+          3.639034546665254e-05,
+          -0.00020683377888988663
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.3,
+          "joint_tower": 0.3,
+          "r13_native": 0.2,
+          "equal_six_ranker": 0.2,
+          "xenc3_stack": 0.0
+        },
+        "score": 0.22190877532316666,
+        "fold_deltas": [
+          -4.491736891404363e-06,
+          -0.00011226793795346413
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.32,
+          "joint_tower": 0.32,
+          "r13_native": 0.08,
+          "equal_six_ranker": 0.08,
+          "xenc3_stack": 0.2
+        },
+        "score": 0.22181856849199955,
+        "fold_deltas": [
+          1.3002760687330639e-05,
+          -0.0003057166874078643
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.36,
+          "joint_tower": 0.12,
+          "r13_native": 0.16,
+          "equal_six_ranker": 0.16,
+          "xenc3_stack": 0.2
+        },
+        "score": 0.22167060962583926,
+        "fold_deltas": [
+          -2.8940533923327294e-05,
+          -0.0005588532266186386
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.36,
+          "joint_tower": 0.36,
+          "r13_native": 0.09,
+          "equal_six_ranker": 0.09,
+          "xenc3_stack": 0.1
+        },
+        "score": 0.22187086184190993,
+        "fold_deltas": [
+          -1.1977828908465993e-05,
+          -0.0001762711942841222
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.38,
+          "joint_tower": 0.38,
+          "r13_native": 0.095,
+          "equal_six_ranker": 0.095,
+          "xenc3_stack": 0.05
+        },
+        "score": 0.22193398670157422,
+        "fold_deltas": [
+          9.062603767800992e-05,
+          -0.00015374835393386355
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.4,
+          "joint_tower": 0.4,
+          "r13_native": 0.0,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.2
+        },
+        "score": 0.2218319825432503,
+        "fold_deltas": [
+          6.890428415090577e-06,
+          -0.000271809141160706
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.4,
+          "joint_tower": 0.4,
+          "r13_native": 0.1,
+          "equal_six_ranker": 0.1,
+          "xenc3_stack": 0.0
+        },
+        "score": 0.22196084588102125,
+        "fold_deltas": [
+          5.167107595765996e-05,
+          -6.525788101421903e-05
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.405,
+          "joint_tower": 0.135,
+          "r13_native": 0.18,
+          "equal_six_ranker": 0.18,
+          "xenc3_stack": 0.1
+        },
+        "score": 0.2218346130665869,
+        "fold_deltas": [
+          1.4272987017865946e-05,
+          -0.00027851027693215347
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.4275,
+          "joint_tower": 0.1425,
+          "r13_native": 0.19,
+          "equal_six_ranker": 0.19,
+          "xenc3_stack": 0.05
+        },
+        "score": 0.22190034177441187,
+        "fold_deltas": [
+          5.0233797530496727e-05,
+          -0.00018339162974062573
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.45,
+          "joint_tower": 0.15,
+          "r13_native": 0.2,
+          "equal_six_ranker": 0.2,
+          "xenc3_stack": 0.0
+        },
+        "score": 0.2220118302688565,
+        "fold_deltas": [
+          4.243568923639751e-05,
+          4.6448724193182134e-05
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.45,
+          "joint_tower": 0.45,
+          "r13_native": 0.0,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.1
+        },
+        "score": 0.22193522804118343,
+        "fold_deltas": [
+          5.417139559490969e-05,
+          -0.0001120569087679768
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.475,
+          "joint_tower": 0.475,
+          "r13_native": 0.0,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.05
+        },
+        "score": 0.22192445085030083,
+        "fold_deltas": [
+          0.00011172742669987579,
+          -0.00019524176019361517
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.48,
+          "joint_tower": 0.0,
+          "r13_native": 0.16,
+          "equal_six_ranker": 0.16,
+          "xenc3_stack": 0.2
+        },
+        "score": 0.22163380346136902,
+        "fold_deltas": [
+          -5.9610569230511556e-05,
+          -0.00060264800516735
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.48,
+          "joint_tower": 0.16,
+          "r13_native": 0.08,
+          "equal_six_ranker": 0.08,
+          "xenc3_stack": 0.2
+        },
+        "score": 0.22171679896167495,
+        "fold_deltas": [
+          -2.9564396206910315e-05,
+          -0.0004660690980085036
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.5,
+          "joint_tower": 0.5,
+          "r13_native": 0.0,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.0
+        },
+        "score": 0.22193503533087447,
+        "fold_deltas": [
+          3.1593813273694815e-05,
+          -0.00010095541204815928
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.54,
+          "joint_tower": 0.0,
+          "r13_native": 0.18,
+          "equal_six_ranker": 0.18,
+          "xenc3_stack": 0.1
+        },
+        "score": 0.2217409971059167,
+        "fold_deltas": [
+          -8.088373017878236e-05,
+          -0.00036977474598637317
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.54,
+          "joint_tower": 0.18,
+          "r13_native": 0.09,
+          "equal_six_ranker": 0.09,
+          "xenc3_stack": 0.1
+        },
+        "score": 0.22183427203119266,
+        "fold_deltas": [
+          -3.570136422742509e-06,
+          -0.00026171023686938355
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.57,
+          "joint_tower": 0.0,
+          "r13_native": 0.19,
+          "equal_six_ranker": 0.19,
+          "xenc3_stack": 0.05
+        },
+        "score": 0.22186034018422723,
+        "fold_deltas": [
+          3.30853690354016e-05,
+          -0.0002486159226771645
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.57,
+          "joint_tower": 0.19,
+          "r13_native": 0.095,
+          "equal_six_ranker": 0.095,
+          "xenc3_stack": 0.05
+        },
+        "score": 0.22188844653586853,
+        "fold_deltas": [
+          2.7138638105939084e-05,
+          -0.00018670184658445277
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.6,
+          "joint_tower": 0.0,
+          "r13_native": 0.2,
+          "equal_six_ranker": 0.2,
+          "xenc3_stack": 0.0
+        },
+        "score": 0.22196819482577299,
+        "fold_deltas": [
+          5.441836229469477e-06,
+          -7.382923796678265e-06
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.6,
+          "joint_tower": 0.2,
+          "r13_native": 0.0,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.2
+        },
+        "score": 0.22175572162467622,
+        "fold_deltas": [
+          -8.866276140578888e-06,
+          -0.0004119370892852747
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.6,
+          "joint_tower": 0.2,
+          "r13_native": 0.1,
+          "equal_six_ranker": 0.1,
+          "xenc3_stack": 0.0
+        },
+        "score": 0.22196926546667478,
+        "fold_deltas": [
+          -1.382311238973255e-06,
+          1.7652769058185136e-06
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.64,
+          "joint_tower": 0.0,
+          "r13_native": 0.08,
+          "equal_six_ranker": 0.08,
+          "xenc3_stack": 0.2
+        },
+        "score": 0.2216610812255158,
+        "fold_deltas": [
+          -9.253864847272308e-05,
+          -0.0005178909095126527
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.675,
+          "joint_tower": 0.225,
+          "r13_native": 0.0,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.1
+        },
+        "score": 0.22184322975609763,
+        "fold_deltas": [
+          -3.761463421478317e-05,
+          -0.0002077222894889541
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.7125,
+          "joint_tower": 0.2375,
+          "r13_native": 0.0,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.05
+        },
+        "score": 0.2218963753267833,
+        "fold_deltas": [
+          3.268465834868617e-05,
+          -0.0001767530903590553
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.72,
+          "joint_tower": 0.0,
+          "r13_native": 0.09,
+          "equal_six_ranker": 0.09,
+          "xenc3_stack": 0.1
+        },
+        "score": 0.22187948919109482,
+        "fold_deltas": [
+          5.054228744508227e-05,
+          -0.00022555007968680374
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.75,
+          "joint_tower": 0.25,
+          "r13_native": 0.0,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.0
+        },
+        "score": 0.2219666184014993,
+        "fold_deltas": [
+          -4.949848649959954e-06,
+          3.604916500865585e-07
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.76,
+          "joint_tower": 0.0,
+          "r13_native": 0.095,
+          "equal_six_ranker": 0.095,
+          "xenc3_stack": 0.05
+        },
+        "score": 0.22187717243238642,
+        "fold_deltas": [
+          5.2119995408078656e-05,
+          -0.00023513468789110314
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.8,
+          "joint_tower": 0.0,
+          "r13_native": 0.0,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.2
+        },
+        "score": 0.2216765674761422,
+        "fold_deltas": [
+          -0.00012710302123353223,
+          -0.000452494298221473
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.8,
+          "joint_tower": 0.0,
+          "r13_native": 0.1,
+          "equal_six_ranker": 0.1,
+          "xenc3_stack": 0.0
+        },
+        "score": 0.2219690651965795,
+        "fold_deltas": [
+          1.804912955205573e-08,
+          -1.6660387208711214e-08
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.9,
+          "joint_tower": 0.0,
+          "r13_native": 0.0,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.1
+        },
+        "score": 0.22188274190263146,
+        "fold_deltas": [
+          5.2170813716084785e-05,
+          -0.0002219597311044763
+        ]
+      },
+      {
+        "weights": {
+          "r16_paired_taste": 0.95,
+          "joint_tower": 0.0,
+          "r13_native": 0.0,
+          "equal_six_ranker": 0.0,
+          "xenc3_stack": 0.05
+        },
+        "score": 0.22187570870295895,
+        "fold_deltas": [
+          5.0445826585726605e-05,
+          -0.00023684689469991027
+        ]
+      }
+    ]
+  },
+  "holdout_sha256": "0951eeda6b9b443aff3a19fd66c820675e3da47ce3451d9ccdbc8526fa6d32c9",
+  "test_source_csv_sha256": {
+    "submission_val0.22786815_paired_taste.csv": "26642b52bffcc645f67bdc941059c42f9be8672b0d8a0ec03a7d13ce9604a04a",
+    "submission_experimental_val0.22792757_joint_tower.csv": "55602238284521572084318a345d545b78882a56b571dcb6f1811f9bdf551e36",
+    "submission_val0.22781389_native.csv": "5aa0f2874223a3e4b286fbfdf37d81c0b8fc673a8cc811798ecaa637cc2fc1b9",
+    "submission_val0.22780177_equal.csv": "7359af73ca09655235e4ff7a7f8501c47b721ffe12f9795ec50a3c27a5d7b9bb",
+    "submission_val0.22492409_xenc3stack.csv": "174a934f0e3674a6a6187dffd008ff6ec5de3ddbccda9b8bbaaa22a5f5e5fccd"
+  },
+  "scenario_weights": [
+    0.10028571428571428,
+    0.09742857142857143,
+    0.10142857142857142,
+    0.10314285714285715,
+    0.5,
+    0.09771428571428571
+  ],
+  "interval": "2000 paired, scenario-stratified playlist bootstrap draws",
+  "history": "Disjoint playlist windows for this ensemble. Earlier component selection and early stopping used historical validation data.",
+  "confirmation": {
+    "rows": [
+      63500,
+      65000
+    ],
+    "playlists": 1500,
+    "ensemble": {
+      "title_only": {
+        "ndcg": 0.1394361616895377,
+        "recall": 0.09984998173188252,
+        "score": 0.11636861205911211
+      },
+      "title_first_1": {
+        "ndcg": 0.24413226763472815,
+        "recall": 0.17035229585522735,
+        "score": 0.20067571121946787
+      },
+      "first_5": {
+        "ndcg": 0.23729996504281733,
+        "recall": 0.22069521275689108,
+        "score": 0.22869658376722204
+      },
+      "first_10": {
+        "ndcg": 0.24349155308440878,
+        "recall": 0.1883661030033472,
+        "score": 0.21241052148637876
+      },
+      "title_first_10": {
+        "ndcg": 0.25592964932388257,
+        "recall": 0.20528771820309025,
+        "score": 0.2278284272421477
+      },
+      "title_random_25": {
+        "ndcg": 0.47351350936039666,
+        "recall": 0.3916394615140154,
+        "score": 0.4287023961510209
+      },
+      "overall": {
+        "ndcg": 0.26118618308234054,
+        "recall": 0.2093367551087512,
+        "score": 0.23240468681886906
+      }
+    },
+    "sources": {
+      "r16_paired_taste": {
+        "ndcg": 0.2612949386296183,
+        "recall": 0.20945260182413494,
+        "score": 0.2325191319606176
+      },
+      "joint_tower": {
+        "ndcg": 0.260820591933361,
+        "recall": 0.2084722009872351,
+        "score": 0.23172673300500168
+      },
+      "r13_native": {
+        "ndcg": 0.26120306350083866,
+        "recall": 0.20942242032973762,
+        "score": 0.23246415519470787
+      },
+      "equal_six_ranker": {
+        "ndcg": 0.2611604343290614,
+        "recall": 0.20935231940339694,
+        "score": 0.23240408354276587
+      },
+      "xenc3_stack": {
+        "ndcg": 0.2575322698950883,
+        "recall": 0.20580511295960047,
+        "score": 0.2287812719532851
+      }
+    },
+    "comparisons": {
+      "r16_paired_taste": {
+        "delta": -0.00011444514174854814,
+        "paired_95": [
+          -0.0002539469240606572,
+          7.76057256100455e-06
+        ],
+        "changed_playlists": 1243,
+        "net_correct_tracks": -7
+      },
+      "joint_tower": {
+        "delta": 0.0006779538138673713,
+        "paired_95": [
+          1.8378622958000607e-05,
+          0.0017538365884304061
+        ],
+        "changed_playlists": 1494,
+        "net_correct_tracks": 6
+      }
+    },
+    "r13_80_xenc3_20": {
+      "ndcg": 0.2609622559535548,
+      "recall": 0.20917405414990864,
+      "score": 0.23221577182965628
+    }
+  },
+  "fixed": {
+    "rows": [
+      0,
+      10000
+    ],
+    "playlists": 10000,
+    "ensemble": {
+      "title_only": {
+        "ndcg": 0.12988596259478286,
+        "recall": 0.09274625846071154,
+        "score": 0.10821827137259964
+      },
+      "title_first_1": {
+        "ndcg": 0.24231614237337515,
+        "recall": 0.17327343347615012,
+        "score": 0.20205968780570557
+      },
+      "first_5": {
+        "ndcg": 0.238880264202841,
+        "recall": 0.22837375127581191,
+        "score": 0.23350888482306564
+      },
+      "first_10": {
+        "ndcg": 0.2499909026044756,
+        "recall": 0.20392419957204982,
+        "score": 0.22461995412563462
+      },
+      "title_first_10": {
+        "ndcg": 0.2569919490217893,
+        "recall": 0.20677795124363366,
+        "score": 0.22916652708345625
+      },
+      "title_random_25": {
+        "ndcg": 0.4118706737456112,
+        "recall": 0.32734405336178596,
+        "score": 0.36477470174955046
+      },
+      "overall": {
+        "ndcg": 0.2553899052175555,
+        "recall": 0.20575502177416854,
+        "score": 0.22790126241542294
+      }
+    },
+    "sources": {
+      "r16_paired_taste": {
+        "ndcg": 0.25538944473387776,
+        "recall": 0.20570135245249843,
+        "score": 0.227868153103115
+      },
+      "joint_tower": {
+        "ndcg": 0.25534939439070864,
+        "recall": 0.20582423023116206,
+        "score": 0.2279275731935193
+      },
+      "r13_native": {
+        "ndcg": 0.255343117564343,
+        "recall": 0.20564297187423528,
+        "score": 0.2278138917706327
+      },
+      "equal_six_ranker": {
+        "ndcg": 0.25531247992787603,
+        "recall": 0.20564308351365684,
+        "score": 0.22780176570554184
+      },
+      "xenc3_stack": {
+        "ndcg": 0.2523114871668468,
+        "recall": 0.20290009759543334,
+        "score": 0.22492408842071362
+      }
+    },
+    "comparisons": {
+      "r16_paired_taste": {
+        "delta": 3.31093123079329e-05,
+        "paired_95": [
+          -6.1931888434269e-05,
+          0.00014801991271720937
+        ],
+        "changed_playlists": 8299,
+        "net_correct_tracks": -8
+      },
+      "joint_tower": {
+        "delta": -2.6310778096366727e-05,
+        "paired_95": [
+          -0.00015179004686344464,
+          8.572375747710539e-05
+        ],
+        "changed_playlists": 9968,
+        "net_correct_tracks": 19
+      }
+    },
+    "r13_80_xenc3_20": {
+      "ndcg": 0.25502607151950674,
+      "recall": 0.2054900469653889,
+      "score": 0.22759385528722118
+    }
+  },
+  "reserve": {
+    "rows": [
+      65000,
+      70000
+    ],
+    "playlists": 5000,
+    "ensemble": {
+      "title_only": {
+        "ndcg": 0.13497018978927075,
+        "recall": 0.09353115917745984,
+        "score": 0.11049316218461598
+      },
+      "title_first_1": {
+        "ndcg": 0.23698965905830943,
+        "recall": 0.17325027368151616,
+        "score": 0.20016834059682165
+      },
+      "first_5": {
+        "ndcg": 0.22668502679042135,
+        "recall": 0.21926096256403735,
+        "score": 0.22291119713789362
+      },
+      "first_10": {
+        "ndcg": 0.2767525606726159,
+        "recall": 0.21355647010034215,
+        "score": 0.24108183304436204
+      },
+      "title_first_10": {
+        "ndcg": 0.24694989247801216,
+        "recall": 0.19939223852751267,
+        "score": 0.22063743682179945
+      },
+      "title_random_25": {
+        "ndcg": 0.41529438675284414,
+        "recall": 0.33616634208746854,
+        "score": 0.3715643134129212
+      },
+      "overall": {
+        "ndcg": 0.2522176746783787,
+        "recall": 0.20306988972291531,
+        "score": 0.22499105790627175
+      }
+    },
+    "sources": {
+      "r16_paired_taste": {
+        "ndcg": 0.25225959348185084,
+        "recall": 0.20308721848545097,
+        "score": 0.2250183720630882
+      },
+      "joint_tower": {
+        "ndcg": 0.25224117011084474,
+        "recall": 0.2031954391470509,
+        "score": 0.22507745003263813
+      },
+      "r13_native": {
+        "ndcg": 0.25224021106071876,
+        "recall": 0.20309730702515,
+        "score": 0.2250168525767142
+      },
+      "equal_six_ranker": {
+        "ndcg": 0.2522861097227207,
+        "recall": 0.20317092083383997,
+        "score": 0.22508029424122372
+      },
+      "xenc3_stack": {
+        "ndcg": 0.2500964538866651,
+        "recall": 0.20086963186059378,
+        "score": 0.2227962776340981
+      }
+    },
+    "comparisons": {
+      "r16_paired_taste": {
+        "delta": -2.731415681644922e-05,
+        "paired_95": [
+          -0.00011502299526636936,
+          5.173688467599714e-05
+        ],
+        "changed_playlists": 4154,
+        "net_correct_tracks": -5
+      },
+      "joint_tower": {
+        "delta": -8.639212636638027e-05,
+        "paired_95": [
+          -0.00024965473935783936,
+          8.41849252111899e-05
+        ],
+        "changed_playlists": 4993,
+        "net_correct_tracks": -23
+      }
+    },
+    "r13_80_xenc3_20": {
+      "ndcg": 0.2522620128481337,
+      "recall": 0.20324320651349892,
+      "score": 0.22511505112787603
+    }
+  },
+  "test": {
+    "playlists": 7000,
+    "predictions": 350000,
+    "sha256": "8d2c2e90d2cc993e129fa0a531a8334f5587747a6b87697acd29407f20e77cf5",
+    "playlists_changed_from_r16": 5883
+  },
+  "fixed_predictions_sha256": "3a816403062ad019e9b0e086cf383fea7f604deda4d2f01f6eb7f878d532898c"
+}

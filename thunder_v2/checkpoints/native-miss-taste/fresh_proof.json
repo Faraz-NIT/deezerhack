@@ -1,0 +1,24 @@
+{
+  "donors": 1280,
+  "per_seeded_scenario": 256,
+  "original_alias_pool": [
+    100000,
+    110000
+  ],
+  "mask_seed": 918131,
+  "original_visible_sets_rejected": true,
+  "all_200k_prior_tower_donors_excluded": true,
+  "origin": "Fresh challenge masks on distinct raw playlists previously withheld from the base donor item statistics; excluded from all training in this round. Historical parent components used other views of the broader withheld pool.",
+  "native_query_replay": [
+    {
+      "member": 0,
+      "relative_l2_max": 0.0,
+      "replayed_queries": 72
+    },
+    {
+      "member": 1,
+      "relative_l2_max": 0.0,
+      "replayed_queries": 72
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "blind": {
+    "arm_counts": {
+      "two_seed": {
+        "correct_outside_ordinary": 7191,
+        "correct_offers_admitted": 23,
+        "all_added_correct": 294,
+        "all_added": 2130,
+        "added_from_offers": 281,
+        "lost_correct_from_offers": 34
+      },
+      "one_seed": {
+        "correct_outside_ordinary": 5922,
+        "correct_offers_admitted": 31,
+        "all_added_correct": 681,
+        "all_added": 5780,
+        "added_from_offers": 295,
+        "lost_correct_from_offers": 36
+      }
+    },
+    "eligible_mean_candidate_jaccard": 0.29601333284628223,
+    "official_mix_candidate_recall_delta": 0.007758885981976248,
+    "paired95": [
+      0.006251775349478,
+      0.009327421138843264
+    ]
+  },
+  "replication": {
+    "arm_counts": {
+      "two_seed": {
+        "correct_outside_ordinary": 3704,
+        "correct_offers_admitted": 6,
+        "all_added_correct": 123,
+        "all_added": 1017,
+        "added_from_offers": 107,
+        "lost_correct_from_offers": 11
+      },
+      "one_seed": {
+        "correct_outside_ordinary": 3080,
+        "correct_offers_admitted": 8,
+        "all_added_correct": 296,
+        "all_added": 2867,
+        "added_from_offers": 149,
+        "lost_correct_from_offers": 28
+      }
+    },
+    "eligible_mean_candidate_jaccard": 0.29837066648182897,
+    "official_mix_candidate_recall_delta": 0.00592025607130178,
+    "paired95": [
+      0.0038143758957292725,
+      0.0077688854539826446
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "selection": {
+    "2.0": {
+      "overall": {
+        "ndcg": 0.2507449966367018,
+        "recall": 0.199606832435334,
+        "harmonic": 0.22227250472498797
+      },
+      "title_only": {
+        "ndcg": 0.11929893146128545,
+        "recall": 0.08834443371616922,
+        "harmonic": 0.1015144070111197
+      },
+      "title_only_count": 139,
+      "added": 0,
+      "displaced": 0,
+      "membership_slots": 0
+    },
+    "0.8": {
+      "overall": {
+        "ndcg": 0.25071428787008176,
+        "recall": 0.19952209076030986,
+        "harmonic": 0.22220789466852858
+      },
+      "title_only": {
+        "ndcg": 0.11899271868872063,
+        "recall": 0.08749943125866368,
+        "harmonic": 0.10084446514638176
+      },
+      "title_only_count": 139,
+      "added": 1,
+      "displaced": 2,
+      "membership_slots": 23
+    },
+    "0.5": {
+      "overall": {
+        "ndcg": 0.25071428787008176,
+        "recall": 0.19952209076030986,
+        "harmonic": 0.22220789466852858
+      },
+      "title_only": {
+        "ndcg": 0.11899271868872063,
+        "recall": 0.08749943125866368,
+        "harmonic": 0.10084446514638176
+      },
+      "title_only_count": 139,
+      "added": 1,
+      "displaced": 2,
+      "membership_slots": 35
+    },
+    "0.25": {
+      "overall": {
+        "ndcg": 0.25071428787008176,
+        "recall": 0.19952209076030986,
+        "harmonic": 0.22220789466852858
+      },
+      "title_only": {
+        "ndcg": 0.11899271868872063,
+        "recall": 0.08749943125866368,
+        "harmonic": 0.10084446514638176
+      },
+      "title_only_count": 139,
+      "added": 1,
+      "displaced": 2,
+      "membership_slots": 44
+    },
+    "0.1": {
+      "overall": {
+        "ndcg": 0.25071428787008176,
+        "recall": 0.19952209076030986,
+        "harmonic": 0.22220789466852858
+      },
+      "title_only": {
+        "ndcg": 0.11899271868872063,
+        "recall": 0.08749943125866368,
+        "harmonic": 0.10084446514638176
+      },
+      "title_only_count": 139,
+      "added": 1,
+      "displaced": 2,
+      "membership_slots": 46
+    },
+    "0.0": {
+      "overall": {
+        "ndcg": 0.25071428787008176,
+        "recall": 0.19952209076030986,
+        "harmonic": 0.22220789466852858
+      },
+      "title_only": {
+        "ndcg": 0.11899271868872063,
+        "recall": 0.08749943125866368,
+        "harmonic": 0.10084446514638176
+      },
+      "title_only_count": 139,
+      "added": 1,
+      "displaced": 2,
+      "membership_slots": 46
+    }
+  },
+  "chosen_threshold": 2.0,
+  "rule": "One top-five title-only source candidate outside R16 top 120 may replace slot 50. Lock cutoff by R16 challenge score on rows 62000:63500, prefer no change on ties."
+}

@@ -1,0 +1,82 @@
+{
+  "papers": [
+    "https://arxiv.org/abs/1904.06690",
+    "https://proceedings.neurips.cc/paper/2017/hash/dbd22ba3bd0df8f385bdac3e9f8be207-Abstract.html"
+  ],
+  "fit_donors": 200000,
+  "donor_ids_sha256": "fa931f74d10fb6947182bfea6c7562aaaabcfea4979f7b07b53208374b628476",
+  "entire_heldout_aliases_excluded": 110000,
+  "native_teacher_replay": [
+    {
+      "member": 0,
+      "relative_l2_max": 0.0,
+      "replayed_queries": 72
+    },
+    {
+      "member": 1,
+      "relative_l2_max": 0.0,
+      "replayed_queries": 72
+    }
+  ],
+  "scenarios_by_view": [
+    [
+      23036,
+      22150,
+      23421,
+      19773,
+      96891,
+      14729
+    ],
+    [
+      23268,
+      22340,
+      23037,
+      19893,
+      96929,
+      14533
+    ]
+  ],
+  "exact_matching_second_view": 61370,
+  "new_second_view": 138630,
+  "replayed_title_visibility": true,
+  "metadata_rows": 8249131,
+  "hard_depth": 192,
+  "fit_positives": 12,
+  "fit_negatives": 128,
+  "uniform_shortfall_replacements_by_distinct_view": [
+    201136,
+    137302
+  ],
+  "independence_note": "Frozen B+C saw permissible raw train donors. The new matched Transformer uses distinct donors and excludes every evaluation mask alias.",
+  "training": {
+    "fixed_replay": [
+      {
+        "epoch": 1,
+        "optimizer_steps": 625,
+        "objective": 7.341410160064697,
+        "examples": 200000
+      },
+      {
+        "epoch": 2,
+        "optimizer_steps": 625,
+        "objective": 6.934563159942627,
+        "examples": 200000
+      }
+    ],
+    "fresh_two_views": [
+      {
+        "epoch": 1,
+        "optimizer_steps": 625,
+        "objective": 7.341410160064697,
+        "examples": 200000
+      },
+      {
+        "epoch": 2,
+        "optimizer_steps": 625,
+        "objective": 6.947442054748535,
+        "examples": 200000
+      }
+    ]
+  },
+  "seconds_fit": 23.79800210299436
+}

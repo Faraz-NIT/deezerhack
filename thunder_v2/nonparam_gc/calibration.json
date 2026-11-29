@@ -1,0 +1,21 @@
+{
+  "rows": [
+    60000,
+    62000
+  ],
+  "playlists": 2000,
+  "pairs": 240000,
+  "positive_pairs": 25398,
+  "logit_percentiles": [
+    -11.568965911865234,
+    20.2713472366333,
+    26.653849601745605,
+    34.58388442993164,
+    84.56719207763672
+  ],
+  "scale": 0.07587932822006911,
+  "intercept": -4.3076210689788414,
+  "calibrated_probability": "sigmoid(scale * (query dot song + song_bias) + intercept)",
+  "mean_predicted": 0.10582469574642876,
+  "observed": 0.105825
+}

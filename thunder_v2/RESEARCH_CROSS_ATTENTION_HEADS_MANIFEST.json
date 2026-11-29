@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "parent_head_recipe": "../interest_width_heads/manifest.json",
+  "parent_manifest_sha256": "63e482de9a40335194e42377638a4b71d4c8f6307d274073ff53b22cd7614536",
+  "gate_recipe": "run/metrics.json",
+  "gate_recipe_sha256": "27dc16b865ae75eaa8036660ee8cdd05e08007966991fc576b4ad3ff451f9b78",
+  "gate_model_sha256": "5c1ebc2b500ed334feda807c6b08fe008f099eb835334329b400c2f81c76bc62",
+  "cross_attention_checkpoint": "experiment_parallel/research_next/union-cross-anchored/ranker.pt",
+  "cross_attention_sha256": "d04f0c783c6ef119fb38ef977a9725e9a550665c3ebf1403f3d4d14e4c216968",
+  "validation_score": 0.22753985597808288,
+  "test_sha256": "fcdeb7ea3968b12f9510663a75d64a10424388f97a3affb2ca2c0210ffc4fc24",
+  "sparse_actions": "unchanged from exact wider-interest incumbent",
+  "selection_caveat": "The 65\u201370k reserve remains diagnostic only. The 70\u201380k panel intersects the earlier ensemble and attention checkpoint selection.",
+  "files": {
+    "validation.npz": {
+      "rows": [
+        0,
+        10000
+      ],
+      "changed": 2444,
+      "score": {
+        "ndcg": 0.2548528432770857,
+        "recall": 0.20551453425979482,
+        "score": 0.22753985597808288
+      },
+      "sha256": "92415d912afc2104248a4f69039f0059c92e016a88ef7120bdd1104b3d8954da",
+      "mode": "labelled"
+    },
+    "development_60000_65000.npz": {
+      "rows": [
+        60000,
+        65000
+      ],
+      "changed": 1298,
+      "score": {
+        "ndcg": 0.25397379356210104,
+        "recall": 0.2016363935755698,
+        "score": 0.2247990112701066
+      },
+      "sha256": "5d71e3e0ac5302ea3e596289cb0c6a73ed5d4fae0ad3a8c690ff40a08b1ce9a7",
+      "mode": "labelled"
+    },
+    "reserve_65000_70000.npz": {
+      "rows": [
+        65000,
+        70000
+      ],
+      "changed": 1260,
+      "score": {
+        "ndcg": 0.2520517125273929,
+        "recall": 0.2031071875156894,
+        "score": 0.22494787835679447
+      },
+      "sha256": "f52f2ac738be677c2ac8c371b30111cc57f537ed35ad412adc07aefaae80d578",
+      "mode": "labelled",
+      "selection_allowed": false
+    },
+    "development_70000_80000.npz": {
+      "rows": [
+        70000,
+        80000
+      ],
+      "changed": 2444,
+      "score": {
+        "ndcg": 0.2521861562013012,
+        "recall": 0.20157255722202355,
+        "score": 0.2240565608888467
+      },
+      "sha256": "4bf620f919ae14156d60c4911ef1e2fe0935c8e921ad88c5c495e17aeb912ef3",
+      "mode": "labelled"
+    },
+    "test.npz": {
+      "rows": [
+        0,
+        7000
+      ],
+      "changed": 1824,
+      "score": null,
+      "sha256": "6816318800aa278354ecbdaf9f71b76478e99aa03c71b4b5c2d0e19944175319",
+      "mode": "test"
+    }
+  }
+}
