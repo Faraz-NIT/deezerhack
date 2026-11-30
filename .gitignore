@@ -1,29 +1,34 @@
 .venv/
+venv/
 __pycache__/
-*.pyc
-dataset/
-artifacts/
-.ec2/
-*.pem
-*.part
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
 
 # Local credentials and machine state
 .aws/
+.azure/
+.config/
 .ssh/
+.ec2/
 .env
 .env.*
 !.env.example
+*.pem
+*.ppk
 *.key
 *.p12
 *.pfx
 id_ed25519
+id_ed25519.pub
 id_rsa
+id_rsa.pub
 known_hosts
-.ruff_cache/
-.pytest_cache/
-*.log
 
-# Local data, predictions, checkpoints, and generated bundles
+# Local data, predictions, checkpoints, caches, and generated bundles
+dataset/
+artifacts/
 *.csv
 *.parquet
 *.jsonl
@@ -34,5 +39,10 @@ known_hosts
 *.safetensors
 *.ubj
 *.pkl
+*.pickle
 *.gz
 *.zip
+*.tar
+*.tgz
+*.log
+*.part
